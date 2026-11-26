@@ -1,0 +1,948 @@
+[
+ {
+  "text": "What is the primary goal of system maintenance?",
+  "options": [
+   "To replace outdated systems entirely",
+   "To remove the need for documentation",
+   "To stop user needs evolving",
+   "To ensure reliability, performance and longevity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Maintenance keeps a deployed system reliable and relevant."
+ },
+ {
+  "text": "Which of the following is NOT one of the four types of maintenance?",
+  "options": [
+   "Proactive",
+   "Corrective",
+   "Adaptive",
+   "Perfective"
+  ],
+  "answerIndex": 0,
+  "explanation": "The four are corrective, adaptive, perfective and preventive."
+ },
+ {
+  "text": "A payroll system miscalculates salaries and the team fixes the formula. This is:",
+  "options": [
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance",
+   "Corrective maintenance"
+  ],
+  "answerIndex": 3,
+  "explanation": "Corrective maintenance fixes faults found in operation."
+ },
+ {
+  "text": "A new data privacy law forces a change to how records are stored. This is:",
+  "options": [
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance",
+   "Corrective maintenance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Adaptive maintenance responds to a changed environment, including law."
+ },
+ {
+  "text": "Running server diagnostics to spot parts nearing failure is:",
+  "options": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance",
+   "Perfective maintenance"
+  ],
+  "answerIndex": 2,
+  "explanation": "Preventive work stops problems before they occur."
+ },
+ {
+  "text": "A team spends every week firefighting and never improves anything. Which two categories are they neglecting?",
+  "options": [
+   "Perfective and preventive",
+   "Corrective and adaptive",
+   "Corrective and preventive",
+   "Adaptive and perfective"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perfective and preventive work is chosen and needs protected time."
+ },
+ {
+  "text": "Which indicator measures how much of the time the system is available to users?",
+  "options": [
+   "Response time",
+   "Throughput",
+   "Uptime",
+   "Error rate"
+  ],
+  "answerIndex": 2,
+  "explanation": "Uptime is the proportion of time the system is available."
+ },
+ {
+  "text": "A registration system is fast on average but collapses in enrolment week. Which indicator was set against the wrong benchmark?",
+  "options": [
+   "Throughput",
+   "Uptime",
+   "Error rate",
+   "Resource utilisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Throughput must cover the busiest hour, not the average."
+ },
+ {
+  "text": "Which tool gives real time insight into application performance?",
+  "options": [
+   "A spreadsheet",
+   "New Relic",
+   "A Markdown editor",
+   "MySQL"
+  ],
+  "answerIndex": 1,
+  "explanation": "New Relic monitors application performance and infrastructure."
+ },
+ {
+  "text": "What does log analysis help identify?",
+  "options": [
+   "Which updates are required for compliance",
+   "User training needs",
+   "Anomalies and patterns that point to problems",
+   "Rollback steps"
+  ],
+  "answerIndex": 2,
+  "explanation": "It parses system logs for anomalies."
+ },
+ {
+  "text": "Which strategy is most effective for managing system updates?",
+  "options": [
+   "Phased rollouts to smaller groups first",
+   "Ignoring user feedback",
+   "Releasing without testing",
+   "Updating at peak usage times"
+  ],
+  "answerIndex": 0,
+  "explanation": "Problems surface at small scale first."
+ },
+ {
+  "text": "What is a common challenge in system upgrades?",
+  "options": [
+   "Improved scalability",
+   "Temporary downtime during implementation",
+   "Faster feature delivery",
+   "Better user experience"
+  ],
+  "answerIndex": 1,
+  "explanation": "Downtime disrupts operations while changes are applied."
+ },
+ {
+  "text": "What is the purpose of a rollback option?",
+  "options": [
+   "To skip testing",
+   "To remove user involvement",
+   "To revert to a previous version if problems arise",
+   "To automate updates"
+  ],
+  "answerIndex": 2,
+  "explanation": "Rollback returns the system to its previous working version."
+ },
+ {
+  "text": "A step by step guide showing students how to use a registration portal is:",
+  "options": [
+   "Technical documentation",
+   "An architecture diagram",
+   "A user manual",
+   "A test plan"
+  ],
+  "answerIndex": 2,
+  "explanation": "User manuals are written for end users."
+ },
+ {
+  "text": "Which type of documentation is built into the system interface itself?",
+  "options": [
+   "User manuals",
+   "Technical documentation",
+   "Online help and frequently asked questions",
+   "Training slides"
+  ],
+  "answerIndex": 2,
+  "explanation": "Help buttons, tips and searchable FAQs live inside the interface."
+ },
+ {
+  "text": "System maintenance is defined as:",
+  "options": [
+   "Building a system from scratch",
+   "Gathering requirements",
+   "The ongoing process of updating and improving a system after deployment",
+   "Retiring a system"
+  ],
+  "answerIndex": 2,
+  "explanation": "It keeps the system reliable, performing and lasting."
+ },
+ {
+  "text": "Why does continuous maintenance address changing needs?",
+  "options": [
+   "Needs never change",
+   "It removes the need for users",
+   "It freezes the system",
+   "Systems must evolve with new requirements, regulations and technology"
+  ],
+  "answerIndex": 3,
+  "explanation": "Requirements and environments keep changing."
+ },
+ {
+  "text": "How does maintenance ensure longevity?",
+  "options": [
+   "By shortening the system's life",
+   "Regular updates and preventive measures delay obsolescence",
+   "By removing all features",
+   "By avoiding updates"
+  ],
+  "answerIndex": 1,
+  "explanation": "Care extends system life."
+ },
+ {
+  "text": "Fixing a broken search feature that returns nothing for certain queries is:",
+  "options": [
+   "Adaptive maintenance",
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It fixes a fault found in operation."
+ },
+ {
+  "text": "Integrating new interfaces to support additional payment gateways is:",
+  "options": [
+   "Corrective maintenance",
+   "Preventive maintenance",
+   "Adaptive maintenance",
+   "Perfective maintenance"
+  ],
+  "answerIndex": 2,
+  "explanation": "It adapts to changes in the external environment."
+ },
+ {
+  "text": "Adding advanced search filters in response to user feedback is:",
+  "options": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance",
+   "Perfective maintenance"
+  ],
+  "answerIndex": 3,
+  "explanation": "Perfective work enhances function."
+ },
+ {
+  "text": "Optimising algorithms so patient records process faster is:",
+  "options": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 2,
+  "explanation": "It improves performance, raising the system's value."
+ },
+ {
+  "text": "Regularly optimising database queries to cut load times before problems arise is:",
+  "options": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 3,
+  "explanation": "It acts in advance to reduce the chance of failure."
+ },
+ {
+  "text": "Moving a system onto new server hardware purchased by the university is:",
+  "options": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 1,
+  "explanation": "New hardware is a change in the environment."
+ },
+ {
+  "text": "Which two maintenance categories are forced on a team by events?",
+  "options": [
+   "Perfective and preventive",
+   "Preventive and corrective",
+   "Perfective and adaptive",
+   "Corrective and adaptive"
+  ],
+  "answerIndex": 3,
+  "explanation": "Faults and environment changes are not chosen."
+ },
+ {
+  "text": "Which two maintenance categories are chosen by the team?",
+  "options": [
+   "Corrective and adaptive",
+   "Corrective and perfective",
+   "Perfective and preventive",
+   "Adaptive and preventive"
+  ],
+  "answerIndex": 2,
+  "explanation": "These need deliberately protected time."
+ },
+ {
+  "text": "Teams that never protect time for perfective and preventive work:",
+  "options": [
+   "Spend their whole lives on corrective and adaptive work",
+   "Never have faults",
+   "Finish early",
+   "Need no budget"
+  ],
+  "answerIndex": 0,
+  "explanation": "Neglecting prevention creates more firefighting."
+ },
+ {
+  "text": "Replacing a hard disk after it has already failed is:",
+  "options": [
+   "Preventive maintenance",
+   "Perfective maintenance",
+   "Corrective maintenance",
+   "Adaptive maintenance"
+  ],
+  "answerIndex": 2,
+  "explanation": "It fixes a failure that occurred."
+ },
+ {
+  "text": "Updating a fees system because the government changes the tax rate is:",
+  "options": [
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Corrective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 0,
+  "explanation": "A legal or regulatory change in the environment."
+ },
+ {
+  "text": "Adding a dark mode because students asked for it is:",
+  "options": [
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It enhances the system based on feedback."
+ },
+ {
+  "text": "Performance monitoring tracks measurements continuously so that:",
+  "options": [
+   "Bottlenecks and failures are found before users are affected",
+   "Users find problems first",
+   "Testing is not needed",
+   "Documentation is not needed"
+  ],
+  "answerIndex": 0,
+  "explanation": "It also guides spending on optimisation."
+ },
+ {
+  "text": "How many key performance indicators does the chapter list?",
+  "options": [
+   "Five",
+   "Three",
+   "Four",
+   "Seven"
+  ],
+  "answerIndex": 0,
+  "explanation": "Response time, uptime, resource utilisation, error rate and throughput."
+ },
+ {
+  "text": "Response time measures:",
+  "options": [
+   "How long the system has been live",
+   "How many users exist",
+   "How quickly the system processes a user request",
+   "How much storage is free"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is the delay a user experiences."
+ },
+ {
+  "text": "A generally good response time target for most applications is:",
+  "options": [
+   "Under two minutes",
+   "Under twenty seconds",
+   "Under two seconds",
+   "Exactly ten seconds"
+  ],
+  "answerIndex": 2,
+  "explanation": "Faster responses feel acceptable to users."
+ },
+ {
+  "text": "Critical systems aiming at \"five nines\" target uptime of:",
+  "options": [
+   "95 percent",
+   "99.999 percent",
+   "99 percent",
+   "90 percent"
+  ],
+  "answerIndex": 1,
+  "explanation": "Five nines means about five minutes of downtime a year."
+ },
+ {
+  "text": "Resource utilisation measures:",
+  "options": [
+   "Number of developers",
+   "Number of bugs fixed",
+   "Processor, memory and storage in use",
+   "Hours of training"
+  ],
+  "answerIndex": 2,
+  "explanation": "It shows inefficiency or overuse."
+ },
+ {
+  "text": "A healthy resource utilisation target leaves:",
+  "options": [
+   "Zero spare capacity",
+   "All resources unused",
+   "Enough headroom to absorb a peak without scaling in a hurry",
+   "Only memory free"
+  ],
+  "answerIndex": 2,
+  "explanation": "Headroom handles sudden load."
+ },
+ {
+  "text": "Error rate measures:",
+  "options": [
+   "How fast pages load",
+   "How often requests or transactions fail",
+   "How much the system costs",
+   "How many users log in"
+  ],
+  "answerIndex": 1,
+  "explanation": "It should be as close to zero as possible."
+ },
+ {
+  "text": "For error rate, every spike should be:",
+  "options": [
+   "Ignored",
+   "Deleted from logs",
+   "Hidden from managers",
+   "Investigated"
+  ],
+  "answerIndex": 3,
+  "explanation": "Spikes reveal emerging problems."
+ },
+ {
+  "text": "Throughput measures:",
+  "options": [
+   "Time to load one page",
+   "Percentage of time available",
+   "Memory used",
+   "Transactions or processes handled per unit of time"
+  ],
+  "answerIndex": 3,
+  "explanation": "It shows capacity."
+ },
+ {
+  "text": "Throughput targets must comfortably cover:",
+  "options": [
+   "The busiest hour, not the average hour",
+   "The quietest hour",
+   "Only weekends",
+   "Only the first day"
+  ],
+  "answerIndex": 0,
+  "explanation": "Peak demand determines whether the system copes."
+ },
+ {
+  "text": "SolarWinds is used to:",
+  "options": [
+   "Write user manuals",
+   "Monitor networks, servers and applications with alerts and trends",
+   "Design databases",
+   "Draw Gantt charts"
+  ],
+  "answerIndex": 1,
+  "explanation": "It provides alerting and trend reporting."
+ },
+ {
+  "text": "Datadog combines:",
+  "options": [
+   "Word processing and spreadsheets",
+   "Coding and compiling",
+   "Training and documentation",
+   "Monitoring, security and analytics in one platform"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is an integrated monitoring platform."
+ },
+ {
+  "text": "Custom dashboards are used to:",
+  "options": [
+   "Replace the database",
+   "Pull data from several tools into one interface for an organisation",
+   "Train users",
+   "Write code"
+  ],
+  "answerIndex": 1,
+  "explanation": "They give a single tailored view."
+ },
+ {
+  "text": "Synthetic monitoring:",
+  "options": [
+   "Records what real users experience",
+   "Parses log files",
+   "Measures storage only",
+   "Simulates user interactions to find problems before real users hit them"
+  ],
+  "answerIndex": 3,
+  "explanation": "Scripted tests act like users."
+ },
+ {
+  "text": "Real user monitoring:",
+  "options": [
+   "Simulates fake users",
+   "Only checks hardware",
+   "Writes documentation",
+   "Captures what actual users experience in real conditions"
+  ],
+  "answerIndex": 3,
+  "explanation": "It reflects true user experience."
+ },
+ {
+  "text": "Detecting slow database queries during peak enrolment in a registration system is an example of:",
+  "options": [
+   "Performance monitoring",
+   "User training",
+   "Documentation",
+   "Requirements gathering"
+  ],
+  "answerIndex": 0,
+  "explanation": "Monitoring finds bottlenecks."
+ },
+ {
+  "text": "Using synthetic monitoring to test checkout during a maintenance window confirms:",
+  "options": [
+   "Users like the colours",
+   "The budget is correct",
+   "It still works after an update",
+   "Documentation is complete"
+  ],
+  "answerIndex": 2,
+  "explanation": "Simulated users verify functionality."
+ },
+ {
+  "text": "Finding recurring errors in a transport scheduling system to resolve route problems faster uses:",
+  "options": [
+   "Log analysis",
+   "Synthetic monitoring",
+   "A/B testing",
+   "Phased rollout"
+  ],
+  "answerIndex": 0,
+  "explanation": "Logs reveal recurring patterns."
+ },
+ {
+  "text": "An upgrade is:",
+  "options": [
+   "A major change that enhances capability, migrates technology or adds significant features",
+   "A small security patch",
+   "A typo fix",
+   "A training session"
+  ],
+  "answerIndex": 0,
+  "explanation": "Upgrades are large changes."
+ },
+ {
+  "text": "An update is:",
+  "options": [
+   "A migration to a new platform",
+   "A complete rebuild",
+   "A new system",
+   "A regular patch that fixes bugs, improves security or adds a small feature"
+  ],
+  "answerIndex": 3,
+  "explanation": "Updates are smaller and more frequent."
+ },
+ {
+  "text": "Moving from an on premises solution to the cloud for scalability is:",
+  "options": [
+   "An update",
+   "An upgrade",
+   "Corrective maintenance only",
+   "Documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is a major migration."
+ },
+ {
+  "text": "Releasing a security patch for a mobile banking app is:",
+  "options": [
+   "An update",
+   "An upgrade",
+   "A rollback",
+   "A phased rollout"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a regular patch."
+ },
+ {
+  "text": "Adding a dark mode toggle to a productivity tool is described as:",
+  "options": [
+   "An update",
+   "An upgrade",
+   "A rollback",
+   "A migration"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a small feature."
+ },
+ {
+  "text": "Modernising a legacy system so field staff can reach it from a phone is:",
+  "options": [
+   "An update",
+   "Corrective maintenance",
+   "A smoke test",
+   "An upgrade"
+  ],
+  "answerIndex": 3,
+  "explanation": "It significantly changes capability."
+ },
+ {
+  "text": "What are the three recurring challenges of upgrades and updates?",
+  "options": [
+   "Downtime, compatibility issues and user resistance",
+   "Speed, colour and fonts",
+   "Coding, testing and training",
+   "Budget, schedule and scope only"
+  ],
+  "answerIndex": 0,
+  "explanation": "These recur with every significant change."
+ },
+ {
+  "text": "Compatibility issues arise when:",
+  "options": [
+   "Users are happy",
+   "The system is offline",
+   "New code conflicts with existing components or third party services",
+   "Documentation is complete"
+  ],
+  "answerIndex": 2,
+  "explanation": "Changes can clash with other parts."
+ },
+ {
+  "text": "User resistance appears when:",
+  "options": [
+   "The system is fast",
+   "Bugs are fixed",
+   "Logs are analysed",
+   "People are asked to change how they work"
+  ],
+  "answerIndex": 3,
+  "explanation": "Communication helps reduce resistance."
+ },
+ {
+  "text": "Which four strategies answer upgrade challenges?",
+  "options": [
+   "Ignore users, skip testing, release at peak, no backups",
+   "Coding, compiling, linking, loading",
+   "Planning, risk analysis, engineering, evaluation",
+   "Phased rollouts, robust testing, effective communication and rollback options"
+  ],
+  "answerIndex": 3,
+  "explanation": "These reduce risk of change."
+ },
+ {
+  "text": "A phased rollout means:",
+  "options": [
+   "Releasing to everyone at once",
+   "Never releasing",
+   "Releasing only on paper",
+   "Releasing the change to a small group first"
+  ],
+  "answerIndex": 3,
+  "explanation": "Problems surface at small scale."
+ },
+ {
+  "text": "Robust testing before an upgrade means:",
+  "options": [
+   "Testing in production only",
+   "Proving the change in a controlled environment before production",
+   "Asking users to test after release",
+   "Skipping tests to save time"
+  ],
+  "answerIndex": 1,
+  "explanation": "Problems are caught before users see them."
+ },
+ {
+  "text": "Effective communication about an upgrade tells users:",
+  "options": [
+   "Nothing at all",
+   "Only the technical details",
+   "What is changing, why it helps and where to get support",
+   "Only after the upgrade fails"
+  ],
+  "answerIndex": 2,
+  "explanation": "It reduces resistance."
+ },
+ {
+  "text": "The rule worth remembering about upgrades is:",
+  "options": [
+   "Always deploy at peak time",
+   "Never test upgrades",
+   "Never tell users",
+   "Never deploy an upgrade you cannot undo"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rollback plans are written and tested first."
+ },
+ {
+  "text": "When should a rollback plan be written?",
+  "options": [
+   "While users are waiting after a failure",
+   "Before the upgrade runs, and tested",
+   "After the system is retired",
+   "Never"
+  ],
+  "answerIndex": 1,
+  "explanation": "It must not be improvised under pressure."
+ },
+ {
+  "text": "Why is upgrading a registration system two weeks before enrolment risky?",
+  "options": [
+   "Enrolment never uses the system",
+   "Any downtime or fault would hit users at the busiest time with little time to recover",
+   "Upgrades always improve speed",
+   "There is no risk at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "Timing should avoid peak periods."
+ },
+ {
+  "text": "The best time to apply a major update is usually:",
+  "options": [
+   "At peak registration time",
+   "During examinations",
+   "Without telling anyone",
+   "During a low usage maintenance window"
+  ],
+  "answerIndex": 3,
+  "explanation": "Low usage limits disruption."
+ },
+ {
+  "text": "Documentation is described as:",
+  "options": [
+   "An optional extra",
+   "The reference that makes knowledge transfer possible",
+   "Only for developers",
+   "Only for auditors"
+  ],
+  "answerIndex": 1,
+  "explanation": "It gives everyone a shared account of the system."
+ },
+ {
+  "text": "A system with no documentation is:",
+  "options": [
+   "Easier to maintain",
+   "Cheaper long term",
+   "A system only its original authors can keep alive",
+   "Fully secure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Knowledge leaves with the people."
+ },
+ {
+  "text": "How many types of documentation are described?",
+  "options": [
+   "Two",
+   "Four",
+   "Six",
+   "Three"
+  ],
+  "answerIndex": 3,
+  "explanation": "User manuals, technical documentation, and online help with FAQs."
+ },
+ {
+  "text": "Technical documentation is written for:",
+  "options": [
+   "End users only",
+   "Customers only",
+   "Developers and support staff",
+   "Auditors only"
+  ],
+  "answerIndex": 2,
+  "explanation": "It covers architecture, interfaces, workflows and code."
+ },
+ {
+  "text": "Interface documentation for connecting an outside service to an inventory system is:",
+  "options": [
+   "A user manual",
+   "Technical documentation",
+   "An FAQ",
+   "A training slide"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is for developers integrating systems."
+ },
+ {
+  "text": "Online help and FAQs serve:",
+  "options": [
+   "Anyone, at the moment they need help",
+   "Only developers",
+   "Only managers",
+   "Only during training"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are built into the interface."
+ },
+ {
+  "text": "Which tool is suited to collaborative, continuously updated documentation?",
+  "options": [
+   "Confluence",
+   "A printed booklet",
+   "A compiler",
+   "A database"
+  ],
+  "answerIndex": 0,
+  "explanation": "Confluence supports collaboration."
+ },
+ {
+  "text": "Markdown editors are used for:",
+  "options": [
+   "Video editing",
+   "Database design",
+   "Lightweight portable documentation files",
+   "Network monitoring"
+  ],
+  "answerIndex": 2,
+  "explanation": "Markdown is simple and portable."
+ },
+ {
+  "text": "Which is one of the three documentation standards?",
+  "options": [
+   "Use consistent templates",
+   "Use as much jargon as possible",
+   "Avoid diagrams",
+   "Write only in code"
+  ],
+  "answerIndex": 0,
+  "explanation": "Templates keep documents uniform."
+ },
+ {
+  "text": "Diagrams and flowcharts should be included in documentation when:",
+  "options": [
+   "A process is complex enough that prose would be slow to follow",
+   "Never",
+   "Only on the cover page",
+   "Only for marketing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pictures clarify complex processes."
+ },
+ {
+  "text": "Documentation should be written in:",
+  "options": [
+   "Long complex sentences",
+   "Programming code only",
+   "Secret abbreviations",
+   "Clear, concise language"
+  ],
+  "answerIndex": 3,
+  "explanation": "Clarity aids every reader."
+ },
+ {
+  "text": "In Activity 7.4, after giving a manual extract to a new user you should:",
+  "options": [
+   "Ask them to sign it without reading",
+   "Throw away their feedback",
+   "Watch them attempt the task, record where they got stuck and revise",
+   "Translate it into code"
+  ],
+  "answerIndex": 2,
+  "explanation": "Testing documentation on real people improves it."
+ },
+ {
+  "text": "In Activity 7.3, the rollback plan should be detailed enough that:",
+  "options": [
+   "Only the author can follow it",
+   "It fits on one line",
+   "It contains no steps",
+   "Somebody else could execute it at two in the morning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rollbacks often happen under pressure."
+ },
+ {
+  "text": "Classifying the last ten fixes of a live system helps you see:",
+  "options": [
+   "What the balance of maintenance says about system health",
+   "The colour of the interface",
+   "Who wrote the code",
+   "The size of the server room"
+  ],
+  "answerIndex": 0,
+  "explanation": "Too much corrective work signals poor health."
+ },
+ {
+  "text": "A system where most maintenance effort is corrective suggests:",
+  "options": [
+   "Excellent health",
+   "No users",
+   "Too much documentation",
+   "Underlying quality problems and neglected prevention"
+  ],
+  "answerIndex": 3,
+  "explanation": "Constant fault fixing indicates trouble."
+ },
+ {
+  "text": "Making a system comply with a new university data security policy is:",
+  "options": [
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Corrective maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 0,
+  "explanation": "A policy change alters the environment."
+ },
+ {
+  "text": "Archiving old log files regularly so the disk never fills up is:",
+  "options": [
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance"
+  ],
+  "answerIndex": 3,
+  "explanation": "It stops a future failure."
+ },
+ {
+  "text": "A sudden rise in failed payment transactions would show up first in which indicator?",
+  "options": [
+   "Uptime",
+   "Throughput",
+   "Error rate",
+   "Resource utilisation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Error rate counts failed requests."
+ },
+ {
+  "text": "A server running at 98 percent memory all day is a warning from which indicator?",
+  "options": [
+   "Error rate",
+   "Uptime",
+   "Resource utilisation",
+   "Response time"
+  ],
+  "answerIndex": 2,
+  "explanation": "There is no headroom for peaks."
+ },
+ {
+  "text": "A healthcare system that must be reachable around the clock is mainly monitored for:",
+  "options": [
+   "Throughput only",
+   "Colour contrast",
+   "Uptime",
+   "Page count"
+  ],
+  "answerIndex": 2,
+  "explanation": "Critical patient data must always be available."
+ }
+]

@@ -1,0 +1,1003 @@
+[
+ {
+  "text": "Chapter 9's capstone competency is demonstrated by:",
+  "options": [
+   "A fieldwork report, a working prototype and a presentation",
+   "A written examination only",
+   "A multiple choice test only",
+   "Attendance records"
+  ],
+  "answerIndex": 0,
+  "explanation": "The chapter has no written examination."
+ },
+ {
+  "text": "Before designing anything in the capstone, students should first:",
+  "options": [
+   "Write code immediately",
+   "Study systems that already exist",
+   "Buy servers",
+   "Design the logo"
+  ],
+  "answerIndex": 1,
+  "explanation": "Almost every problem has already been solved somewhere."
+ },
+ {
+  "text": "Which is one of the five real world system types to study?",
+  "options": [
+   "A video game engine",
+   "Inventory tracking system in a retail store",
+   "A personal diary",
+   "A calculator app"
+  ],
+  "answerIndex": 1,
+  "explanation": "Others include student management, appointments, e commerce and logistics."
+ },
+ {
+  "text": "Where could you find a healthcare appointment scheduling system to study?",
+  "options": [
+   "A hospital or a private clinic",
+   "A supermarket",
+   "A bus company",
+   "A hardware shop"
+  ],
+  "answerIndex": 0,
+  "explanation": "Look at how bookings reconcile with staff availability."
+ },
+ {
+  "text": "When studying a logistics management system for a transport company, you would examine:",
+  "options": [
+   "How exam results are graded",
+   "How vehicles, routes, drivers and deliveries are tracked and scheduled",
+   "How patients are diagnosed",
+   "How books are borrowed"
+  ],
+  "answerIndex": 1,
+  "explanation": "Logistics systems schedule movement."
+ },
+ {
+  "text": "When studying an inventory system, which question matters?",
+  "options": [
+   "How stock levels are known, when reordering happens and how losses are detected",
+   "How students register for courses",
+   "How patients book appointments",
+   "How drivers are paid"
+  ],
+  "answerIndex": 0,
+  "explanation": "These are the core inventory functions."
+ },
+ {
+  "text": "The group project system must:",
+  "options": [
+   "Look modern regardless of value",
+   "Be used only by students",
+   "Help the organisation make money, save money, or both",
+   "Avoid any business analysis"
+  ],
+  "answerIndex": 2,
+  "explanation": "Anything else is an academic exercise."
+ },
+ {
+  "text": "How large is each capstone group?",
+  "options": [
+   "Two students",
+   "Ten students",
+   "Five students",
+   "Twenty students"
+  ],
+  "answerIndex": 1,
+  "explanation": "Students are grouped at random into teams of ten."
+ },
+ {
+  "text": "How are capstone groups formed?",
+  "options": [
+   "By the students choosing friends",
+   "By alphabetical order of surname",
+   "At random",
+   "By exam scores"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each group then organises itself and assigns roles."
+ },
+ {
+  "text": "Each group must gather requirements by:",
+  "options": [
+   "Searching the internet only",
+   "Imagining a scenario",
+   "Physically visiting a business, institution or workplace",
+   "Copying earlier projects"
+  ],
+  "answerIndex": 2,
+  "explanation": "Fieldwork is compulsory."
+ },
+ {
+  "text": "Which fact finding techniques from Chapter 3 are named for fieldwork?",
+  "options": [
+   "Interviews, observation and document review",
+   "Only questionnaires",
+   "Only sampling",
+   "Only JAD"
+  ],
+  "answerIndex": 0,
+  "explanation": "These three give triangulated evidence."
+ },
+ {
+  "text": "What evidence of fieldwork is compulsory?",
+  "options": [
+   "A signed attendance sheet only",
+   "Photographs of the visit and audio recordings of interviews",
+   "A selfie with the lecturer",
+   "Nothing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Reports from imagination are not accepted."
+ },
+ {
+  "text": "A beautifully written report built from imagination rather than a visit will:",
+  "options": [
+   "Get full marks",
+   "Not be accepted",
+   "Get extra credit",
+   "Be accepted if it is long"
+  ],
+  "answerIndex": 1,
+  "explanation": "Evidence of a real visit is required."
+ },
+ {
+  "text": "What is the first step of the capstone development process?",
+  "options": [
+   "Prototype development",
+   "Testing and refinement",
+   "Problem identification",
+   "System design"
+  ],
+  "answerIndex": 2,
+  "explanation": "Identify one feasible problem first."
+ },
+ {
+  "text": "What is the correct order of the capstone development process?",
+  "options": [
+   "Problem identification, requirement analysis, system design, prototype development, testing and refinement",
+   "Prototype, design, requirements, problem, testing",
+   "Testing, problem, design, requirements, prototype",
+   "Design, prototype, problem, testing, requirements"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the whole course carried out once."
+ },
+ {
+  "text": "In the system design step, which visual aids are expected?",
+  "options": [
+   "Only photographs",
+   "Flowcharts, data flow diagrams and entity relationship diagrams",
+   "Only spreadsheets",
+   "Only slides"
+  ],
+  "answerIndex": 1,
+  "explanation": "Diagrams show the design."
+ },
+ {
+  "text": "A functional prototype in the capstone must:",
+  "options": [
+   "Contain every possible feature",
+   "Be fully deployed nationwide",
+   "Demonstrate the core functions of the system",
+   "Have no user interface"
+  ],
+  "answerIndex": 2,
+  "explanation": "It shows what the finished system would be."
+ },
+ {
+  "text": "Must the prototype be built with a coding platform?",
+  "options": [
+   "Yes, only in Java",
+   "No, groups may choose to use coding platforms or not",
+   "Yes, only in Python",
+   "It must be hardware only"
+  ],
+  "answerIndex": 1,
+  "explanation": "The core functions must be demonstrated either way."
+ },
+ {
+  "text": "The capstone presentation lasts:",
+  "options": [
+   "Five minutes",
+   "Fifteen minutes",
+   "One hour",
+   "Two hours"
+  ],
+  "answerIndex": 1,
+  "explanation": "It includes a live demonstration."
+ },
+ {
+  "text": "Which is included in the presentation?",
+  "options": [
+   "A reading of the full report",
+   "A written examination",
+   "A live demonstration of the prototype",
+   "A video of another group"
+  ],
+  "answerIndex": 2,
+  "explanation": "It also covers problem, design features and outcomes."
+ },
+ {
+  "text": "What percentage of marks does fieldwork evidence carry?",
+  "options": [
+   "Ten percent",
+   "Twenty percent",
+   "Thirty percent",
+   "Fifty percent"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fieldwork 20, report 30, prototype 30, presentation 20."
+ },
+ {
+  "text": "What percentage of marks does prototype functionality carry?",
+  "options": [
+   "Thirty percent",
+   "Twenty percent",
+   "Forty percent",
+   "Fifty percent"
+  ],
+  "answerIndex": 0,
+  "explanation": "It covers function, creativity and ease of use."
+ },
+ {
+  "text": "What percentage of marks does report quality carry?",
+  "options": [
+   "Thirty percent",
+   "Twenty percent",
+   "Ten percent",
+   "Forty percent"
+  ],
+  "answerIndex": 0,
+  "explanation": "It covers clarity, structure and completeness."
+ },
+ {
+  "text": "What percentage of marks does the presentation carry?",
+  "options": [
+   "Thirty percent",
+   "Ten percent",
+   "Twenty percent",
+   "Forty percent"
+  ],
+  "answerIndex": 2,
+  "explanation": "It covers delivery, clarity, appearance and holding an audience."
+ },
+ {
+  "text": "What does the mark balance tell students?",
+  "options": [
+   "Half the marks sit outside the code",
+   "Only code matters",
+   "Fieldwork is optional",
+   "Presentation is unmarked"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fieldwork and presentation together are 40 percent, the report another 30."
+ },
+ {
+  "text": "A group with modest code but excellent fieldwork and presentation will likely:",
+  "options": [
+   "Fail automatically",
+   "Beat a group with impressive code and no evidence of leaving campus",
+   "Score lower than any coding group",
+   "Be disqualified"
+  ],
+  "answerIndex": 1,
+  "explanation": "Evidence and communication carry heavy weight."
+ },
+ {
+  "text": "Field visit evidence must be submitted:",
+  "options": [
+   "On the first day of term",
+   "After the final exam",
+   "Within two weeks of the visit",
+   "Never"
+  ],
+  "answerIndex": 2,
+  "explanation": "Photographs and initial findings come early."
+ },
+ {
+  "text": "The final report and prototype are usually due:",
+  "options": [
+   "After the final examinations",
+   "Two weeks before the continuous assessment tests",
+   "On the first day of the course",
+   "One year later"
+  ],
+  "answerIndex": 1,
+  "explanation": "Presentations are scheduled in the same period."
+ },
+ {
+  "text": "Late submissions:",
+  "options": [
+   "Are always accepted without penalty",
+   "Earn bonus marks",
+   "Are ignored",
+   "Attract penalties unless prior approval was obtained for a valid reason"
+  ],
+  "answerIndex": 3,
+  "explanation": "Deadlines are enforced."
+ },
+ {
+  "text": "Which rule applies to all capstone work?",
+  "options": [
+   "It may be copied from another group",
+   "It may be generic",
+   "It must be original and specific to the chosen organisation",
+   "It need not involve any organisation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Plagiarism is not tolerated."
+ },
+ {
+  "text": "How many possible systems are listed in the source notes grouped by organisation?",
+  "options": [
+   "Ten",
+   "Forty seven",
+   "Twenty",
+   "One hundred"
+  ],
+  "answerIndex": 1,
+  "explanation": "They are grouped by where you would visit."
+ },
+ {
+  "text": "Why are project ideas grouped by the kind of organisation you would visit?",
+  "options": [
+   "So a group starts from an organisation it can actually reach",
+   "To make the list longer",
+   "Because ideas are unimportant",
+   "To avoid fieldwork"
+  ],
+  "answerIndex": 0,
+  "explanation": "Access to a real organisation comes first."
+ },
+ {
+  "text": "A smart queue management system would be built for:",
+  "options": [
+   "A bank",
+   "A food truck",
+   "A farm",
+   "A lake fishery"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is listed under services and membership."
+ },
+ {
+  "text": "After presentations, which three things happen?",
+  "options": [
+   "Exams, interviews and payment",
+   "Peer review, instructor feedback and reflection",
+   "Coding, compiling and deploying",
+   "Nothing further"
+  ],
+  "answerIndex": 1,
+  "explanation": "These close the project."
+ },
+ {
+  "text": "Why should students take the reflection seriously?",
+  "options": [
+   "It is the only marked item",
+   "It replaces the report",
+   "It is optional",
+   "It turns one project into a transferable skill"
+  ],
+  "answerIndex": 3,
+  "explanation": "Reflection captures lessons for future work."
+ },
+ {
+  "text": "In peer review, each group:",
+  "options": [
+   "Marks its own work only",
+   "Copies another group's work",
+   "Skips feedback",
+   "Evaluates another group's work for strengths and improvements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Peers identify strengths and gaps."
+ },
+ {
+  "text": "Annex A says the hardest part of the capstone is:",
+  "options": [
+   "Writing the code",
+   "Formatting the report",
+   "Booking the presentation room",
+   "Choosing something worth building"
+  ],
+  "answerIndex": 3,
+  "explanation": "Groups lose marks by choosing problems the organisation doesn't have."
+ },
+ {
+  "text": "How many tests must every project pass before registration?",
+  "options": [
+   "Two",
+   "Four",
+   "Three",
+   "Six"
+  ],
+  "answerIndex": 1,
+  "explanation": "Significance, AI component, business case and unique value proposition."
+ },
+ {
+  "text": "The significance test asks:",
+  "options": [
+   "Does it use the newest framework?",
+   "Is the logo attractive?",
+   "Does this problem actually hurt somebody, and how badly?",
+   "Is the team large?"
+  ],
+  "answerIndex": 2,
+  "explanation": "A named person must describe the loss."
+ },
+ {
+  "text": "How do you prove you passed the significance test?",
+  "options": [
+   "A named person describes the loss in their own words, quantified in money, hours or other losses",
+   "By saying it sounds important",
+   "By searching online",
+   "By the lecturer's guess"
+  ],
+  "answerIndex": 0,
+  "explanation": "Loss in shillings, hours, stock or patients."
+ },
+ {
+  "text": "The artificial intelligence component test asks:",
+  "options": [
+   "Does the system have a chatbot icon?",
+   "Is the code written by AI?",
+   "Does it use the cloud?",
+   "Is there a decision requiring prediction, classification or language understanding rather than a simple rule?"
+  ],
+  "answerIndex": 3,
+  "explanation": "A plain query or if statement would not do the job."
+ },
+ {
+  "text": "To pass the AI component test you must be able to name:",
+  "options": [
+   "The brand of the laptop",
+   "What the model takes in, what it puts out, and why a simple rule would not work",
+   "The colour of the interface",
+   "The number of team members"
+  ],
+  "answerIndex": 1,
+  "explanation": "Inputs, outputs and necessity."
+ },
+ {
+  "text": "The relevance and business case test asks:",
+  "options": [
+   "Does solving it help the organisation make money, save money, or both?",
+   "Does it look modern?",
+   "Is it popular on social media?",
+   "Is it easy to code?"
+  ],
+  "answerIndex": 0,
+  "explanation": "You must show the arithmetic."
+ },
+ {
+  "text": "Proving the business case requires showing:",
+  "options": [
+   "Only the number of screens",
+   "Only the team names",
+   "What the problem costs per month, what the system costs, and how long to pay back",
+   "Only the hosting provider"
+  ],
+  "answerIndex": 2,
+  "explanation": "Payback arithmetic is needed."
+ },
+ {
+  "text": "The unique value proposition test asks:",
+  "options": [
+   "Why is your logo better?",
+   "Why is your team larger?",
+   "Why is your code longer?",
+   "Why would they use yours rather than a spreadsheet, a WhatsApp group or how they work today?"
+  ],
+  "answerIndex": 3,
+  "explanation": "One sentence must name what no alternative does."
+ },
+ {
+  "text": "Which test do most projects fail?",
+  "options": [
+   "The significance test",
+   "The AI component test",
+   "The fieldwork test",
+   "The unique value proposition test"
+  ],
+  "answerIndex": 3,
+  "explanation": "Groups never ask why users would switch."
+ },
+ {
+  "text": "If the honest answer to \"why would they use yours\" is \"it looks more modern\", then:",
+  "options": [
+   "You have a strong project",
+   "You should register immediately",
+   "You pass automatically",
+   "You do not have a project yet"
+  ],
+  "answerIndex": 3,
+  "explanation": "Go back and find what they currently do instead."
+ },
+ {
+  "text": "According to Annex A, your real competitor is:",
+  "options": [
+   "Whatever the organisation currently does instead",
+   "Another university",
+   "The lecturer",
+   "A foreign company only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Your system must beat it on something the user can feel."
+ },
+ {
+  "text": "The self scoring rubric scores a project out of:",
+  "options": [
+   "Ten",
+   "Twenty",
+   "Fifty",
+   "One hundred"
+  ],
+  "answerIndex": 1,
+  "explanation": "Four criteria, five points each."
+ },
+ {
+  "text": "A project scoring under what should be reconsidered?",
+  "options": [
+   "Five",
+   "Ten",
+   "Eighteen",
+   "Fourteen"
+  ],
+  "answerIndex": 3,
+  "explanation": "Change your mind while it is still cheap."
+ },
+ {
+  "text": "On the rubric, a \"weak\" significance score means:",
+  "options": [
+   "The problem is assumed by the group",
+   "A stakeholder quantified the cost",
+   "A stakeholder agreed it is a problem",
+   "The problem is national"
+  ],
+  "answerIndex": 0,
+  "explanation": "Strong means a stakeholder can quantify the cost."
+ },
+ {
+  "text": "On the rubric, a \"strong\" AI component means:",
+  "options": [
+   "AI is bolted on to satisfy the requirement",
+   "There is no model at all",
+   "The logo mentions AI",
+   "The system is useless without the prediction, and inputs and outputs are named"
+  ],
+  "answerIndex": 3,
+  "explanation": "AI must do real work."
+ },
+ {
+  "text": "On the rubric, describing benefits only as \"improved efficiency\" scores:",
+  "options": [
+   "Weak on business case",
+   "Strong on business case",
+   "Strong on significance",
+   "Strong on unique value"
+  ],
+  "answerIndex": 0,
+  "explanation": "Strong means benefits are measured against cost over a period."
+ },
+ {
+  "text": "On the rubric, \"ours is a system, theirs is paper\" scores:",
+  "options": [
+   "Strong on unique value proposition",
+   "Strong on AI component",
+   "Weak on unique value proposition",
+   "Adequate on significance"
+  ],
+  "answerIndex": 2,
+  "explanation": "Strong means doing a specific thing no current alternative does."
+ },
+ {
+  "text": "Can two groups in the same session take the same project title?",
+  "options": [
+   "No, registration is first come, first served",
+   "Yes, any number can",
+   "Only if they share code",
+   "Only with lecturer's permission after submission"
+  ],
+  "answerIndex": 0,
+  "explanation": "Titles are unique per session."
+ },
+ {
+  "text": "Once registered, a group:",
+  "options": [
+   "May switch weekly",
+   "Must switch halfway",
+   "May not switch projects",
+   "May abandon the project"
+  ],
+  "answerIndex": 2,
+  "explanation": "Choose carefully and early."
+ },
+ {
+  "text": "Which is a rule for every project choice?",
+  "options": [
+   "The project must avoid organisations",
+   "The project must ignore cost",
+   "The project must include a business analysis component, not only a build",
+   "The project must be built offline only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Business analysis is required."
+ },
+ {
+  "text": "Why should projects consider both urban and rural implementation?",
+  "options": [
+   "Rural areas have no users",
+   "Urban areas never have problems",
+   "The constraints differ sharply between them",
+   "It is a formatting rule"
+  ],
+  "answerIndex": 2,
+  "explanation": "Connectivity, power and literacy differ."
+ },
+ {
+  "text": "Annex A tells students to assume:",
+  "options": [
+   "Unlimited fibre everywhere",
+   "No users will have phones",
+   "Limited connectivity, designing for offline capability and synchronisation",
+   "Constant electricity"
+  ],
+  "answerIndex": 2,
+  "explanation": "Design for the real setting."
+ },
+ {
+  "text": "Every claim in the report about the organisation must be:",
+  "options": [
+   "Copied from the internet",
+   "Based on assumption",
+   "Traceable to fieldwork evidence the group collected",
+   "Approved by another group"
+  ],
+  "answerIndex": 2,
+  "explanation": "Evidence supports every statement."
+ },
+ {
+  "text": "The problem the group solves must be:",
+  "options": [
+   "One the group assumed on their behalf",
+   "Any interesting problem",
+   "One the organisation actually named",
+   "A problem from another country"
+  ],
+  "answerIndex": 2,
+  "explanation": "Assumed problems will not be accepted."
+ },
+ {
+  "text": "A project brief in Annex B is:",
+  "options": [
+   "A finished requirements document",
+   "A guaranteed pass",
+   "A starting point telling you where to look, not a specification",
+   "A contract with the organisation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Requirements are still discovered in the field."
+ },
+ {
+  "text": "If fieldwork reveals a better problem in the same organisation, the group should:",
+  "options": [
+   "Ignore it",
+   "Switch organisations secretly",
+   "Stop the project",
+   "Bring it to the coordinator rather than forcing the brief"
+  ],
+  "answerIndex": 3,
+  "explanation": "Briefs may change once the organisation speaks."
+ },
+ {
+  "text": "Can students propose a project not on the list of briefs?",
+  "options": [
+   "No, never",
+   "Only if it has no AI",
+   "Only after the presentation",
+   "Yes, if it passes the four tests and is approved by the coordinator"
+  ],
+  "answerIndex": 3,
+  "explanation": "Own proposals are welcome with approval."
+ },
+ {
+  "text": "In the aflatoxin risk grader brief, the AI component is:",
+  "options": [
+   "A payroll anomaly detector",
+   "A vision model on maize sample photographs combined with a storage history questionnaire",
+   "A timetable solver",
+   "An audio fingerprint"
+  ],
+  "answerIndex": 1,
+  "explanation": "It produces a risk band at the point of purchase."
+ },
+ {
+  "text": "The unique value of the shared tractor dispatch optimiser is that it:",
+  "options": [
+   "Serves whoever called first",
+   "Sells tractors",
+   "Schedules against the rain window, serving the farmer nearest to missing planting first",
+   "Replaces farmers"
+  ],
+  "answerIndex": 2,
+  "explanation": "Timing against rain protects yield."
+ },
+ {
+  "text": "The ghost worker detection brief catches names by:",
+  "options": [
+   "Asking workers to confess",
+   "Using a fingerprint device only",
+   "Cross matching payroll against attendance, appointment and bank records",
+   "Ignoring payroll"
+  ],
+  "answerIndex": 2,
+  "explanation": "Record cross matching catches names no device would see."
+ },
+ {
+  "text": "The handwritten savings group ledger digitiser's unique value is that it:",
+  "options": [
+   "Reads the books that already exist instead of forcing a new app",
+   "Replaces the savings group",
+   "Prints new ledgers",
+   "Requires every member to own a smartphone"
+  ],
+  "answerIndex": 0,
+  "explanation": "It digitises existing handwritten records."
+ },
+ {
+  "text": "The weather index crop insurance engine removes which costly step?",
+  "options": [
+   "The loss adjuster's farm visit",
+   "The farmer",
+   "The rainfall",
+   "The insurer"
+  ],
+  "answerIndex": 0,
+  "explanation": "An index triggers payouts automatically."
+ },
+ {
+  "text": "The cervical screening image triage brief is deployable because it:",
+  "options": [
+   "Replaces all doctors",
+   "Diagnoses every case automatically",
+   "Triages for human review rather than claiming to diagnose",
+   "Uses no images"
+  ],
+  "answerIndex": 2,
+  "explanation": "Specialist time goes to images that matter."
+ },
+ {
+  "text": "The operating theatre scheduling optimiser's unique value is that it predicts:",
+  "options": [
+   "How long this surgeon takes for this procedure",
+   "A textbook average for all surgeons",
+   "The weather",
+   "Drug prices"
+  ],
+  "answerIndex": 0,
+  "explanation": "Personalised duration prediction improves scheduling."
+ },
+ {
+  "text": "The empty truck backhaul matching platform focuses on:",
+  "options": [
+   "Selling trucks",
+   "Painting trucks",
+   "Training drivers only",
+   "Filling the return leg with waiting loads"
+  ],
+  "answerIndex": 3,
+  "explanation": "A filled return leg is close to pure margin."
+ },
+ {
+  "text": "The weighbridge axle overload predictor prevents the violation:",
+  "options": [
+   "At the weighbridge after hours of queuing",
+   "After the road is damaged",
+   "Never",
+   "At the loading bay before the truck leaves"
+  ],
+  "answerIndex": 3,
+  "explanation": "Prediction happens before departure."
+ },
+ {
+  "text": "The restaurant food waste forecaster gives the kitchen:",
+  "options": [
+   "A preparation quantity list by dish and by day",
+   "A general sales report",
+   "A new menu design",
+   "A staff roster only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Food cost is the largest controllable cost."
+ },
+ {
+  "text": "The hotel occupancy and rate advisor is aimed at:",
+  "options": [
+   "International hotel chains only",
+   "Small properties of about fifteen rooms with no revenue manager",
+   "Hospitals",
+   "Schools"
+  ],
+  "answerIndex": 1,
+  "explanation": "International pricing tools don't serve small lodges."
+ },
+ {
+  "text": "The rural handpump failure predictor's unique value is that it:",
+  "options": [
+   "Replaces the pump with a tap",
+   "Only reports rainfall",
+   "Sells water",
+   "Names the probable failed part so the mechanic arrives with it"
+  ],
+  "answerIndex": 3,
+  "explanation": "It avoids a separate diagnostic trip."
+ },
+ {
+  "text": "The tree seedling survival tracker measures:",
+  "options": [
+   "Trees planted and surviving, verified from geotagged photographs",
+   "Only seedlings distributed",
+   "Only rainfall",
+   "Only funder names"
+  ],
+  "answerIndex": 0,
+  "explanation": "It measures outcomes rather than inputs."
+ },
+ {
+  "text": "The lightning strike risk advisory for rural schools delivers:",
+  "options": [
+   "A general regional forecast",
+   "A printed annual report",
+   "A television broadcast",
+   "A specific instruction to a specific school by SMS"
+  ],
+  "answerIndex": 3,
+  "explanation": "Localised actionable warnings save lives."
+ },
+ {
+  "text": "The gamified local language speech corpus collector produces:",
+  "options": [
+   "A finished translation app",
+   "Video games for sale only",
+   "Radio advertisements",
+   "Training data that local language voice projects are blocked on"
+  ],
+  "answerIndex": 3,
+  "explanation": "The corpus itself is a saleable asset."
+ },
+ {
+  "text": "The radio airplay monitoring brief uses which AI technique?",
+  "options": [
+   "Handwriting recognition",
+   "Weather forecasting",
+   "Vision on maize",
+   "Audio fingerprinting of live radio streams"
+  ],
+  "answerIndex": 3,
+  "explanation": "It produces verified play logs for royalties."
+ },
+ {
+  "text": "The campus harassment reporting system links reports so that:",
+  "options": [
+   "All complainants are publicly named",
+   "Reports are deleted",
+   "Only one report is kept",
+   "A repeated pattern becomes visible without exposing any individual complainant"
+  ],
+  "answerIndex": 3,
+  "explanation": "Confidential linking surfaces repeat offenders."
+ },
+ {
+  "text": "The elderly household welfare check system escalates on:",
+  "options": [
+   "Loud noises only",
+   "Weekly newspaper reports",
+   "Absence of contact, so silence itself becomes the alert",
+   "Bank statements"
+  ],
+  "answerIndex": 2,
+  "explanation": "Missed check ins trigger escalation."
+ },
+ {
+  "text": "Which item is required on the project registration form?",
+  "options": [
+   "Each member's favourite colour",
+   "What the organisation does today instead, which your system must beat",
+   "The brand of laptop used",
+   "The team's social media handles"
+  ],
+  "answerIndex": 1,
+  "explanation": "The current practice is the competitor."
+ },
+ {
+  "text": "A project is registered only when:",
+  "options": [
+   "The group decides privately",
+   "The prototype is built",
+   "The coordinator confirms it",
+   "The presentation is given"
+  ],
+  "answerIndex": 2,
+  "explanation": "Coordinator approval is required."
+ },
+ {
+  "text": "On the registration form, the significance must be stated:",
+  "options": [
+   "In the group's own assumptions",
+   "In technical jargon",
+   "As a percentage guessed by the group",
+   "In the words of the contact person"
+  ],
+  "answerIndex": 3,
+  "explanation": "The organisation's own words prove the problem is real."
+ },
+ {
+  "text": "For the capstone, the most useful reading according to Annex C is:",
+  "options": [
+   "A science fiction novel",
+   "Only Wikipedia",
+   "The annual report, register, ledger or form used by the chosen organisation",
+   "Another group's report"
+  ],
+  "answerIndex": 2,
+  "explanation": "Real organisational documents are the best source."
+ },
+ {
+  "text": "The group self assessment checklist asks the group to name:",
+  "options": [
+   "Only the leader's contribution",
+   "Nobody's contribution",
+   "The lecturer's contribution",
+   "The specific contribution of every one of the ten members"
+  ],
+  "answerIndex": 3,
+  "explanation": "Equal contribution is expected."
+ },
+ {
+  "text": "In Section A of the project assessment, students classify the studied system using:",
+  "options": [
+   "All five classification pairs from Chapter 1",
+   "Only the cost",
+   "A random label",
+   "The colour of the screens"
+  ],
+  "answerIndex": 0,
+  "explanation": "It ties the capstone back to earlier chapters."
+ },
+ {
+  "text": "Which artefact links the capstone back to Chapter 3?",
+  "options": [
+   "A Gantt chart only",
+   "A style guide",
+   "A fingerprint",
+   "A stakeholder map naming a real person or role in each ring"
+  ],
+  "answerIndex": 3,
+  "explanation": "Stakeholder identification comes from Chapter 3."
+ },
+ {
+  "text": "The capstone development process is described as:",
+  "options": [
+   "A brand new method unrelated to the course",
+   "Only coding",
+   "The whole course carried out once, on one real organisation",
+   "Only presentation skills"
+  ],
+  "answerIndex": 2,
+  "explanation": "It applies every earlier chapter."
+ },
+ {
+  "text": "A group's prototype must also show:",
+  "options": [
+   "Only the source code",
+   "Only screenshots from other apps",
+   "Test results and what was changed because of them",
+   "No testing at all"
+  ],
+  "answerIndex": 2,
+  "explanation": "Testing and refinement is the final step."
+ }
+]

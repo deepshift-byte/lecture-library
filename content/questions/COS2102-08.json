@@ -1,0 +1,915 @@
+[
+ {
+  "text": "What does CASE stand for?",
+  "options": [
+   "Computer Assisted Systems Evaluation",
+   "Computer Aided Software Engineering",
+   "Computer Advanced Systems Engineering",
+   "Cloud Aided Software Engineering"
+  ],
+  "answerIndex": 1,
+  "explanation": "CASE tools support and automate life cycle stages."
+ },
+ {
+  "text": "Which of the following is a feature of upper CASE tools?",
+  "options": [
+   "Database generation",
+   "Requirements modelling",
+   "Code debugging",
+   "System testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Upper CASE serves requirements gathering and design."
+ },
+ {
+  "text": "What is the primary purpose of lower CASE tools?",
+  "options": [
+   "Generate system requirements",
+   "Manage project timelines",
+   "Support coding and testing",
+   "Support stakeholder communication"
+  ],
+  "answerIndex": 2,
+  "explanation": "Lower CASE serves coding, testing and maintenance."
+ },
+ {
+  "text": "A team wants one environment for modelling, documentation, code generation and testing. They need:",
+  "options": [
+   "An integrated CASE tool",
+   "An upper CASE tool",
+   "A lower CASE tool",
+   "A spreadsheet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Integrated CASE covers the entire life cycle."
+ },
+ {
+  "text": "Which of these is a popular CASE tool?",
+  "options": [
+   "A spreadsheet program",
+   "An image editor",
+   "A game engine",
+   "Rational Rose"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rational Rose supports object oriented analysis and design."
+ },
+ {
+  "text": "Which is NOT a benefit of using CASE tools?",
+  "options": [
+   "Improved documentation",
+   "Higher error rates",
+   "Enhanced collaboration",
+   "Faster development"
+  ],
+  "answerIndex": 1,
+  "explanation": "CASE tools reduce errors."
+ },
+ {
+  "text": "An analyst draws a beautiful diagram of a requirement she has misunderstood. This shows that CASE tools:",
+  "options": [
+   "Are unreliable",
+   "Should not be used early",
+   "Require integrated versions",
+   "Automate drawing but not understanding"
+  ],
+  "answerIndex": 3,
+  "explanation": "A tool cannot supply understanding the analyst lacks."
+ },
+ {
+  "text": "What is the role of artificial intelligence in systems analysis?",
+  "options": [
+   "To automate repetitive tasks and support decision making",
+   "To replace analysts entirely",
+   "To remove the need for user feedback",
+   "To remove the need for project management"
+  ],
+  "answerIndex": 0,
+  "explanation": "The analyst still decides."
+ },
+ {
+  "text": "Which application uses historical data to anticipate server downtime before it happens?",
+  "options": [
+   "Predictive modelling",
+   "Automated requirements analysis",
+   "Code generation",
+   "Design recommendations"
+  ],
+  "answerIndex": 0,
+  "explanation": "Machine learning forecasts behaviour and failures."
+ },
+ {
+  "text": "Which technique lets software turn interview transcripts into structured requirements?",
+  "options": [
+   "Container orchestration",
+   "Natural language processing",
+   "Normalisation",
+   "Regression testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "NLP interprets ordinary human writing and speech."
+ },
+ {
+  "text": "Cloud based systems are advantageous mainly because they:",
+  "options": [
+   "Require expensive on site infrastructure",
+   "Prevent remote access",
+   "Enable on demand scalability",
+   "Are incompatible with CASE tools"
+  ],
+  "answerIndex": 2,
+  "explanation": "Resources expand and contract with demand."
+ },
+ {
+  "text": "A small business has no capital for servers but has a reliable connection. The strongest cloud argument is:",
+  "options": [
+   "Scalability",
+   "Interoperability",
+   "Traceability",
+   "Cost efficiency through pay as you go"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pay as you go replaces heavy capital spending."
+ },
+ {
+  "text": "Which technology enables devices to communicate and share data over a network without human involvement?",
+  "options": [
+   "Cloud computing",
+   "Internet of Things",
+   "Normalisation",
+   "Machine learning"
+  ],
+  "answerIndex": 1,
+  "explanation": "IoT connects devices, sensors and systems."
+ },
+ {
+  "text": "A clinic connects refrigerators from three different manufacturers and they will not talk to each other. This is a failure of:",
+  "options": [
+   "Scalability",
+   "Data security",
+   "Interoperability",
+   "Throughput"
+  ],
+  "answerIndex": 2,
+  "explanation": "Devices from different sources must work together."
+ },
+ {
+  "text": "Which is a key characteristic of the Internet of Things?",
+  "options": [
+   "Device to device communication",
+   "Human to human interaction",
+   "Paper based records",
+   "Isolated computing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Devices act without a person in between."
+ },
+ {
+  "text": "CASE tools are best described as:",
+  "options": [
+   "Software applications that support and automate stages of the SDLC",
+   "Hardware cases for servers",
+   "Legal case management systems",
+   "Project budgets"
+  ],
+  "answerIndex": 0,
+  "explanation": "They raise productivity and consistency."
+ },
+ {
+  "text": "What are the three objectives of CASE tools?",
+  "options": [
+   "Automation, standardisation and collaboration",
+   "Speed, cost and colour",
+   "Planning, coding and selling",
+   "Inception, elaboration and transition"
+  ],
+  "answerIndex": 0,
+  "explanation": "These are the stated objectives."
+ },
+ {
+  "text": "Automating the drawing of diagrams, code generation and running tests reflects which CASE objective?",
+  "options": [
+   "Standardisation",
+   "Collaboration",
+   "Interoperability",
+   "Automation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Automation simplifies repetitive tasks."
+ },
+ {
+  "text": "Making documentation, design and coding practice uniform across a team reflects:",
+  "options": [
+   "Standardisation",
+   "Automation",
+   "Scalability",
+   "Predictive modelling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Standardisation brings uniformity."
+ },
+ {
+  "text": "Giving analysts, developers and stakeholders a shared environment reflects:",
+  "options": [
+   "Automation",
+   "Normalisation",
+   "Collaboration",
+   "Pay as you go"
+  ],
+  "answerIndex": 2,
+  "explanation": "Collaboration supports teamwork."
+ },
+ {
+  "text": "Visual Paradigm is classified as:",
+  "options": [
+   "A lower CASE tool",
+   "A cloud platform",
+   "An upper CASE tool",
+   "An IoT device"
+  ],
+  "answerIndex": 2,
+  "explanation": "It provides diagramming for modelling and business processes."
+ },
+ {
+  "text": "Selenium is classified as:",
+  "options": [
+   "An upper CASE tool",
+   "An integrated CASE tool",
+   "A cloud platform",
+   "A lower CASE tool"
+  ],
+  "answerIndex": 3,
+  "explanation": "It supports testing."
+ },
+ {
+  "text": "JIRA is listed as an example of:",
+  "options": [
+   "A lower CASE tool",
+   "An upper CASE tool",
+   "An IoT protocol",
+   "A database"
+  ],
+  "answerIndex": 0,
+  "explanation": "It supports later stages such as tracking work and defects."
+ },
+ {
+  "text": "Enterprise Architect is classified as:",
+  "options": [
+   "An integrated CASE tool",
+   "A lower CASE tool only",
+   "An upper CASE tool only",
+   "A cloud provider"
+  ],
+  "answerIndex": 0,
+  "explanation": "It handles modelling, simulation and code engineering together."
+ },
+ {
+  "text": "MagicDraw is an example of:",
+  "options": [
+   "A lower CASE tool",
+   "A cloud platform",
+   "An IoT sensor",
+   "An integrated CASE tool"
+  ],
+  "answerIndex": 3,
+  "explanation": "It covers the whole life cycle."
+ },
+ {
+  "text": "Upper CASE tools serve which stages?",
+  "options": [
+   "Requirements gathering and system design",
+   "Coding and testing",
+   "Maintenance only",
+   "Deployment only"
+  ],
+  "answerIndex": 0,
+  "explanation": "They serve the early stages."
+ },
+ {
+  "text": "Lower CASE tools include:",
+  "options": [
+   "Requirements modelling tools only",
+   "Feasibility analysis tools",
+   "Business process diagrams only",
+   "Code editors, test case generators and debugging tools"
+  ],
+  "answerIndex": 3,
+  "explanation": "They serve the later stages."
+ },
+ {
+  "text": "Feasibility analysis features belong to:",
+  "options": [
+   "Lower CASE tools",
+   "IoT platforms",
+   "Upper CASE tools",
+   "Pay as you go billing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Feasibility is an early stage activity."
+ },
+ {
+  "text": "Rational Rose supports:",
+  "options": [
+   "Object oriented design and analysis using a standard modelling language",
+   "Network monitoring",
+   "Cloud billing",
+   "Sensor communication"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is an upper CASE tool."
+ },
+ {
+  "text": "Which is a benefit of CASE tools?",
+  "options": [
+   "Removing the need for analysts",
+   "Guaranteeing correct requirements",
+   "Eliminating users",
+   "Stronger traceability between requirements and design elements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Traceability links requirements to what satisfies them."
+ },
+ {
+  "text": "Traceability in this chapter means:",
+  "options": [
+   "The ability to follow a requirement through to the design element and code that satisfy it",
+   "Tracking delivery vehicles",
+   "Tracing network cables",
+   "Logging user passwords"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a key CASE benefit."
+ },
+ {
+  "text": "Improved accuracy with CASE tools comes from:",
+  "options": [
+   "Removing all testing",
+   "Ignoring requirements",
+   "Fewer human errors through automation",
+   "Manual redrawing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Automation reduces mistakes."
+ },
+ {
+  "text": "A team chooses a CASE tool because it is famous rather than for a needed feature. According to Activity 8.1 this is:",
+  "options": [
+   "Poor justification",
+   "The best approach",
+   "Required by law",
+   "Integrated CASE"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tools should be chosen by the feature you actually need."
+ },
+ {
+  "text": "What gives artificial intelligence its value in system design?",
+  "options": [
+   "Removing the need for data",
+   "Processing large data volumes, recognising patterns and drawing on history",
+   "Working only on paper",
+   "Replacing all documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "It adds precision manual work cannot match at scale."
+ },
+ {
+  "text": "Which two AI techniques are named as enabling automation and decision support?",
+  "options": [
+   "Normalisation and indexing",
+   "Gantt and PERT",
+   "Smoke and regression testing",
+   "Machine learning and natural language processing"
+  ],
+  "answerIndex": 3,
+  "explanation": "These power the four AI applications."
+ },
+ {
+  "text": "How many applications of AI in system design are described?",
+  "options": [
+   "Four",
+   "Two",
+   "Three",
+   "Six"
+  ],
+  "answerIndex": 0,
+  "explanation": "Requirements analysis, predictive modelling, code generation and testing, and design recommendations."
+ },
+ {
+  "text": "Gathering and ranking healthcare requirements such as scheduling and insurance integration with NLP is:",
+  "options": [
+   "Automated requirements analysis",
+   "Predictive modelling",
+   "Code generation",
+   "Design recommendation"
+  ],
+  "answerIndex": 0,
+  "explanation": "NLP structures, classifies and prioritises requirements."
+ },
+ {
+  "text": "Forecasting server downtime from past usage so maintenance happens first is:",
+  "options": [
+   "Predictive modelling",
+   "Automated requirements analysis",
+   "Code generation",
+   "Interoperability"
+  ],
+  "answerIndex": 0,
+  "explanation": "It anticipates failures before they occur."
+ },
+ {
+  "text": "Generating code for a new feature from a high level specification, then running automated tests, is:",
+  "options": [
+   "Code generation and testing",
+   "Predictive modelling",
+   "Design recommendations",
+   "Requirements analysis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Assistants suggest code and intelligent frameworks test it."
+ },
+ {
+  "text": "Analysing e commerce transaction patterns and page load times to recommend a faster schema is:",
+  "options": [
+   "Predictive maintenance of hardware",
+   "Natural language requirements analysis",
+   "Pay as you go billing",
+   "Intelligent design recommendations"
+  ],
+  "answerIndex": 3,
+  "explanation": "Usage data drives design suggestions."
+ },
+ {
+  "text": "Intelligent testing frameworks can:",
+  "options": [
+   "Remove the need for any testing",
+   "Write requirements from nothing",
+   "Identify test cases, simulate real usage and produce high coverage tests",
+   "Guarantee zero defects"
+  ],
+  "answerIndex": 2,
+  "explanation": "They support, not replace, testing."
+ },
+ {
+  "text": "In every AI application described, who remains responsible for judging the result?",
+  "options": [
+   "The AI tool",
+   "The cloud provider",
+   "The analyst",
+   "Nobody"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tools shorten the work but don't remove responsibility."
+ },
+ {
+  "text": "For which AI application would interview transcripts be the main input?",
+  "options": [
+   "Predictive modelling",
+   "Design recommendations",
+   "Code generation",
+   "Automated requirements analysis"
+  ],
+  "answerIndex": 3,
+  "explanation": "NLP interprets unstructured interview text."
+ },
+ {
+  "text": "Cloud computing removes the need for:",
+  "options": [
+   "Any internet connection",
+   "Development teams",
+   "Testing",
+   "Large upfront investment in physical infrastructure"
+  ],
+  "answerIndex": 3,
+  "explanation": "Resources are available on demand."
+ },
+ {
+  "text": "Which is one of the three advantages of cloud based development?",
+  "options": [
+   "Higher capital spending",
+   "Accessibility and collaboration",
+   "Mandatory on site servers",
+   "Slower development cycles"
+  ],
+  "answerIndex": 1,
+  "explanation": "Distributed teams can work together."
+ },
+ {
+  "text": "Scalability in cloud development means:",
+  "options": [
+   "Resources never change",
+   "Only storage can grow",
+   "The system runs on one machine",
+   "Resources expand and contract with real demand"
+  ],
+  "answerIndex": 3,
+  "explanation": "You pay only for what you use."
+ },
+ {
+  "text": "Pay as you go means:",
+  "options": [
+   "Paying for everything upfront",
+   "The organisation is charged only for the resources it consumes",
+   "Paying staff hourly",
+   "Free service forever"
+  ],
+  "answerIndex": 1,
+  "explanation": "It replaces heavy capital spending."
+ },
+ {
+  "text": "Which cloud platform is noted for integration with other Microsoft products?",
+  "options": [
+   "Amazon Web Services",
+   "Microsoft Azure",
+   "Google Cloud",
+   "Rational Rose"
+  ],
+  "answerIndex": 1,
+  "explanation": "Azure offers integrated development, analytics and AI tools."
+ },
+ {
+  "text": "Which cloud platform is noted for container orchestration and large scale data analysis?",
+  "options": [
+   "Microsoft Azure",
+   "Amazon Web Services",
+   "Visual Paradigm",
+   "Google Cloud"
+  ],
+  "answerIndex": 3,
+  "explanation": "It suits projects needing high scalability and advanced analytics."
+ },
+ {
+  "text": "Which cloud platform is described as offering computing power, storage and database management at large scale?",
+  "options": [
+   "Google Cloud",
+   "MagicDraw",
+   "Selenium",
+   "Amazon Web Services"
+  ],
+  "answerIndex": 3,
+  "explanation": "AWS is one of the three dominant platforms."
+ },
+ {
+  "text": "E commerce platforms use cloud scaling mainly to:",
+  "options": [
+   "Avoid all customers",
+   "Store paper records",
+   "Survive seasonal traffic peaks",
+   "Remove security"
+  ],
+  "answerIndex": 2,
+  "explanation": "Elastic resources handle peaks."
+ },
+ {
+  "text": "Cloud learning management systems let institutions:",
+  "options": [
+   "Deliver courses and manage student data without heavy equipment on site",
+   "Avoid teaching",
+   "Store only paper records",
+   "Remove all users"
+  ],
+  "answerIndex": 0,
+  "explanation": "Infrastructure is provided by the cloud."
+ },
+ {
+  "text": "Software as a service applications are:",
+  "options": [
+   "Software installed only on one PC",
+   "Hardware devices",
+   "Subscription based tools accessible from anywhere",
+   "Paper manuals"
+  ],
+  "answerIndex": 2,
+  "explanation": "SaaS is a common cloud pattern."
+ },
+ {
+  "text": "Before recommending cloud locally, an analyst should check:",
+  "options": [
+   "Only the colour scheme",
+   "Link reliability, bandwidth cost and whether data may legally leave the country",
+   "Only the number of developers",
+   "Nothing, cloud always works"
+  ],
+  "answerIndex": 1,
+  "explanation": "Local conditions affect cloud suitability."
+ },
+ {
+  "text": "Why can cloud billing be a concern for small local organisations?",
+  "options": [
+   "Cloud is always free",
+   "Services are often billed in foreign currency",
+   "It requires no connection",
+   "It removes all costs"
+  ],
+  "answerIndex": 1,
+  "explanation": "Exchange rates affect cost."
+ },
+ {
+  "text": "A school with an unreliable internet connection is considering cloud hosting. The main risk is:",
+  "options": [
+   "Too much scalability",
+   "The system becomes unreachable when the connection fails",
+   "Too little documentation",
+   "Excess interoperability"
+  ],
+  "answerIndex": 1,
+  "explanation": "Cloud is consumed over a connection."
+ },
+ {
+  "text": "The Internet of Things is described as:",
+  "options": [
+   "A list of websites",
+   "Connecting devices, sensors and systems so they communicate and act without a person in between",
+   "A social media platform",
+   "A programming language"
+  ],
+  "answerIndex": 1,
+  "explanation": "IoT systems need careful design for data, security and scale."
+ },
+ {
+  "text": "What are the three IoT design challenges?",
+  "options": [
+   "Data security, interoperability and scalability",
+   "Colour, font and layout",
+   "Budget, schedule and scope",
+   "Coding, testing and training"
+  ],
+  "answerIndex": 0,
+  "explanation": "These dominate IoT design."
+ },
+ {
+  "text": "Protecting sensitive information as it travels between devices is the IoT challenge of:",
+  "options": [
+   "Interoperability",
+   "Scalability",
+   "Throughput",
+   "Data security"
+  ],
+  "answerIndex": 3,
+  "explanation": "Data in transit must be protected."
+ },
+ {
+  "text": "Designing for the volume of data a large fleet of devices produces is the IoT challenge of:",
+  "options": [
+   "Interoperability",
+   "Data security",
+   "Scalability",
+   "Traceability"
+  ],
+  "answerIndex": 2,
+  "explanation": "Large fleets produce large data volumes."
+ },
+ {
+  "text": "Interoperability means:",
+  "options": [
+   "Devices never communicate",
+   "Devices and platforms from different sources work together",
+   "Only one manufacturer is used",
+   "Data is encrypted"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is a key IoT design challenge."
+ },
+ {
+  "text": "Thermostats, lighting and security cameras integrated together form:",
+  "options": [
+   "A smart home system",
+   "A CASE tool",
+   "A data dictionary",
+   "A Gantt chart"
+  ],
+  "answerIndex": 0,
+  "explanation": "A classic IoT application."
+ },
+ {
+  "text": "Wearable devices tracking vital signs and alerting providers are an IoT application in:",
+  "options": [
+   "Smart homes",
+   "Healthcare monitoring",
+   "Industrial automation",
+   "E commerce"
+  ],
+  "answerIndex": 1,
+  "explanation": "Patients wear connected devices."
+ },
+ {
+  "text": "Connected machinery used for predictive maintenance is an IoT application in:",
+  "options": [
+   "Healthcare monitoring",
+   "Smart homes",
+   "Online learning",
+   "Industrial automation"
+  ],
+  "answerIndex": 3,
+  "explanation": "IoT improves efficiency in industry."
+ },
+ {
+  "text": "A water tank level sensor that sends readings to a dashboard is an example of:",
+  "options": [
+   "An Internet of Things system",
+   "An upper CASE tool",
+   "A Gantt chart",
+   "A user manual"
+  ],
+  "answerIndex": 0,
+  "explanation": "Devices report data without human involvement."
+ },
+ {
+  "text": "Encrypting messages between clinic refrigerator sensors and the server addresses:",
+  "options": [
+   "Interoperability",
+   "Data security",
+   "Scalability",
+   "Throughput"
+  ],
+  "answerIndex": 1,
+  "explanation": "It protects data in transit."
+ },
+ {
+  "text": "Adopting a common communication standard for devices from different vendors addresses:",
+  "options": [
+   "Data security",
+   "Pay as you go",
+   "Interoperability",
+   "Traceability"
+  ],
+  "answerIndex": 2,
+  "explanation": "Standards help devices talk to each other."
+ },
+ {
+  "text": "A national rollout of ten thousand weather sensors must above all be designed for:",
+  "options": [
+   "A single user",
+   "Scalability",
+   "Paper storage",
+   "Manual readings"
+  ],
+  "answerIndex": 1,
+  "explanation": "Large fleets produce huge data volumes."
+ },
+ {
+  "text": "Which statement about CASE tools and AI is correct?",
+  "options": [
+   "Both make analysts unnecessary",
+   "Neither has any benefit",
+   "Both shorten work but neither replaces the analyst's judgement",
+   "CASE tools decide requirements automatically"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tools support people; people decide."
+ },
+ {
+  "text": "Machine learning in predictive modelling analyses:",
+  "options": [
+   "Historical data from similar systems",
+   "Only future data",
+   "Only hand drawn diagrams",
+   "Only user passwords"
+  ],
+  "answerIndex": 0,
+  "explanation": "History helps forecast failures."
+ },
+ {
+  "text": "Continuous integration platforms in the cloud support:",
+  "options": [
+   "Accessibility and collaboration for distributed teams",
+   "Only paper records",
+   "Removal of version control",
+   "Offline only working"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shared environments support teamwork."
+ },
+ {
+  "text": "Which combination correctly matches tool to stage?",
+  "options": [
+   "Selenium for requirements, Visual Paradigm for testing",
+   "Visual Paradigm for design, Selenium for testing",
+   "JIRA for feasibility, Rational Rose for debugging",
+   "Enterprise Architect for nothing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Upper tools for design, lower tools for testing."
+ },
+ {
+  "text": "A developer uses a test case generator during testing. This is:",
+  "options": [
+   "An upper CASE tool",
+   "An IoT device",
+   "A cloud region",
+   "A lower CASE tool"
+  ],
+  "answerIndex": 3,
+  "explanation": "Testing is a later stage."
+ },
+ {
+  "text": "An analyst uses a tool to draw ER diagrams and business process models. This is:",
+  "options": [
+   "A lower CASE tool",
+   "A debugger",
+   "A cloud billing system",
+   "An upper CASE tool"
+  ],
+  "answerIndex": 3,
+  "explanation": "Modelling is an early stage activity."
+ },
+ {
+  "text": "Which is the main reason cloud suits a start up with unpredictable demand?",
+  "options": [
+   "Scalability: resources grow and shrink with demand",
+   "It requires buying servers upfront",
+   "It prevents growth",
+   "It removes the need for an internet connection"
+  ],
+  "answerIndex": 0,
+  "explanation": "Elastic resources match uncertain demand."
+ },
+ {
+  "text": "Why might a hospital hesitate to put patient data in a foreign cloud region?",
+  "options": [
+   "Clouds cannot store data",
+   "Clouds are always slower than paper",
+   "Data may not legally be allowed to leave the country",
+   "Hospitals do not use data"
+  ],
+  "answerIndex": 2,
+  "explanation": "Data location rules must be checked."
+ },
+ {
+  "text": "In Activity 8.2, students must explain at least one AI application that:",
+  "options": [
+   "Is illegal",
+   "Has no name",
+   "Would not be worth using on their project",
+   "Replaces the analyst"
+  ],
+  "answerIndex": 2,
+  "explanation": "Honest assessment includes saying no."
+ },
+ {
+  "text": "The chapter's caution about CASE tools can be summarised as:",
+  "options": [
+   "CASE tools are always wrong",
+   "Diagrams are useless",
+   "Integrated tools understand requirements",
+   "A badly understood requirement drawn beautifully is still badly understood"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tools automate drawing, not thinking."
+ },
+ {
+  "text": "Natural language processing is defined as:",
+  "options": [
+   "A method of normalising databases",
+   "A cloud pricing model",
+   "Techniques that let software interpret ordinary human writing and speech",
+   "A testing type"
+  ],
+  "answerIndex": 2,
+  "explanation": "It powers automated requirements analysis."
+ },
+ {
+  "text": "Which is an example of AI supporting the testing stage?",
+  "options": [
+   "Drawing a Gantt chart by hand",
+   "Intelligent frameworks simulating real usage to produce high coverage tests",
+   "Interviewing users",
+   "Signing a contract"
+  ],
+  "answerIndex": 1,
+  "explanation": "AI can generate and run tests."
+ },
+ {
+  "text": "Which trend most reduces the need for heavy capital spending on hardware?",
+  "options": [
+   "Upper CASE tools",
+   "Interoperability standards",
+   "Paper prototyping",
+   "Cloud computing"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pay as you go replaces capital spending."
+ },
+ {
+  "text": "Healthcare monitoring devices are worn by patients and:",
+  "options": [
+   "Track vital signs and alert providers",
+   "Replace doctors entirely",
+   "Store paper files",
+   "Run CASE tools"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are an IoT application."
+ },
+ {
+  "text": "Which statement about IoT is true?",
+  "options": [
+   "The volume of data, security demands and scale require careful analysis and design",
+   "IoT systems need no design",
+   "IoT devices never share data",
+   "IoT only applies to games"
+  ],
+  "answerIndex": 0,
+  "explanation": "These factors make IoT design demanding."
+ }
+]
