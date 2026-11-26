@@ -1,0 +1,1124 @@
+[
+ {
+  "text": "In which year was the bipolar junction transistor discovered?",
+  "options": [
+   "1904",
+   "1965",
+   "1947",
+   "1958"
+  ],
+  "answerIndex": 2,
+  "explanation": "It was discovered at Bell Laboratories."
+ },
+ {
+  "text": "Who led the team that discovered the bipolar junction transistor?",
+  "options": [
+   "Jack Kilby",
+   "Gordon Moore",
+   "Robert Noyce",
+   "William B. Shockley"
+  ],
+  "answerIndex": 3,
+  "explanation": "He worked with John Bardeen and Walter Brattain."
+ },
+ {
+  "text": "Who invented the bipolar junction transistor?",
+  "options": [
+   "Jack Kilby and Robert Noyce",
+   "William Shockley, John Bardeen and Walter Brattain",
+   "Gordon Moore and Robert Noyce",
+   "Charles Babbage and Alan Turing"
+  ],
+  "answerIndex": 1,
+  "explanation": "They worked at Bell Laboratories."
+ },
+ {
+  "text": "At which laboratory was the transistor invented?",
+  "options": [
+   "Texas Instruments",
+   "Fairchild Semiconductor",
+   "Intel Corporation",
+   "Bell Laboratories"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bell Labs belonged to the American Telephone and Telegraph Company."
+ },
+ {
+  "text": "The invention of the transistor gave birth to a new field called",
+  "options": [
+   "Vacuum electronics",
+   "Solid state electronics",
+   "Electromechanics",
+   "Thermionics"
+  ],
+  "answerIndex": 1,
+  "explanation": "Electronics moved from tubes to semiconductors."
+ },
+ {
+  "text": "What device did bipolar junction transistors replace?",
+  "options": [
+   "Capacitors",
+   "Diodes",
+   "Integrated circuits",
+   "Vacuum tubes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tubes were bulky, power hungry and costly."
+ },
+ {
+  "text": "Which was a problem with vacuum tubes?",
+  "options": [
+   "They were power hungry, bulky and costly",
+   "They were too small to handle",
+   "They used too little power",
+   "They could not amplify"
+  ],
+  "answerIndex": 0,
+  "explanation": "Transistors solved these problems."
+ },
+ {
+  "text": "In what year did Shockley, Bardeen and Brattain receive the Nobel Prize in Physics?",
+  "options": [
+   "1947",
+   "1956",
+   "1965",
+   "1971"
+  ],
+  "answerIndex": 1,
+  "explanation": "For their research on semiconductors and the transistor effect."
+ },
+ {
+  "text": "The Nobel Prize for the transistor was awarded for",
+  "options": [
+   "The invention of the integrated circuit",
+   "The invention of the vacuum tube",
+   "Research on semiconductors and discovery of the transistor effect",
+   "Moore's law"
+  ],
+  "answerIndex": 2,
+  "explanation": "The 1956 Nobel Prize in Physics."
+ },
+ {
+  "text": "The inventors found that the flow of electricity through certain crystals could be controlled by",
+  "options": [
+   "Heating the crystal to melting point",
+   "Manipulating a barrier formed by electrons at the crystal surface",
+   "Shining light through a vacuum",
+   "Applying a magnetic field only"
+  ],
+  "answerIndex": 1,
+  "explanation": "This allowed them to build an amplifier."
+ },
+ {
+  "text": "The word transistor is derived from",
+  "options": [
+   "Transmission and resistance",
+   "Transfer and resistor",
+   "Transmit and register",
+   "Transistor and oscillator"
+  ],
+  "answerIndex": 1,
+  "explanation": "It transfers a low input resistance to a high output resistance."
+ },
+ {
+  "text": "Why was the name transistor chosen?",
+  "options": [
+   "It transmits radio signals",
+   "It transfers a low resistance at the input to a high resistance at the output",
+   "It translates binary to decimal",
+   "It stores resistance values"
+  ],
+  "answerIndex": 1,
+  "explanation": "This matches the Chapter Four definition."
+ },
+ {
+  "text": "Which is an advantage of solid state devices over vacuum tubes?",
+  "options": [
+   "They need a heated filament",
+   "They are sturdier, more reliable, smaller and cheaper",
+   "They consume more power",
+   "They cannot be made in batches"
+  ],
+  "answerIndex": 1,
+  "explanation": "They can also be produced in batches."
+ },
+ {
+  "text": "Who are credited with inventing the integrated circuit?",
+  "options": [
+   "William Shockley and Gordon Moore",
+   "Jack Kilby and Robert Noyce",
+   "John Bardeen and Walter Brattain",
+   "Bill Gates and Steve Jobs"
+  ],
+  "answerIndex": 1,
+  "explanation": "They worked independently."
+ },
+ {
+  "text": "Jack Kilby worked for",
+  "options": [
+   "Fairchild Semiconductor",
+   "Bell Laboratories",
+   "Intel",
+   "Texas Instruments"
+  ],
+  "answerIndex": 3,
+  "explanation": "Robert Noyce was at Fairchild Semiconductor."
+ },
+ {
+  "text": "Robert Noyce worked for",
+  "options": [
+   "Texas Instruments",
+   "Bell Laboratories",
+   "Fairchild Semiconductor",
+   "IBM"
+  ],
+  "answerIndex": 2,
+  "explanation": "He later co-founded Intel."
+ },
+ {
+  "text": "The key idea behind the integrated circuit was",
+  "options": [
+   "Laying thin metal interconnections directly onto the same semiconductor as the devices",
+   "Making transistors larger",
+   "Using vacuum tubes on a board",
+   "Replacing silicon with copper"
+  ],
+  "answerIndex": 0,
+  "explanation": "This removed the untidy wiring between components."
+ },
+ {
+  "text": "Before integrated circuits, the largest part of a circuit became",
+  "options": [
+   "The transistors themselves",
+   "The untidy wiring connecting the components",
+   "The power supply",
+   "The display"
+  ],
+  "answerIndex": 1,
+  "explanation": "Integration solved this problem."
+ },
+ {
+  "text": "Which material is used for the interconnections inside an integrated circuit?",
+  "options": [
+   "Gold only",
+   "Carbon",
+   "Glass",
+   "Aluminium or copper"
+  ],
+  "answerIndex": 3,
+  "explanation": "Thin metal tracks connect the components."
+ },
+ {
+  "text": "An integrated circuit is also popularly called a",
+  "options": [
+   "Valve",
+   "Tube",
+   "Relay",
+   "Chip"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is also called a microelectronic circuit."
+ },
+ {
+  "text": "An integrated circuit is enclosed in a boxed structure made of",
+  "options": [
+   "Glass with a vacuum inside",
+   "Copper with no pins",
+   "Wood",
+   "Resin or polymer with pins for inputs and outputs"
+  ],
+  "answerIndex": 3,
+  "explanation": "The pins connect it to the circuit board."
+ },
+ {
+  "text": "Integrated circuits can be broadly categorised into",
+  "options": [
+   "Analog and digital",
+   "Passive and active",
+   "Monolithic and discrete",
+   "Bipolar and unipolar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Analog ICs amplify; digital ICs switch."
+ },
+ {
+  "text": "Which is an example of an analog (linear) integrated circuit function?",
+  "options": [
+   "Logic gate",
+   "Memory",
+   "Microprocessor",
+   "Amplifier"
+  ],
+  "answerIndex": 3,
+  "explanation": "Oscillators and timers also work in analog mode."
+ },
+ {
+  "text": "Which is an example of a digital integrated circuit function?",
+  "options": [
+   "Audio amplifier",
+   "RF amplifier",
+   "Operational amplifier",
+   "Logic gate"
+  ],
+  "answerIndex": 3,
+  "explanation": "Memory and microprocessors are also digital."
+ },
+ {
+  "text": "The word monolithic means",
+  "options": [
+   "Many small stones",
+   "A thin metal layer",
+   "A vacuum chamber",
+   "A single massive stone or rock"
+  ],
+  "answerIndex": 3,
+  "explanation": "It comes from geology."
+ },
+ {
+  "text": "A monolithic integrated circuit is built on",
+  "options": [
+   "Multiple substrates",
+   "Metallic layers only",
+   "A printed circuit board",
+   "A single semiconductor base (a single chip)"
+  ],
+  "answerIndex": 3,
+  "explanation": "All components share one piece of silicon."
+ },
+ {
+  "text": "The most common semiconductor material used for integrated circuits is",
+  "options": [
+   "Germanium",
+   "Gallium arsenide",
+   "Silicon",
+   "Copper"
+  ],
+  "answerIndex": 2,
+  "explanation": "Silicon also oxidises readily, which helps fabrication."
+ },
+ {
+  "text": "Which of these is a discrete component?",
+  "options": [
+   "A microprocessor",
+   "A system on a chip",
+   "A resistor",
+   "A VLSI memory"
+  ],
+  "answerIndex": 2,
+  "explanation": "Discrete components are separate individual parts."
+ },
+ {
+  "text": "Which is an advantage of discrete components?",
+  "options": [
+   "Faults are easy to trace and faulty parts easy to replace",
+   "They occupy very little space",
+   "They use very little power",
+   "They are fast to assemble in large quantities"
+  ],
+  "answerIndex": 0,
+  "explanation": "Large size and hand assembly help repair."
+ },
+ {
+  "text": "Which is a disadvantage of discrete component circuits?",
+  "options": [
+   "They are impossible to repair",
+   "They occupy a lot of space and consume high power",
+   "They cannot be used for prototypes",
+   "They cannot be assembled by hand"
+  ],
+  "answerIndex": 1,
+  "explanation": "They are also slow to manufacture in bulk."
+ },
+ {
+  "text": "Discrete components are particularly useful for",
+  "options": [
+   "Mass-produced smartphones",
+   "Teaching and prototype work",
+   "Wafer scale supercomputers",
+   "Satellite processors"
+  ],
+  "answerIndex": 1,
+  "explanation": "They can be handled and changed easily."
+ },
+ {
+  "text": "Active components are those that",
+  "options": [
+   "Cannot produce any gain",
+   "Can produce gain in voltage or current",
+   "Only store energy",
+   "Only dissipate energy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Examples are BJTs and FETs."
+ },
+ {
+  "text": "Which of the following is a passive component?",
+  "options": [
+   "BJT",
+   "Resistor",
+   "FET",
+   "Operational amplifier"
+  ],
+  "answerIndex": 1,
+  "explanation": "Passive components give no gain."
+ },
+ {
+  "text": "Which of the following is an active component?",
+  "options": [
+   "Field effect transistor",
+   "Capacitor",
+   "Inductor",
+   "Resistor"
+  ],
+  "answerIndex": 0,
+  "explanation": "It can amplify."
+ },
+ {
+  "text": "As a rule of thumb, passive components generally have",
+  "options": [
+   "One terminal",
+   "Two terminals",
+   "Three terminals",
+   "Four terminals"
+  ],
+  "answerIndex": 1,
+  "explanation": "Active components generally have three or more."
+ },
+ {
+  "text": "Most passive components show characteristics in the",
+  "options": [
+   "Non-linear range",
+   "Breakdown range",
+   "Negative resistance range",
+   "Linear range"
+  ],
+  "answerIndex": 3,
+  "explanation": "Active components show non-linear characteristics."
+ },
+ {
+  "text": "What is the thin slice of semiconductor used for IC fabrication called?",
+  "options": [
+   "Chip",
+   "Wafer",
+   "Crystal",
+   "Module"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is also called a slice or substrate."
+ },
+ {
+  "text": "Another name for the wafer is",
+  "options": [
+   "Substrate",
+   "Package",
+   "Socket",
+   "Pin"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the base on which the IC is fabricated."
+ },
+ {
+  "text": "One mil equals",
+  "options": [
+   "One millimetre",
+   "One micrometre",
+   "One centimetre",
+   "One thousandth of an inch (0.0254 mm)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Wafers are a few mils thick."
+ },
+ {
+  "text": "A chip is",
+  "options": [
+   "An uncut silicon ingot",
+   "A blank wafer",
+   "An entire integrated circuit embedded on a small piece of wafer",
+   "A discrete resistor"
+  ],
+  "answerIndex": 2,
+  "explanation": "It can contain millions of transistors."
+ },
+ {
+  "text": "The flat cut on one side of a wafer indicates",
+  "options": [
+   "The crystallographic orientation or processing side",
+   "The wafer's price",
+   "The number of chips on it",
+   "That it is damaged"
+  ],
+  "answerIndex": 0,
+  "explanation": "It guides processing."
+ },
+ {
+  "text": "The standard silicon wafer diameters range from about",
+  "options": [
+   "1 mm to 5 mm",
+   "1 m to 3 m",
+   "25.4 mm to 300 mm",
+   "500 mm to 1000 mm"
+  ],
+  "answerIndex": 2,
+  "explanation": "One inch to twelve inches."
+ },
+ {
+  "text": "Fabrication lines are named after",
+  "options": [
+   "The number of workers",
+   "The size of wafer they process",
+   "The city they are in",
+   "The colour of the wafers"
+  ],
+  "answerIndex": 1,
+  "explanation": "For example, a 200 mm process line."
+ },
+ {
+  "text": "Why do manufacturers want to process larger wafers?",
+  "options": [
+   "More chips per run (high throughput), reducing cost",
+   "Larger wafers are lighter",
+   "Larger wafers need no automation",
+   "To make each chip bigger"
+  ],
+  "answerIndex": 0,
+  "explanation": "It requires fully automated plants."
+ },
+ {
+  "text": "Which is a problem with very large wafers such as 450 mm?",
+  "options": [
+   "They are too small to process",
+   "They may crack under their own weight during handling",
+   "They cannot be doped",
+   "They contain no silicon"
+  ],
+  "answerIndex": 1,
+  "explanation": "Added complexity can also make them uneconomic."
+ },
+ {
+  "text": "Which IC package has two rows of legs evenly divided on both sides?",
+  "options": [
+   "Single in-line package (SIP)",
+   "Pin grid array (PGA)",
+   "TO-92",
+   "Dual in-line package (DIP)"
+  ],
+  "answerIndex": 3,
+  "explanation": "DIPs typically have 8 to 40 legs."
+ },
+ {
+  "text": "Which IC package has just one row of legs like a comb?",
+  "options": [
+   "Dual in-line package (DIP)",
+   "Pin grid array (PGA)",
+   "Ball grid array",
+   "Single in-line package (SIP)"
+  ],
+  "answerIndex": 3,
+  "explanation": "The pins are in a single straight line."
+ },
+ {
+  "text": "Which IC package has pins arranged in concentric squares on all sides?",
+  "options": [
+   "DIP",
+   "SIP",
+   "Pin grid array (PGA)",
+   "TO-220"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mostly found as chipsets on computer motherboards."
+ },
+ {
+  "text": "Which package forms the bulk of IC packages in the world?",
+  "options": [
+   "PGA",
+   "DIP",
+   "SIP",
+   "TO-3"
+  ],
+  "answerIndex": 1,
+  "explanation": "It has a traditional bug-like structure."
+ },
+ {
+  "text": "A DIP integrated circuit typically has",
+  "options": [
+   "8 to 40 legs",
+   "Exactly 3 legs",
+   "1 leg",
+   "Over 1000 legs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Divided evenly between two sides."
+ },
+ {
+  "text": "Which two problems of discrete circuits did ICs solve?",
+  "options": [
+   "Too few components and too low cost",
+   "Too many soldered joints and a very large footprint",
+   "Excess speed and low power",
+   "Lack of heat and lack of noise"
+  ],
+  "answerIndex": 1,
+  "explanation": "ICs also offered low cost and higher speed."
+ },
+ {
+  "text": "Why are integrated circuits more reliable than discrete circuits?",
+  "options": [
+   "They have more soldered joints",
+   "They are larger",
+   "They run hotter",
+   "There are no soldered joints inside, so no dry joints or shorts"
+  ],
+  "answerIndex": 3,
+  "explanation": "Reliable operation over long periods."
+ },
+ {
+  "text": "Why can integrated circuits withstand harsher environments than discrete systems?",
+  "options": [
+   "They are made of copper",
+   "They are encapsulated with a silicon oxide layer during manufacture",
+   "They contain a vacuum",
+   "They are bigger"
+  ],
+  "answerIndex": 1,
+  "explanation": "The oxide protects the components."
+ },
+ {
+  "text": "Why are integrated circuits cheap to produce?",
+  "options": [
+   "They are hand-assembled",
+   "They use no silicon",
+   "They are fabricated in bulk",
+   "Each one is custom made"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bulk production also keeps defects low."
+ },
+ {
+  "text": "Which is an advantage of integrated circuits?",
+  "options": [
+   "Easy replacement of a single internal component",
+   "Built-in large transformers",
+   "Very low power consumption even in complex operations",
+   "Very high power handling"
+  ],
+  "answerIndex": 2,
+  "explanation": "This saves energy and cost."
+ },
+ {
+  "text": "If one component inside an integrated circuit fails",
+  "options": [
+   "Only that component is replaced",
+   "The IC repairs itself",
+   "The whole device must be replaced",
+   "The circuit works normally"
+  ],
+  "answerIndex": 2,
+  "explanation": "This is a limitation of ICs."
+ },
+ {
+  "text": "Which component cannot be fabricated inside an integrated circuit?",
+  "options": [
+   "Transistors",
+   "Resistors",
+   "Transformers and inductors",
+   "Diodes"
+  ],
+  "answerIndex": 2,
+  "explanation": "They must be added as external discrete parts."
+ },
+ {
+  "text": "Capacitors fabricated inside integrated circuits",
+  "options": [
+   "Can be of any size",
+   "Are always larger than discrete capacitors",
+   "Have limited capacity, so external capacitors are sometimes needed",
+   "Are not possible at all"
+  ],
+  "answerIndex": 2,
+  "explanation": "Large capacitors stay outside the chip."
+ },
+ {
+  "text": "Why are vacuum tubes still used in some high power applications such as radar?",
+  "options": [
+   "Vacuum tubes are smaller",
+   "Integrated circuits can handle only very small amounts of power",
+   "Integrated circuits cannot work at all at high frequency",
+   "Vacuum tubes use less power"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is a limitation in military hardware too."
+ },
+ {
+  "text": "Which is a limitation of integrated circuits?",
+  "options": [
+   "They are too large",
+   "Their parameters and components cannot be changed after manufacture",
+   "They use too much power",
+   "They are unreliable because of many solder joints"
+  ],
+  "answerIndex": 1,
+  "explanation": "A different device must be bought instead."
+ },
+ {
+  "text": "On a scrap circuit board, which component is usually found outside the chips because it could not be integrated?",
+  "options": [
+   "A transistor",
+   "A logic gate",
+   "A small resistor inside the IC",
+   "An inductor or large capacitor"
+  ],
+  "answerIndex": 3,
+  "explanation": "These cannot be fabricated within ICs."
+ },
+ {
+  "text": "SSI stands for",
+  "options": [
+   "Small scale integration",
+   "Single silicon integration",
+   "Standard system integration",
+   "Surface soldered IC"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fewer than 100 components."
+ },
+ {
+  "text": "Small scale integration (SSI) has",
+  "options": [
+   "Fewer than 100 components, typically about 10 gates",
+   "More than 300 000 components",
+   "Between 500 and 300 000 components",
+   "More than 1 500 000 components"
+  ],
+  "answerIndex": 0,
+  "explanation": "The simplest ICs, such as basic gate packages."
+ },
+ {
+  "text": "Medium scale integration (MSI) has",
+  "options": [
+   "Fewer than 10 components",
+   "More than 1 500 000 components",
+   "Fewer than 500 components, between 10 and 100 gates",
+   "An entire wafer per chip"
+  ],
+  "answerIndex": 2,
+  "explanation": "The next step after SSI."
+ },
+ {
+  "text": "Large scale integration (LSI) has",
+  "options": [
+   "Between 500 and 300 000 components, more than 100 gates",
+   "Fewer than 100 components",
+   "More than 1 500 000 components",
+   "Only one transistor"
+  ],
+  "answerIndex": 0,
+  "explanation": "It comes between MSI and VLSI."
+ },
+ {
+  "text": "Very large scale integration (VLSI) has",
+  "options": [
+   "Fewer than 500 components",
+   "About 10 gates",
+   "Exactly 1000 components",
+   "More than 300 000 components per chip"
+  ],
+  "answerIndex": 3,
+  "explanation": "Microprocessors are VLSI devices."
+ },
+ {
+  "text": "Ultra large scale integration (ULSI) has",
+  "options": [
+   "Fewer than 100 components",
+   "More than 1 500 000 components per chip",
+   "Between 500 and 300 000 components",
+   "Fewer than 500 components"
+  ],
+  "answerIndex": 1,
+  "explanation": "It goes beyond VLSI."
+ },
+ {
+  "text": "Which is the correct order of increasing integration?",
+  "options": [
+   "MSI, SSI, VLSI, LSI, ULSI",
+   "ULSI, VLSI, LSI, MSI, SSI",
+   "LSI, SSI, MSI, ULSI, VLSI",
+   "SSI, MSI, LSI, VLSI, ULSI"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each scale contains more components per chip."
+ },
+ {
+  "text": "Wafer scale integration (WSI) uses",
+  "options": [
+   "One transistor per wafer",
+   "A single in-line package",
+   "An entire silicon wafer to make a single super chip",
+   "Discrete components only"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is used in parallel supercomputers."
+ },
+ {
+  "text": "A system on a chip (SoC) is",
+  "options": [
+   "A chip with only one logic gate",
+   "A single chip containing all the components of a complete computer",
+   "A discrete transistor",
+   "A vacuum tube on silicon"
+  ],
+  "answerIndex": 1,
+  "explanation": "It lowers cost and power consumption."
+ },
+ {
+  "text": "A three-dimensional integrated circuit (3D-IC)",
+  "options": [
+   "Is a flat single-layer chip",
+   "Integrates layers of active components vertically and horizontally",
+   "Contains only passive components",
+   "Is a discrete transistor stack"
+  ],
+  "answerIndex": 1,
+  "explanation": "It offers very low power consumption."
+ },
+ {
+  "text": "What is the first step in integrated circuit fabrication?",
+  "options": [
+   "Packaging",
+   "Scribing and cleaving",
+   "Etching",
+   "Ingot growth"
+  ],
+  "answerIndex": 3,
+  "explanation": "A nearly perfect silicon crystal is grown."
+ },
+ {
+  "text": "Another name for a silicon ingot is a",
+  "options": [
+   "Die",
+   "Wafer",
+   "Boule",
+   "Mask"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is grown from a seed crystal."
+ },
+ {
+  "text": "The process of growing a silicon ingot by slowly pulling a seed crystal from molten silicon is the",
+  "options": [
+   "Photolithography process",
+   "Sputtering process",
+   "Epitaxy process",
+   "Czochralski process"
+  ],
+  "answerIndex": 3,
+  "explanation": "The ingot is about one metre long."
+ },
+ {
+  "text": "When are dopants added during ingot growth?",
+  "options": [
+   "After the chip is packaged",
+   "During scribing",
+   "After etching",
+   "To the molten material before growth"
+  ],
+  "answerIndex": 3,
+  "explanation": "They are always added to the melt first."
+ },
+ {
+  "text": "How are ingots cut into wafers?",
+  "options": [
+   "With scissors",
+   "With a diamond-tipped saw",
+   "By melting",
+   "By etching"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wafers are 0.5 mm to 1 mm thick."
+ },
+ {
+  "text": "After sawing, wafers are",
+  "options": [
+   "Immediately packaged",
+   "Melted back down",
+   "Painted",
+   "Cleaned chemically and polished"
+  ],
+  "answerIndex": 3,
+  "explanation": "The surface must be extremely smooth."
+ },
+ {
+  "text": "Photolithography is used to",
+  "options": [
+   "Transfer the circuit layout onto the wafer surface",
+   "Grow the silicon ingot",
+   "Cut the wafer into chips",
+   "Test the finished chip"
+  ],
+  "answerIndex": 0,
+  "explanation": "It uses masks and mask aligners."
+ },
+ {
+  "text": "Etching is the step that",
+  "options": [
+   "Adds a layer of oxide",
+   "Removes excess material from the wafer",
+   "Grows the ingot",
+   "Packages the chip"
+  ],
+  "answerIndex": 1,
+  "explanation": "It can be dry or wet."
+ },
+ {
+  "text": "Reactive ion etching is an example of",
+  "options": [
+   "Wet etching",
+   "Dry etching",
+   "Thermal oxidation",
+   "Ion implantation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Accelerated ions eject unwanted material."
+ },
+ {
+  "text": "Wet etching uses",
+  "options": [
+   "A chemical called an etchant",
+   "Accelerated ions",
+   "A diamond saw",
+   "Molten silicon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The etchant must suit the material and photoresist."
+ },
+ {
+  "text": "Thermal oxidation grows a layer of",
+  "options": [
+   "Copper",
+   "Silicon dioxide to protect the components",
+   "Gallium arsenide",
+   "Photoresist"
+  ],
+  "answerIndex": 1,
+  "explanation": "The wafer is heated to 900–1200 °C."
+ },
+ {
+  "text": "Thermal oxidation is done at about",
+  "options": [
+   "900 to 1200 degrees Celsius",
+   "25 degrees Celsius",
+   "100 degrees Celsius",
+   "5000 degrees Celsius"
+  ],
+  "answerIndex": 0,
+  "explanation": "In dry oxygen or wet steam."
+ },
+ {
+  "text": "One reason silicon is the preferred substrate is that",
+  "options": [
+   "It is a metal",
+   "It does not oxidise",
+   "It oxidises readily to form a protective layer",
+   "It is liquid at room temperature"
+  ],
+  "answerIndex": 2,
+  "explanation": "Silicon dioxide is an excellent insulator."
+ },
+ {
+  "text": "Dopant diffusion introduces impurities by",
+  "options": [
+   "Sawing the wafer",
+   "Heating the substrate in an atmosphere of dopant atoms",
+   "Accelerating ions at the wafer",
+   "Packaging the chip"
+  ],
+  "answerIndex": 1,
+  "explanation": "The atoms move down a concentration gradient."
+ },
+ {
+  "text": "In ion implantation, dopant atoms",
+  "options": [
+   "Are accelerated and embed themselves by their kinetic energy",
+   "Diffuse slowly by heating only",
+   "Are painted on",
+   "Are removed from the wafer"
+  ],
+  "answerIndex": 0,
+  "explanation": "It minimises lateral diffusion."
+ },
+ {
+  "text": "Why is ion implantation preferred to diffusion?",
+  "options": [
+   "It is cheaper and needs no equipment",
+   "It removes material",
+   "Lateral diffusion is minimised",
+   "It grows the ingot"
+  ],
+  "answerIndex": 2,
+  "explanation": "Dopants go precisely where intended."
+ },
+ {
+  "text": "Sputtering is a form of",
+  "options": [
+   "Chemical deposition",
+   "Wet etching",
+   "Ion implantation",
+   "Physical deposition"
+  ],
+  "answerIndex": 3,
+  "explanation": "A target is bombarded and ejected atoms stick to the wafer."
+ },
+ {
+  "text": "Epitaxy is",
+  "options": [
+   "Deposition of a crystalline layer in the same orientation as the substrate",
+   "Cutting the wafer into chips",
+   "Removing material with acid",
+   "Testing chips for faults"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a specialised deposition method."
+ },
+ {
+  "text": "Scribing and cleaving",
+  "options": [
+   "Grow the ingot",
+   "Add dopants",
+   "Separate the processed wafer into individual chips (dice)",
+   "Deposit metal layers"
+  ],
+  "answerIndex": 2,
+  "explanation": "Scribing grooves the wafer; cleaving breaks it."
+ },
+ {
+  "text": "What is the final stage of IC fabrication?",
+  "options": [
+   "Ingot growth",
+   "Photolithography",
+   "Packaging",
+   "Thermal oxidation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The die is encased and given pins."
+ },
+ {
+  "text": "The package protects the chip from",
+  "options": [
+   "Electric current",
+   "Being used in circuits",
+   "Physical damage, corrosion and short circuiting",
+   "Light only"
+  ],
+  "answerIndex": 2,
+  "explanation": "It also provides electrical contacts."
+ },
+ {
+  "text": "Moore's law states that the number of transistors in a dense IC",
+  "options": [
+   "Halves every two years",
+   "Doubles every ten years",
+   "Stays constant",
+   "Doubles approximately every two years"
+  ],
+  "answerIndex": 3,
+  "explanation": "It has proved remarkably accurate."
+ },
+ {
+  "text": "Who formulated Moore's law?",
+  "options": [
+   "William Shockley",
+   "Gordon E. Moore, co-founder of Intel",
+   "Jack Kilby",
+   "John Bardeen"
+  ],
+  "answerIndex": 1,
+  "explanation": "He described the trend in 1965."
+ },
+ {
+  "text": "In what year was Moore's law first described?",
+  "options": [
+   "1965",
+   "1947",
+   "1956",
+   "2000"
+  ],
+  "answerIndex": 0,
+  "explanation": "In an article by Gordon Moore."
+ },
+ {
+  "text": "What effect has Moore's law had on the electronics industry?",
+  "options": [
+   "Prices rose steadily",
+   "Prices fell sharply while quality, speed and storage improved",
+   "Devices became larger",
+   "Digital electronics disappeared"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is still used to set research targets."
+ },
+ {
+  "text": "The output of a linear integrated circuit",
+  "options": [
+   "Has only two states",
+   "Can vary continuously with the input",
+   "Is always zero",
+   "Is always binary"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ideally output against input is a straight line."
+ },
+ {
+  "text": "Digital integrated circuits operate",
+  "options": [
+   "Over a continuous range of levels",
+   "Only at radio frequencies",
+   "Without power",
+   "At only a few predefined levels or states"
+  ],
+  "answerIndex": 3,
+  "explanation": "Logic gates are their building blocks."
+ },
+ {
+  "text": "Which of these is a linear integrated circuit met in this course?",
+  "options": [
+   "The 7400 NAND gate",
+   "The 7432 OR gate",
+   "The 7404 inverter",
+   "The 741 operational amplifier"
+  ],
+  "answerIndex": 3,
+  "explanation": "The 555 timer is also covered."
+ },
+ {
+  "text": "Which of these is a digital integrated circuit from the 74XX series?",
+  "options": [
+   "7408",
+   "741",
+   "555",
+   "LM317"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 7400, 7432, 7404, 7408 and 7486 are logic ICs."
+ },
+ {
+  "text": "Which of these is a typical use of digital ICs?",
+  "options": [
+   "Audio frequency amplifiers",
+   "RF amplifiers",
+   "Operational amplifiers",
+   "Flip-flops, counters and shift registers"
+  ],
+  "answerIndex": 3,
+  "explanation": "Digital ICs work with binary data."
+ },
+ {
+  "text": "Why do all modern information technology devices depend on integrated circuits?",
+  "options": [
+   "They contain vacuum tubes",
+   "They avoid the use of silicon",
+   "They only work at high power",
+   "ICs make fast, compact and low-power electronics possible"
+  ],
+  "answerIndex": 3,
+  "explanation": "Computers, phones and satellites all rely on them."
+ }
+]

@@ -1,0 +1,1047 @@
+[
+ {
+  "text": "What is a rectifier?",
+  "options": [
+   "A device that converts d.c. into a.c.",
+   "A semiconductor device that converts alternating current into direct current",
+   "A device that increases a.c. voltage",
+   "A device that stores electrical charge"
+  ],
+  "answerIndex": 1,
+  "explanation": "A diode is the usual rectifying device."
+ },
+ {
+  "text": "What is the purpose of a rectifier in electronic equipment?",
+  "options": [
+   "To provide the continuous d.c. voltage needed to run electronic circuits",
+   "To convert d.c. into a.c.",
+   "To amplify electrical signals",
+   "To raise the mains voltage"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most electronic circuits need d.c."
+ },
+ {
+  "text": "Which semiconductor device is commonly used as a rectifier?",
+  "options": [
+   "Capacitor",
+   "Resistor",
+   "Inductor",
+   "Diode"
+  ],
+  "answerIndex": 3,
+  "explanation": "The diode conducts in one direction only."
+ },
+ {
+  "text": "The mains supply in Uganda alternates at a frequency of",
+  "options": [
+   "50 Hz",
+   "60 Hz",
+   "100 Hz",
+   "25 Hz"
+  ],
+  "answerIndex": 0,
+  "explanation": "The mains completes 50 cycles every second."
+ },
+ {
+  "text": "The output of a rectifier on its own is best described as",
+  "options": [
+   "Perfectly smooth d.c.",
+   "Pulsating d.c. that rises and falls between zero and a peak",
+   "Pure a.c.",
+   "A square wave at 1 kHz"
+  ],
+  "answerIndex": 1,
+  "explanation": "A filter is needed to smooth it."
+ },
+ {
+  "text": "In a complete d.c. power supply, which stage comes immediately after the rectifier?",
+  "options": [
+   "The transformer",
+   "The mains plug",
+   "The filter",
+   "The amplifier"
+  ],
+  "answerIndex": 2,
+  "explanation": "The filter smooths the rectifier output."
+ },
+ {
+  "text": "How many diodes does a half wave rectifier use?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the simplest rectifier circuit."
+ },
+ {
+  "text": "How many diodes does a centre tap full wave rectifier use?",
+  "options": [
+   "Two",
+   "One",
+   "Three",
+   "Four"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each diode is fed by one half of the secondary."
+ },
+ {
+  "text": "How many diodes does a bridge full wave rectifier use?",
+  "options": [
+   "One",
+   "Four",
+   "Two",
+   "Six"
+  ],
+  "answerIndex": 1,
+  "explanation": "The four diodes are arranged in a diamond."
+ },
+ {
+  "text": "In a half wave rectifier, the diode conducts during",
+  "options": [
+   "The negative half cycles only",
+   "Both half cycles",
+   "The positive half cycles only",
+   "Neither half cycle"
+  ],
+  "answerIndex": 2,
+  "explanation": "During the negative half cycle the diode is reverse biased."
+ },
+ {
+  "text": "What happens to the negative half cycles in a half wave rectifier?",
+  "options": [
+   "They are suppressed, so no voltage appears across the load",
+   "They are inverted and added to the output",
+   "They are doubled",
+   "They pass straight through to the load"
+  ],
+  "answerIndex": 0,
+  "explanation": "The reverse-biased diode blocks them."
+ },
+ {
+  "text": "During the positive half cycle of a half wave rectifier, the diode is",
+  "options": [
+   "Reverse biased",
+   "In breakdown",
+   "Open-circuited",
+   "Forward biased, because the anode is positive with respect to the cathode"
+  ],
+  "answerIndex": 3,
+  "explanation": "It conducts and current flows through the load."
+ },
+ {
+  "text": "What is the maximum efficiency of a half wave rectifier?",
+  "options": [
+   "81.2 percent",
+   "50 percent",
+   "100 percent",
+   "40.6 percent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Less than half the input power reaches the load as d.c."
+ },
+ {
+  "text": "What is the main reason the half wave rectifier has low efficiency?",
+  "options": [
+   "It uses four diodes",
+   "It needs a centre tapped transformer",
+   "It delivers nothing to the load for half of every cycle",
+   "Its output frequency is 100 Hz"
+  ],
+  "answerIndex": 2,
+  "explanation": "Half of the input waveform is wasted."
+ },
+ {
+  "text": "Which is an advantage of the half wave rectifier?",
+  "options": [
+   "It has the highest efficiency",
+   "It is the simplest and cheapest rectifier",
+   "It has the lowest ripple factor",
+   "Its output frequency is 100 Hz"
+  ],
+  "answerIndex": 1,
+  "explanation": "It uses only one diode and no centre tap."
+ },
+ {
+  "text": "Which is a disadvantage of the half wave rectifier?",
+  "options": [
+   "It needs four diodes",
+   "It needs a centre tapped transformer",
+   "Its diodes must withstand 2Vm",
+   "It has a high ripple factor of 1.21"
+  ],
+  "answerIndex": 3,
+  "explanation": "The rough output needs a large filter."
+ },
+ {
+  "text": "The half wave rectifier is suitable where",
+  "options": [
+   "Only a small current is needed and output quality matters little",
+   "A very smooth high-current supply is needed",
+   "A laboratory amplifier must be powered",
+   "Maximum efficiency is essential"
+  ],
+  "answerIndex": 0,
+  "explanation": "Example: a cheap torch battery charger."
+ },
+ {
+  "text": "The output frequency of a half wave rectifier on a 50 Hz supply is",
+  "options": [
+   "100 Hz",
+   "25 Hz",
+   "200 Hz",
+   "50 Hz"
+  ],
+  "answerIndex": 3,
+  "explanation": "It gives one pulse per supply cycle."
+ },
+ {
+  "text": "The output frequency of a full wave rectifier on a 50 Hz supply is",
+  "options": [
+   "50 Hz",
+   "25 Hz",
+   "100 Hz",
+   "150 Hz"
+  ],
+  "answerIndex": 2,
+  "explanation": "It gives two pulses per supply cycle."
+ },
+ {
+  "text": "A full wave rectifier is one that",
+  "options": [
+   "Uses only the positive half cycles",
+   "Uses only the negative half cycles",
+   "Uses both half cycles of the a.c. input to produce the d.c. output",
+   "Converts d.c. to a.c."
+  ],
+  "answerIndex": 2,
+  "explanation": "Both the centre tap and bridge circuits are full wave."
+ },
+ {
+  "text": "The centre tap full wave rectifier requires",
+  "options": [
+   "A transformer with no secondary",
+   "A transformer with a connection brought out from the middle of its secondary",
+   "Four diodes in a diamond",
+   "No transformer at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "The middle connection is the centre tap."
+ },
+ {
+  "text": "In a centre tap rectifier, during the positive half cycle",
+  "options": [
+   "D2 conducts and D1 is reverse biased",
+   "D1 conducts and D2 is reverse biased",
+   "Both diodes conduct",
+   "Neither diode conducts"
+  ],
+  "answerIndex": 1,
+  "explanation": "The diodes take turns."
+ },
+ {
+  "text": "In a centre tap rectifier, during the negative half cycle",
+  "options": [
+   "D2 conducts and D1 is reverse biased",
+   "D1 conducts and D2 is reverse biased",
+   "Both diodes conduct",
+   "No current flows in the load"
+  ],
+  "answerIndex": 0,
+  "explanation": "D2 now supplies the load."
+ },
+ {
+  "text": "Why is the output of a centre tap rectifier direct current?",
+  "options": [
+   "The load current flows in the same direction in both half cycles",
+   "The load current reverses every half cycle",
+   "Only one half cycle is used",
+   "The transformer converts a.c. to d.c."
+  ],
+  "answerIndex": 0,
+  "explanation": "Current always enters the load from the same side and returns to the centre tap."
+ },
+ {
+  "text": "In a centre tap rectifier, each diode uses",
+  "options": [
+   "Only half of the secondary winding",
+   "The whole secondary winding",
+   "The primary winding",
+   "No part of the transformer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The centre tap divides the secondary into two halves."
+ },
+ {
+  "text": "The peak inverse voltage on each diode in a centre tap rectifier is",
+  "options": [
+   "Vm",
+   "2Vm",
+   "Vm/2",
+   "4Vm"
+  ],
+  "answerIndex": 1,
+  "explanation": "The non-conducting diode sees the voltage of the whole secondary."
+ },
+ {
+  "text": "What is the main drawback of the centre tap rectifier?",
+  "options": [
+   "It uses four diodes",
+   "Its efficiency is only 40.6 percent",
+   "It needs a centre tapped transformer, which is more expensive and harder to obtain",
+   "Its ripple factor is 1.21"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ordinary transformers are cheaper."
+ },
+ {
+  "text": "In a bridge rectifier, during the positive half cycle",
+  "options": [
+   "All four diodes conduct",
+   "D1 and D2 conduct in series while D3 and D4 are reverse biased",
+   "Only D1 conducts",
+   "D3 and D4 conduct while D1 and D2 are off"
+  ],
+  "answerIndex": 1,
+  "explanation": "A pair of diodes conducts in each half cycle."
+ },
+ {
+  "text": "In a bridge rectifier, during the negative half cycle",
+  "options": [
+   "D1 and D2 conduct",
+   "D3 and D4 conduct while D1 and D2 are reverse biased",
+   "No diode conducts",
+   "All four diodes are reverse biased"
+  ],
+  "answerIndex": 1,
+  "explanation": "The other pair takes over, keeping load current in the same direction."
+ },
+ {
+  "text": "In a bridge rectifier, the a.c. supply is connected to",
+  "options": [
+   "The two corners where the cathodes meet",
+   "Two opposite corners of the diamond",
+   "The positive and negative output terminals",
+   "One corner only"
+  ],
+  "answerIndex": 1,
+  "explanation": "The d.c. output is taken from the other two corners."
+ },
+ {
+  "text": "In a bridge rectifier, the positive d.c. output is taken from the corner where",
+  "options": [
+   "The anodes meet",
+   "The a.c. supply enters",
+   "The cathodes meet",
+   "The transformer centre tap connects"
+  ],
+  "answerIndex": 2,
+  "explanation": "The anode corner gives the negative output."
+ },
+ {
+  "text": "The peak inverse voltage on each diode of a bridge rectifier is",
+  "options": [
+   "2Vm",
+   "Vm/2",
+   "3Vm",
+   "Vm"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each diode sees only one peak value."
+ },
+ {
+  "text": "How many diodes are in the current path at any moment in a bridge rectifier?",
+  "options": [
+   "One",
+   "Three",
+   "Two",
+   "Four"
+  ],
+  "answerIndex": 2,
+  "explanation": "So there are two forward voltage drops."
+ },
+ {
+  "text": "How many diodes are in the current path at any moment in a centre tap rectifier?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only one forward voltage drop occurs."
+ },
+ {
+  "text": "Which is an advantage of the bridge rectifier over the centre tap rectifier?",
+  "options": [
+   "It does not need a centre tapped transformer",
+   "It uses fewer diodes",
+   "It has only one forward voltage drop",
+   "Its diodes need a 2Vm rating"
+  ],
+  "answerIndex": 0,
+  "explanation": "An ordinary transformer can be used."
+ },
+ {
+  "text": "Why does the bridge rectifier use the transformer more efficiently than the centre tap?",
+  "options": [
+   "Only half the winding is used at any moment",
+   "It needs no secondary winding",
+   "The whole secondary winding is used in both half cycles",
+   "It uses the primary winding as well"
+  ],
+  "answerIndex": 2,
+  "explanation": "The centre tap circuit uses only half the winding at a time."
+ },
+ {
+  "text": "Bridge rectifiers are commonly sold as",
+  "options": [
+   "Two separate packages",
+   "A single sealed package with four leads",
+   "A vacuum tube",
+   "A centre tapped transformer"
+  ],
+  "answerIndex": 1,
+  "explanation": "Two leads are marked ~ for a.c. and two marked + and − for d.c."
+ },
+ {
+  "text": "On a bridge rectifier package, the leads marked with tilde (~) signs are for",
+  "options": [
+   "The positive d.c. output",
+   "The negative d.c. output",
+   "The a.c. transformer connections",
+   "The filter capacitor only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The + and − leads give the d.c. output."
+ },
+ {
+  "text": "What is the most common beginner error when wiring a bridge rectifier package?",
+  "options": [
+   "Using too large a load resistor",
+   "Mixing up the a.c. and d.c. leads",
+   "Using a transformer",
+   "Measuring with a voltmeter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Always read the markings on the package."
+ },
+ {
+  "text": "Compared with a half wave rectifier, the average output of a full wave rectifier is about",
+  "options": [
+   "Twice as large",
+   "Half as large",
+   "The same",
+   "Four times smaller"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both half cycles contribute to the output."
+ },
+ {
+  "text": "The output of a rectifier that contains both a d.c. component and an a.c. component is called",
+  "options": [
+   "Ripple",
+   "Noise",
+   "Distortion",
+   "Feedback"
+  ],
+  "answerIndex": 0,
+  "explanation": "The a.c. component is the unwanted part."
+ },
+ {
+  "text": "The ripple factor is defined as",
+  "options": [
+   "The d.c. component divided by the a.c. component",
+   "The r.m.s. value of the a.c. component divided by the d.c. component",
+   "The peak voltage divided by the r.m.s. voltage",
+   "The output power divided by the input power"
+  ],
+  "answerIndex": 1,
+  "explanation": "A small ripple factor means a smooth output."
+ },
+ {
+  "text": "What is the ripple factor of half wave rectification?",
+  "options": [
+   "1.21",
+   "0.48",
+   "0.81",
+   "2.0"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ripple is larger than the useful d.c. output."
+ },
+ {
+  "text": "What is the ripple factor of full wave rectification?",
+  "options": [
+   "1.21",
+   "0.81",
+   "0.12",
+   "0.48"
+  ],
+  "answerIndex": 3,
+  "explanation": "The output is far smoother than half wave."
+ },
+ {
+  "text": "A large ripple factor means",
+  "options": [
+   "A very smooth output",
+   "High rectifier efficiency",
+   "No a.c. component",
+   "A rough output that needs a lot of filtering"
+  ],
+  "answerIndex": 3,
+  "explanation": "The a.c. component is large compared with the d.c."
+ },
+ {
+  "text": "PIV stands for",
+  "options": [
+   "Pulse inverse voltage",
+   "Peak inverse voltage",
+   "Power inverse voltage",
+   "Primary inverse voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the maximum reverse voltage a diode can withstand."
+ },
+ {
+  "text": "Peak inverse voltage is defined as",
+  "options": [
+   "The maximum reverse voltage a diode can withstand without destroying the junction",
+   "The forward voltage drop of the diode",
+   "The r.m.s. voltage of the secondary",
+   "The voltage across the filter capacitor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Every diode must be rated above the PIV it will see."
+ },
+ {
+  "text": "Which rectifier subjects its diodes to the highest peak inverse voltage?",
+  "options": [
+   "Half wave rectifier",
+   "Bridge full wave rectifier",
+   "All are equal",
+   "Centre tap full wave rectifier"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each diode must withstand 2Vm."
+ },
+ {
+  "text": "A transformer secondary gives 12 V r.m.s. What is its approximate peak value?",
+  "options": [
+   "17 V",
+   "12 V",
+   "8.5 V",
+   "24 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "Vm = 12 × √2 ≈ 17 V."
+ },
+ {
+  "text": "A 12 V r.m.s. secondary feeds a bridge rectifier. What is the approximate PIV on each diode?",
+  "options": [
+   "17 V",
+   "34 V",
+   "12 V",
+   "8.5 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "For a bridge, PIV = Vm ≈ 17 V."
+ },
+ {
+  "text": "A 12 V r.m.s. secondary (each half) feeds a centre tap rectifier. What is the approximate PIV on each diode?",
+  "options": [
+   "17 V",
+   "34 V",
+   "12 V",
+   "24 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "For a centre tap, PIV = 2Vm ≈ 34 V."
+ },
+ {
+  "text": "A transformer has a peak secondary voltage of 17 V. Why would a 25 V diode fail in a centre tap circuit?",
+  "options": [
+   "The forward current is too large",
+   "Each diode must withstand about 34 V, which exceeds 25 V",
+   "The diode would be forward biased all the time",
+   "The ripple frequency is too high"
+  ],
+  "answerIndex": 1,
+  "explanation": "The circuit topology changes the diode rating needed."
+ },
+ {
+  "text": "When choosing a rectifier diode, its PIV rating should be",
+  "options": [
+   "Comfortably above the calculated PIV of the circuit",
+   "Exactly equal to the r.m.s. voltage",
+   "Below the peak secondary voltage",
+   "Equal to the forward voltage drop"
+  ],
+  "answerIndex": 0,
+  "explanation": "A margin protects against voltage surges."
+ },
+ {
+  "text": "TUF stands for",
+  "options": [
+   "Total usable frequency",
+   "Transformer unit flux",
+   "Transformer utility factor",
+   "Turns utilisation factor"
+  ],
+  "answerIndex": 2,
+  "explanation": "It compares d.c. load power with the transformer rating."
+ },
+ {
+  "text": "The transformer utility factor is",
+  "options": [
+   "The ratio of primary to secondary turns",
+   "The ratio of d.c. power delivered to the load to the a.c. rating of the transformer secondary",
+   "The ratio of ripple to d.c.",
+   "The ratio of output frequency to input frequency"
+  ],
+  "answerIndex": 1,
+  "explanation": "TUF = Pdc ÷ Pac(rated)."
+ },
+ {
+  "text": "Why does a low transformer utility factor matter?",
+  "options": [
+   "It makes the output frequency lower",
+   "It increases the PIV",
+   "It removes the need for a filter",
+   "It forces you to buy a bigger, more expensive transformer than the load suggests"
+  ],
+  "answerIndex": 3,
+  "explanation": "Less useful d.c. power is obtained from the transformer you paid for."
+ },
+ {
+  "text": "Rectifier efficiency is defined as",
+  "options": [
+   "d.c. power output divided by a.c. input power",
+   "a.c. input power divided by d.c. output power",
+   "Ripple voltage divided by d.c. voltage",
+   "Peak voltage divided by r.m.s. voltage"
+  ],
+  "answerIndex": 0,
+  "explanation": "Efficiency shows how much of the input reaches the load as d.c."
+ },
+ {
+  "text": "What is the maximum efficiency of a full wave rectifier?",
+  "options": [
+   "81.2 percent",
+   "40.6 percent",
+   "100 percent",
+   "48 percent"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is twice that of the half wave rectifier."
+ },
+ {
+  "text": "Which statement comparing the centre tap and bridge rectifiers is correct?",
+  "options": [
+   "The bridge has twice the efficiency of the centre tap",
+   "The centre tap has a ripple factor of 1.21",
+   "They have the same maximum efficiency and ripple factor",
+   "The bridge has an output frequency of 50 Hz"
+  ],
+  "answerIndex": 2,
+  "explanation": "They differ only in diode count and PIV."
+ },
+ {
+  "text": "A full wave rectifier delivers 8 W of d.c. power from 10 W of a.c. input. What is its efficiency?",
+  "options": [
+   "80 percent",
+   "40.6 percent",
+   "125 percent",
+   "18 percent"
+  ],
+  "answerIndex": 0,
+  "explanation": "8 ÷ 10 = 0.8, close to the 81.2 percent maximum."
+ },
+ {
+  "text": "A full wave rectifier is measured at about 40 percent efficiency. What fault is likely?",
+  "options": [
+   "One diode is not conducting, so it is working as a half wave rectifier",
+   "The filter capacitor is too large",
+   "The transformer is too big",
+   "The load resistor is open"
+  ],
+  "answerIndex": 0,
+  "explanation": "40 percent is the half wave figure."
+ },
+ {
+  "text": "Why is a 100 Hz rectifier output easier to smooth than a 50 Hz output?",
+  "options": [
+   "It has a larger ripple factor",
+   "It contains no a.c. component",
+   "It needs no filter at all",
+   "The pulses arrive twice as often, so a smaller capacitor gives the same smoothing"
+  ],
+  "answerIndex": 3,
+  "explanation": "The capacitor has less time to discharge between pulses."
+ },
+ {
+  "text": "More diodes in the current path of a rectifier means",
+  "options": [
+   "A slightly lower output voltage due to extra forward drops",
+   "A higher output voltage",
+   "A higher ripple factor",
+   "A lower output frequency"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each conducting silicon diode drops about 0.7 V."
+ },
+ {
+  "text": "Which rectifier would you choose for a general purpose 12 V supply when only ordinary transformers are available?",
+  "options": [
+   "Bridge rectifier",
+   "Centre tap rectifier",
+   "Half wave rectifier",
+   "None, a rectifier is not needed"
+  ],
+  "answerIndex": 0,
+  "explanation": "It gives full wave performance without a centre tap."
+ },
+ {
+  "text": "Which rectifier would you choose for a very cheap torch battery charger where quality does not matter?",
+  "options": [
+   "Half wave rectifier",
+   "Bridge rectifier with a pi filter",
+   "Centre tap rectifier with a choke",
+   "Tunnel diode rectifier"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the simplest and cheapest."
+ },
+ {
+  "text": "A filter circuit in a power supply",
+  "options": [
+   "Removes the a.c. ripple but allows the d.c. component to reach the load",
+   "Converts a.c. into d.c.",
+   "Increases the a.c. component",
+   "Steps down the mains voltage"
+  ],
+  "answerIndex": 0,
+  "explanation": "It turns pulsating d.c. into smooth d.c."
+ },
+ {
+  "text": "What is the need for a filter in a power supply?",
+  "options": [
+   "To provide a smooth d.c. output to the load",
+   "To convert d.c. into a.c.",
+   "To increase the output frequency",
+   "To protect the transformer from overload"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rectifier output alone is too rough for most circuits."
+ },
+ {
+  "text": "The capacitive reactance of a capacitor is given by",
+  "options": [
+   "XC = 2πfC",
+   "XC = 2πfL",
+   "XC = f / C",
+   "XC = 1 / (2πfC)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Reactance falls as frequency rises."
+ },
+ {
+  "text": "What is the reactance of a capacitor to d.c.?",
+  "options": [
+   "Infinite",
+   "Zero",
+   "Equal to its resistance",
+   "Negative"
+  ],
+  "answerIndex": 0,
+  "explanation": "With f = 0, XC = 1/(2π × 0 × C) is infinite."
+ },
+ {
+  "text": "The inductive reactance of an inductor is given by",
+  "options": [
+   "XL = 1 / (2πfL)",
+   "XL = 2πfC",
+   "XL = 2πfL",
+   "XL = L / f"
+  ],
+  "answerIndex": 2,
+  "explanation": "Reactance rises as frequency rises."
+ },
+ {
+  "text": "What is the reactance of an inductor to d.c.?",
+  "options": [
+   "Infinite",
+   "Zero",
+   "Very high",
+   "Negative"
+  ],
+  "answerIndex": 1,
+  "explanation": "With f = 0, XL = 0, so d.c. passes freely."
+ },
+ {
+  "text": "A capacitor in a filter",
+  "options": [
+   "Blocks d.c. and passes the a.c. ripple",
+   "Passes d.c. and blocks a.c.",
+   "Blocks both a.c. and d.c.",
+   "Passes both equally"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its reactance is infinite to d.c. and small at ripple frequency."
+ },
+ {
+  "text": "An inductor in a filter",
+  "options": [
+   "Blocks d.c. and passes a.c.",
+   "Blocks both a.c. and d.c.",
+   "Passes d.c. and blocks the a.c. ripple",
+   "Converts a.c. into d.c."
+  ],
+  "answerIndex": 2,
+  "explanation": "Its reactance is zero to d.c. and large at ripple frequency."
+ },
+ {
+  "text": "In a filter, the capacitor is connected",
+  "options": [
+   "In series with the load",
+   "In series with the transformer primary",
+   "In parallel with the load, so the ripple is short-circuited around the load",
+   "Across the mains plug"
+  ],
+  "answerIndex": 2,
+  "explanation": "It diverts the a.c. away from the load."
+ },
+ {
+  "text": "In a filter, the inductor is connected",
+  "options": [
+   "In parallel with the load",
+   "Across the transformer primary",
+   "In parallel with the diodes",
+   "In series with the load, so the ripple is blocked before it reaches the load"
+  ],
+  "answerIndex": 3,
+  "explanation": "It opposes changes in current."
+ },
+ {
+  "text": "The shunt capacitor filter is also called the",
+  "options": [
+   "Capacitor filter",
+   "Pi filter",
+   "Choke input filter",
+   "Bridge filter"
+  ],
+  "answerIndex": 0,
+  "explanation": "It uses one capacitor across the load."
+ },
+ {
+  "text": "How does a shunt capacitor filter smooth the output?",
+  "options": [
+   "It charges to the peak and discharges slowly into the load as the rectifier output falls",
+   "It blocks the d.c. from reaching the load",
+   "It doubles the output frequency",
+   "It reverses the negative half cycles"
+  ],
+  "answerIndex": 0,
+  "explanation": "The output never falls all the way to zero."
+ },
+ {
+  "text": "Increasing the capacitance of a shunt capacitor filter",
+  "options": [
+   "Makes the output rougher",
+   "Has no effect",
+   "Makes the output smoother",
+   "Converts the output to a.c."
+  ],
+  "answerIndex": 2,
+  "explanation": "A larger store of charge holds the voltage up better."
+ },
+ {
+  "text": "When a filter capacitor is added across a rectifier load, the d.c. output voltage",
+  "options": [
+   "Rises, because the capacitor holds the voltage near the peak",
+   "Falls to zero",
+   "Stays exactly the same",
+   "Becomes negative"
+  ],
+  "answerIndex": 0,
+  "explanation": "The output moves from the average value towards the peak value."
+ },
+ {
+  "text": "The choke input filter uses",
+  "options": [
+   "One capacitor only",
+   "Two capacitors and one inductor",
+   "Two resistors",
+   "One inductor and one capacitor, with the inductor first"
+  ],
+  "answerIndex": 3,
+  "explanation": "The inductor comes first, hence \"choke input\"."
+ },
+ {
+  "text": "The capacitor input filter uses",
+  "options": [
+   "One capacitor only",
+   "One inductor and one capacitor",
+   "One inductor and two capacitors",
+   "Two inductors only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The first component after the rectifier is a capacitor."
+ },
+ {
+  "text": "Why is the capacitor input filter also called the pi filter?",
+  "options": [
+   "It was invented by a scientist named Pi",
+   "Its components on the circuit diagram form the shape of the Greek letter π",
+   "It reduces ripple by a factor of 3.14",
+   "It uses π capacitors"
+  ],
+  "answerIndex": 1,
+  "explanation": "Two shunt capacitors and a series choke look like π."
+ },
+ {
+  "text": "In a pi filter, what is the job of the first capacitor?",
+  "options": [
+   "To block the d.c. from the choke",
+   "To bypass most of the a.c. ripple",
+   "To step up the voltage",
+   "To rectify the a.c."
+  ],
+  "answerIndex": 1,
+  "explanation": "The d.c. continues on to the choke."
+ },
+ {
+  "text": "In a pi filter, what is the job of the choke?",
+  "options": [
+   "To bypass the d.c. to earth",
+   "To pass the d.c. and block the remaining a.c.",
+   "To rectify the input",
+   "To store charge"
+  ],
+  "answerIndex": 1,
+  "explanation": "It has low reactance to d.c. and high reactance to ripple."
+ },
+ {
+  "text": "In a pi filter, what is the job of the second capacitor?",
+  "options": [
+   "To block the d.c.",
+   "To rectify the remaining a.c.",
+   "To bypass any a.c. that the choke failed to block",
+   "To raise the output frequency"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only the d.c. component reaches the load."
+ },
+ {
+  "text": "Which filter type generally gives the smoothest output?",
+  "options": [
+   "Shunt capacitor filter",
+   "No filter",
+   "A single resistor",
+   "Pi (capacitor input) filter"
+  ],
+  "answerIndex": 3,
+  "explanation": "More components give a smoother output at a higher cost."
+ },
+ {
+  "text": "Which type of filter uses an inductor and a capacitor?",
+  "options": [
+   "Shunt capacitor filter",
+   "Resistor filter",
+   "Bridge filter",
+   "Choke input filter"
+  ],
+  "answerIndex": 3,
+  "explanation": "The inductor is in series and the capacitor in parallel."
+ },
+ {
+  "text": "Why must electrolytic capacitors be connected with the correct polarity?",
+  "options": [
+   "They will not charge otherwise",
+   "A reversed electrolytic capacitor can burst",
+   "They become inductors when reversed",
+   "Polarity does not matter for electrolytic capacitors"
+  ],
+  "answerIndex": 1,
+  "explanation": "The plus terminal goes to the positive rail."
+ },
+ {
+  "text": "How should a large charged capacitor be discharged safely?",
+  "options": [
+   "By shorting its terminals with a screwdriver",
+   "By touching its leads",
+   "Through a resistor",
+   "By reversing it in the circuit"
+  ],
+  "answerIndex": 2,
+  "explanation": "Shorting can cause sparks and damage."
+ },
+ {
+  "text": "For rectifier practicals, students should work only from",
+  "options": [
+   "The mains socket directly",
+   "The transformer primary",
+   "The low voltage secondary of the transformer",
+   "A car battery charger output"
+  ],
+  "answerIndex": 2,
+  "explanation": "Never connect a breadboard directly to the mains."
+ },
+ {
+  "text": "Before changing any connection in a rectifier circuit, you should",
+  "options": [
+   "Increase the supply voltage",
+   "Remove the load resistor while powered",
+   "Switch off the supply",
+   "Short the filter capacitor"
+  ],
+  "answerIndex": 2,
+  "explanation": "Switch off before changing connections or touching capacitors."
+ },
+ {
+  "text": "How can the ripple factor be estimated in the workshop?",
+  "options": [
+   "By dividing the d.c. reading by the a.c. reading",
+   "By dividing the a.c. meter reading across the load by the d.c. reading",
+   "By measuring the transformer resistance",
+   "By counting the diodes"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ripple factor = a.c. component ÷ d.c. component."
+ },
+ {
+  "text": "Viewed on an oscilloscope, a full wave rectifier output shows",
+  "options": [
+   "One pulse per cycle",
+   "A flat line",
+   "Two pulses for every cycle of the supply",
+   "Four pulses per cycle"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both half cycles produce a pulse."
+ },
+ {
+  "text": "The d.c. voltage measured across a rectifier load is much smaller than the a.c. secondary voltage because",
+  "options": [
+   "The diode amplifies the voltage",
+   "The meter reads the average of a pulsating waveform that spends time at or near zero",
+   "The transformer is faulty",
+   "The load resistor is too small"
+  ],
+  "answerIndex": 1,
+  "explanation": "Without a filter, the d.c. output is only the average value."
+ },
+ {
+  "text": "Which rectifier needs a centre tapped transformer?",
+  "options": [
+   "Bridge rectifier",
+   "Half wave rectifier",
+   "None of them",
+   "Centre tap full wave rectifier"
+  ],
+  "answerIndex": 3,
+  "explanation": "This is its main disadvantage."
+ }
+]

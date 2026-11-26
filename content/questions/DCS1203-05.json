@@ -1,0 +1,1036 @@
+[
+ {
+  "text": "A voltage regulator is a circuit designed to",
+  "options": [
+   "Maintain a constant output voltage or current despite changes in input, load or temperature",
+   "Convert a.c. into d.c.",
+   "Increase the ripple on a supply",
+   "Store energy for long periods"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the last block in a power supply."
+ },
+ {
+  "text": "In a complete power supply, the regulator comes",
+  "options": [
+   "After the filter, as the last block",
+   "Before the transformer",
+   "Between the transformer and the rectifier",
+   "Before the mains plug"
+  ],
+  "answerIndex": 0,
+  "explanation": "It holds the smoothed output steady."
+ },
+ {
+  "text": "Why are regulators needed?",
+  "options": [
+   "Raw supplies fluctuate with mains changes, battery discharge and load demand",
+   "Rectifiers produce perfectly steady d.c.",
+   "To convert d.c. into a.c.",
+   "To increase the mains frequency"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sensitive components need a steady supply."
+ },
+ {
+  "text": "What can happen to a microcontroller fed from a fluctuating supply?",
+  "options": [
+   "It runs faster",
+   "It uses less power",
+   "Erratic behaviour, data corruption or damage",
+   "Nothing at all"
+  ],
+  "answerIndex": 2,
+  "explanation": "Digital ICs need precise, stable voltage levels."
+ },
+ {
+  "text": "Line regulation is the ability of a regulator to keep the output constant despite changes in",
+  "options": [
+   "The input voltage",
+   "The load current",
+   "The ambient light",
+   "The output capacitor value"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is expressed as percentage output change per volt of input change."
+ },
+ {
+  "text": "Load regulation is the ability of a regulator to keep the output constant despite changes in",
+  "options": [
+   "The input voltage",
+   "The mains frequency",
+   "The load current",
+   "The transformer turns ratio"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is expressed as percentage output change per change in load current."
+ },
+ {
+  "text": "Dropout voltage is",
+  "options": [
+   "The maximum output voltage",
+   "The voltage at which the regulator explodes",
+   "The ripple on the output",
+   "The minimum difference between input and output needed to maintain regulation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Below it, the output starts to fall."
+ },
+ {
+  "text": "Quiescent current is",
+  "options": [
+   "The maximum load current",
+   "The current consumed by the regulator itself with no load connected",
+   "The short-circuit current",
+   "The current through the load resistor"
+  ],
+  "answerIndex": 1,
+  "explanation": "It matters for battery-powered devices."
+ },
+ {
+  "text": "Output voltage accuracy describes",
+  "options": [
+   "How close the actual output is to the specified nominal output",
+   "How fast the regulator responds",
+   "How much heat the regulator produces",
+   "How much ripple reaches the input"
+  ],
+  "answerIndex": 0,
+  "explanation": "A 5 V regulator might give 4.9–5.1 V."
+ },
+ {
+  "text": "Ripple rejection is the ability of a regulator to",
+  "options": [
+   "Increase ripple on the output",
+   "Reject loads that are too large",
+   "Suppress a.c. ripple on the input so it does not appear on the output",
+   "Reject input voltages above 12 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "It gives a cleaner d.c. output."
+ },
+ {
+  "text": "The two main families of voltage regulator are",
+  "options": [
+   "Half wave and full wave",
+   "Analog and digital",
+   "Linear and switching",
+   "Shunt and pi"
+  ],
+  "answerIndex": 2,
+  "explanation": "Switching regulators are also called SMPS."
+ },
+ {
+  "text": "SMPS stands for",
+  "options": [
+   "Switch mode power supply",
+   "Series mode power stabiliser",
+   "Single mode phase splitter",
+   "Standard metal power supply"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is another name for switching regulators."
+ },
+ {
+  "text": "A linear regulator works by",
+  "options": [
+   "Rapidly switching a transistor on and off",
+   "Storing energy in an inductor",
+   "Dissipating the excess input voltage as heat across a series pass element",
+   "Stepping up the voltage with a transformer"
+  ],
+  "answerIndex": 2,
+  "explanation": "It acts like a variable resistor in series with the load."
+ },
+ {
+  "text": "A linear regulator behaves essentially like",
+  "options": [
+   "A switch in parallel with the load",
+   "A transformer",
+   "A capacitor in series with the load",
+   "A variable resistor in series with the load"
+  ],
+  "answerIndex": 3,
+  "explanation": "The pass element drops the excess voltage."
+ },
+ {
+  "text": "The series pass element in a linear regulator is usually",
+  "options": [
+   "A diode bridge",
+   "A BJT or MOSFET",
+   "An inductor",
+   "A fuse"
+  ],
+  "answerIndex": 1,
+  "explanation": "It acts as a variable resistor."
+ },
+ {
+  "text": "In a linear regulator, the error amplifier",
+  "options": [
+   "Provides a stable reference voltage",
+   "Drops the excess voltage",
+   "Compares a sample of the output with a reference and produces an error signal",
+   "Filters the input ripple only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The error signal adjusts the pass element."
+ },
+ {
+  "text": "In a linear regulator, the voltage reference is typically",
+  "options": [
+   "A Zener diode or bandgap reference",
+   "An inductor",
+   "A light emitting diode",
+   "A fuse"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the stable voltage the output is compared with."
+ },
+ {
+  "text": "In a linear regulator, the feedback network is",
+  "options": [
+   "A resistive voltage divider that samples a fraction of the output",
+   "A transformer winding",
+   "A large electrolytic capacitor",
+   "A Schottky diode"
+  ],
+  "answerIndex": 0,
+  "explanation": "It feeds a sample back to the error amplifier."
+ },
+ {
+  "text": "Which is an advantage of linear regulators?",
+  "options": [
+   "Very high efficiency at large input–output differences",
+   "Ability to step voltage up",
+   "No heat generation",
+   "Low noise and low ripple"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ideal for noise-sensitive analog circuits."
+ },
+ {
+  "text": "Which is a disadvantage of linear regulators?",
+  "options": [
+   "Low efficiency when the input–output difference is large",
+   "High electromagnetic interference",
+   "Very complex design",
+   "Slow transient response"
+  ],
+  "answerIndex": 0,
+  "explanation": "The excess voltage is wasted as heat."
+ },
+ {
+  "text": "The approximate efficiency of a linear regulator is",
+  "options": [
+   "VIN / VOUT",
+   "VIN × VOUT",
+   "95 percent always",
+   "VOUT / VIN"
+  ],
+  "answerIndex": 3,
+  "explanation": "A 12 V to 5 V linear regulator is only about 42 percent efficient."
+ },
+ {
+  "text": "A linear regulator can only",
+  "options": [
+   "Step the voltage up",
+   "Invert the voltage",
+   "Step up and down",
+   "Step the voltage down"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its output is always lower than its input."
+ },
+ {
+  "text": "Which statement about linear regulators is true?",
+  "options": [
+   "They need a large inductor",
+   "They generate high frequency switching noise",
+   "They can produce a higher output than input",
+   "They have a fast transient response to load changes"
+  ],
+  "answerIndex": 3,
+  "explanation": "They are also simple and cheap at low power."
+ },
+ {
+  "text": "What is the weakness of a simple Zener diode regulator?",
+  "options": [
+   "It cannot regulate at all",
+   "It needs an inductor",
+   "It steps the voltage up",
+   "Poor load regulation, because load current is taken from the Zener current"
+  ],
+  "answerIndex": 3,
+  "explanation": "A large load starves the Zener."
+ },
+ {
+  "text": "Adding a BJT emitter follower to a Zener regulator",
+  "options": [
+   "Makes the output higher than the input",
+   "Improves load regulation by providing current gain",
+   "Removes the need for a reference",
+   "Turns it into a switching regulator"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Zener supplies only the small base current."
+ },
+ {
+  "text": "A Zener regulator with a transistor emitter follower is the basic form of the",
+  "options": [
+   "Series pass regulator",
+   "Buck converter",
+   "Boost converter",
+   "Charge pump"
+  ],
+  "answerIndex": 0,
+  "explanation": "The transistor carries the load current."
+ },
+ {
+  "text": "The LM78xx series provides",
+  "options": [
+   "Negative fixed output voltages",
+   "Positive fixed output voltages",
+   "Adjustable positive voltages",
+   "Adjustable negative voltages"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 7805 gives +5 V."
+ },
+ {
+  "text": "What is the output voltage of a 7805 regulator?",
+  "options": [
+   "+5 V",
+   "−5 V",
+   "+7.8 V",
+   "+8 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "The last two digits give the voltage."
+ },
+ {
+  "text": "What is the output voltage of a 7812 regulator?",
+  "options": [
+   "−12 V",
+   "+7.8 V",
+   "+12 V",
+   "+78 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "78 means positive fixed, 12 means 12 V."
+ },
+ {
+  "text": "The LM79xx series provides",
+  "options": [
+   "Positive fixed output voltages",
+   "Adjustable outputs",
+   "Switching outputs",
+   "Negative fixed output voltages"
+  ],
+  "answerIndex": 3,
+  "explanation": "The 7905 gives −5 V."
+ },
+ {
+  "text": "What is the output of a 7912 regulator?",
+  "options": [
+   "+12 V",
+   "−12 V",
+   "+9 V",
+   "−7.9 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "79 means negative fixed."
+ },
+ {
+  "text": "For a 78xx regulator, the input voltage must typically be",
+  "options": [
+   "Equal to the output",
+   "Lower than the output",
+   "At least 50 V higher than the output",
+   "2 V to 3 V higher than the output"
+  ],
+  "answerIndex": 3,
+  "explanation": "This is the dropout requirement."
+ },
+ {
+  "text": "The pinout of a 78xx regulator in a TO-220 package is usually",
+  "options": [
+   "Input, ground, output",
+   "Ground, input, output",
+   "Output, input, ground",
+   "Adjust, output, input"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 79xx is usually ground, input, output."
+ },
+ {
+  "text": "The usual pinout of a 79xx regulator is",
+  "options": [
+   "Input, ground, output",
+   "Ground, input, output",
+   "Output, ground, input",
+   "Input, output, adjust"
+  ],
+  "answerIndex": 1,
+  "explanation": "It differs from the 78xx, so check the datasheet."
+ },
+ {
+  "text": "Why are bypass capacitors fitted to 78xx and 79xx regulators?",
+  "options": [
+   "To increase the output voltage",
+   "To prevent oscillation and improve transient response",
+   "To convert the output to a.c.",
+   "To replace the heat sink"
+  ],
+  "answerIndex": 1,
+  "explanation": "They are placed close to the regulator pins."
+ },
+ {
+  "text": "The LM317 is",
+  "options": [
+   "A negative adjustable regulator",
+   "A positive fixed 3.17 V regulator",
+   "A switching boost converter",
+   "A positive adjustable regulator"
+  ],
+  "answerIndex": 3,
+  "explanation": "The LM337 is the negative adjustable version."
+ },
+ {
+  "text": "The LM337 is",
+  "options": [
+   "A positive adjustable regulator",
+   "A negative adjustable regulator",
+   "A fixed 5 V regulator",
+   "A buck converter"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the negative counterpart of the LM317."
+ },
+ {
+  "text": "The three terminals of the LM317 are",
+  "options": [
+   "Input, output and adjust",
+   "Input, ground and output",
+   "Gate, source and drain",
+   "Emitter, base and collector"
+  ],
+  "answerIndex": 0,
+  "explanation": "The adjust pin connects to a divider."
+ },
+ {
+  "text": "What is the typical reference voltage VREF of an LM317?",
+  "options": [
+   "1.25 V",
+   "0.7 V",
+   "5 V",
+   "3.3 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "It appears between output and adjust."
+ },
+ {
+  "text": "The simplified LM317 output voltage formula is",
+  "options": [
+   "VOUT = 1.25 × R1/R2",
+   "VOUT = 1.25 × (1 + R2/R1)",
+   "VOUT = 5 × (1 − R2/R1)",
+   "VOUT = R1 + R2"
+  ],
+  "answerIndex": 1,
+  "explanation": "IADJ × R2 is usually negligible."
+ },
+ {
+  "text": "An LM317 circuit uses R1 = 240 Ω. What R2 gives 5 V?",
+  "options": [
+   "240 Ω",
+   "960 Ω",
+   "1200 Ω",
+   "720 Ω"
+  ],
+  "answerIndex": 3,
+  "explanation": "1 + R2/240 = 4, so R2 = 720 Ω."
+ },
+ {
+  "text": "An LM317 has R1 = 240 Ω and R2 = 1200 Ω. What is the output voltage?",
+  "options": [
+   "5 V",
+   "7.5 V",
+   "6.25 V",
+   "12 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "1.25 × (1 + 5) = 7.5 V."
+ },
+ {
+  "text": "An LM317 has R1 = 240 Ω and R2 = 240 Ω. What is the output voltage?",
+  "options": [
+   "2.5 V",
+   "1.25 V",
+   "5 V",
+   "0 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "1.25 × (1 + 1) = 2.5 V."
+ },
+ {
+  "text": "For an LM317 with R1 = 240 Ω, what R2 gives 9 V?",
+  "options": [
+   "720 Ω",
+   "About 1488 Ω",
+   "1200 Ω",
+   "2160 Ω"
+  ],
+  "answerIndex": 1,
+  "explanation": "9/1.25 = 7.2, so R2 = 6.2 × 240 = 1488 Ω."
+ },
+ {
+  "text": "If R2 in an LM317 circuit is replaced with a variable resistor, the circuit becomes",
+  "options": [
+   "A fixed 5 V supply",
+   "A variable output supply",
+   "A switching regulator",
+   "A rectifier"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bench supplies work this way."
+ },
+ {
+  "text": "Which is an advantage of adjustable regulators such as the LM317?",
+  "options": [
+   "No external components are needed",
+   "They step the voltage up",
+   "Built-in current limiting and thermal shutdown",
+   "Zero dropout voltage"
+  ],
+  "answerIndex": 2,
+  "explanation": "They are also versatile with good regulation."
+ },
+ {
+  "text": "Typical applications of the LM317 include",
+  "options": [
+   "LCD backlight boost circuits",
+   "Bench power supplies and battery chargers",
+   "Generating microwaves",
+   "Mains rectification"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is used wherever an adjustable voltage is needed."
+ },
+ {
+  "text": "An LDO regulator is",
+  "options": [
+   "A switching boost converter",
+   "A diode that drops 2 V",
+   "A linear regulator that works with a very small input–output difference",
+   "A negative fixed regulator"
+  ],
+  "answerIndex": 2,
+  "explanation": "LDO means low dropout."
+ },
+ {
+  "text": "A typical dropout voltage for an LDO regulator is",
+  "options": [
+   "2 V to 3 V",
+   "5 V to 10 V",
+   "0.7 V exactly",
+   "100 mV to 300 mV"
+  ],
+  "answerIndex": 3,
+  "explanation": "Standard linear regulators need about 2 V."
+ },
+ {
+  "text": "LDOs achieve a low dropout by using",
+  "options": [
+   "An NPN Darlington pass element",
+   "A MOSFET or PNP BJT as the pass element",
+   "A Zener diode as the pass element",
+   "An inductor as the pass element"
+  ],
+  "answerIndex": 1,
+  "explanation": "Standard regulators use an NPN pass element."
+ },
+ {
+  "text": "Which is an advantage of an LDO regulator?",
+  "options": [
+   "It can step the voltage up",
+   "A battery can be used further into its discharge before regulation is lost",
+   "It needs no output capacitor",
+   "It is immune to oscillation"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is efficient when input is close to output."
+ },
+ {
+  "text": "Which is a disadvantage of an LDO regulator?",
+  "options": [
+   "It has very high dropout",
+   "It cannot work from batteries",
+   "It can be more prone to oscillation and needs output capacitors with a specific ESR",
+   "It produces high switching noise"
+  ],
+  "answerIndex": 2,
+  "explanation": "Follow the datasheet for capacitor choice."
+ },
+ {
+  "text": "ESR stands for",
+  "options": [
+   "Electronic supply regulator",
+   "Equivalent series resistance",
+   "External switching ratio",
+   "Emitter saturation resistance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It matters for LDO and SMPS capacitors."
+ },
+ {
+  "text": "Which application suits an LDO regulator?",
+  "options": [
+   "Converting 230 V a.c. to 5 V d.c. directly",
+   "Converting a 3.7 V battery to 3.3 V logic",
+   "Generating 100 V for a backlight from 3 V",
+   "Producing a negative rail from a positive input"
+  ],
+  "answerIndex": 1,
+  "explanation": "The difference is only 0.4 V."
+ },
+ {
+  "text": "In a 7805 line regulation test, what is varied?",
+  "options": [
+   "The input voltage, with no load connected",
+   "The load resistance at fixed input",
+   "The output capacitor",
+   "The room temperature"
+  ],
+  "answerIndex": 0,
+  "explanation": "Load regulation tests vary the load instead."
+ },
+ {
+  "text": "In a 7805 load regulation test, what is varied?",
+  "options": [
+   "The input voltage",
+   "The load resistance, at a fixed input voltage",
+   "The regulator type",
+   "The transformer"
+  ],
+  "answerIndex": 1,
+  "explanation": "The output should change very little."
+ },
+ {
+  "text": "A switching regulator works by",
+  "options": [
+   "Dissipating excess voltage as heat",
+   "Rapidly switching a power transistor on and off and storing energy in an inductor or capacitor",
+   "Using a Zener diode in breakdown only",
+   "Varying a resistor in series with the load"
+  ],
+  "answerIndex": 1,
+  "explanation": "Energy is transferred at a different voltage level."
+ },
+ {
+  "text": "In a switching regulator, the output voltage is controlled by varying the",
+  "options": [
+   "Mains frequency",
+   "Size of the heat sink",
+   "Duty cycle (on time) of the switch",
+   "Number of diodes"
+  ],
+  "answerIndex": 2,
+  "explanation": "Longer on time transfers more energy."
+ },
+ {
+  "text": "The switching element in a switching regulator is typically a",
+  "options": [
+   "Zener diode",
+   "MOSFET",
+   "Vacuum tube",
+   "Varactor"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is turned on and off rapidly."
+ },
+ {
+  "text": "In a switching regulator, the inductor",
+  "options": [
+   "Stores energy when the switch is on and releases it when the switch is off",
+   "Blocks all d.c. current",
+   "Provides the voltage reference",
+   "Measures the output voltage"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the main energy storage element."
+ },
+ {
+  "text": "In a switching regulator, the diode or synchronous rectifier",
+  "options": [
+   "Stores energy",
+   "Sets the duty cycle",
+   "Emits light to show the regulator is on",
+   "Provides a path for the inductor current when the switch is off"
+  ],
+  "answerIndex": 3,
+  "explanation": "It lets the inductor keep current flowing."
+ },
+ {
+  "text": "In a switching regulator, the output capacitor",
+  "options": [
+   "Turns the switch on and off",
+   "Filters the switched voltage into smooth d.c.",
+   "Provides the reference voltage",
+   "Steps up the voltage alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "It reduces output ripple."
+ },
+ {
+  "text": "In a switching regulator, the control circuit",
+  "options": [
+   "Stores energy in a magnetic field",
+   "Monitors the output and adjusts the duty cycle",
+   "Rectifies the mains",
+   "Dissipates excess power as heat"
+  ],
+  "answerIndex": 1,
+  "explanation": "It maintains regulation."
+ },
+ {
+  "text": "Typical efficiency of a switching regulator is",
+  "options": [
+   "10 to 20 percent",
+   "40.6 percent",
+   "Exactly 100 percent",
+   "80 to 95 percent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Power is transferred rather than burnt as heat."
+ },
+ {
+  "text": "Which is an advantage of switching regulators?",
+  "options": [
+   "They have the lowest noise of any regulator",
+   "They need no external components",
+   "They can step down, step up or invert the voltage",
+   "They are always cheaper at low power"
+  ],
+  "answerIndex": 2,
+  "explanation": "They are also efficient and run cool."
+ },
+ {
+  "text": "Which is a disadvantage of switching regulators?",
+  "options": [
+   "They have very low efficiency",
+   "They generate electrical noise and EMI from high frequency switching",
+   "They can only step voltage down",
+   "They produce more heat than linear regulators"
+  ],
+  "answerIndex": 1,
+  "explanation": "Careful layout and filtering are needed."
+ },
+ {
+  "text": "A buck converter",
+  "options": [
+   "Steps the voltage up",
+   "Inverts the voltage only",
+   "Steps the voltage down",
+   "Converts d.c. into mains a.c."
+  ],
+  "answerIndex": 2,
+  "explanation": "Its output is lower than its input."
+ },
+ {
+  "text": "A boost converter",
+  "options": [
+   "Steps the voltage up",
+   "Steps the voltage down",
+   "Only inverts the voltage",
+   "Rectifies a.c."
+  ],
+  "answerIndex": 0,
+  "explanation": "Stored inductor energy adds to the input voltage."
+ },
+ {
+  "text": "A buck-boost converter",
+  "options": [
+   "Can only step down",
+   "Can give an output above or below the input, with inverted polarity",
+   "Can only step up",
+   "Gives a positive output higher than the input only"
+  ],
+  "answerIndex": 1,
+  "explanation": "A positive input gives a negative output."
+ },
+ {
+  "text": "In a buck converter, the duty cycle is approximately",
+  "options": [
+   "VIN / VOUT",
+   "VOUT / VIN",
+   "VIN × VOUT",
+   "1 − VIN"
+  ],
+  "answerIndex": 1,
+  "explanation": "A 12 V to 6 V buck runs at about 50 percent duty."
+ },
+ {
+  "text": "In a boost converter, when the switch is on",
+  "options": [
+   "The diode conducts to the load",
+   "Current flows through the inductor to ground, storing energy, and the diode is reverse biased",
+   "The output capacitor discharges into the inductor",
+   "No current flows"
+  ],
+  "answerIndex": 1,
+  "explanation": "When the switch opens, the energy is delivered to the output."
+ },
+ {
+  "text": "Boost converters are used to",
+  "options": [
+   "Derive 3.3 V from 12 V",
+   "Generate high voltages for LCD backlights from low-voltage batteries",
+   "Produce negative rails only",
+   "Rectify mains a.c."
+  ],
+  "answerIndex": 1,
+  "explanation": "They raise the voltage."
+ },
+ {
+  "text": "Buck converters are used to",
+  "options": [
+   "Generate 100 V from 3 V",
+   "Produce light from a diode",
+   "Derive 5 V and 3.3 V logic supplies from higher-voltage batteries",
+   "Increase battery voltage"
+  ],
+  "answerIndex": 2,
+  "explanation": "They also power microprocessors and drive LEDs."
+ },
+ {
+  "text": "Buck-boost converters are used to",
+  "options": [
+   "Rectify mains",
+   "Provide a voltage reference",
+   "Make LEDs brighter by stepping down",
+   "Generate negative voltage rails"
+  ],
+  "answerIndex": 3,
+  "explanation": "Also where battery voltage may be above or below the output."
+ },
+ {
+  "text": "Which regulator is usually best for noise-sensitive audio or RF circuits?",
+  "options": [
+   "A linear regulator, especially an LDO",
+   "A boost converter",
+   "A buck-boost converter",
+   "An unfiltered half wave rectifier"
+  ],
+  "answerIndex": 0,
+  "explanation": "Switching noise would interfere with the signal."
+ },
+ {
+  "text": "For a simple, low-power, fixed 5 V supply, a sensible choice is",
+  "options": [
+   "A buck-boost converter",
+   "A 7912",
+   "A tunnel diode",
+   "A 7805 fixed linear regulator"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is cheap and easy."
+ },
+ {
+  "text": "To obtain a negative output from a positive input, you could use",
+  "options": [
+   "A buck converter",
+   "A 7805",
+   "An inverting buck-boost converter or a charge pump",
+   "A standard LDO"
+  ],
+  "answerIndex": 2,
+  "explanation": "These invert the polarity."
+ },
+ {
+  "text": "The power dissipated in a linear regulator is",
+  "options": [
+   "PD = VOUT × ILOAD",
+   "PD = VIN / ILOAD",
+   "PD = (VIN − VOUT) × ILOAD",
+   "PD = (VIN + VOUT) × ILOAD"
+  ],
+  "answerIndex": 2,
+  "explanation": "The voltage dropped across the pass element times the current."
+ },
+ {
+  "text": "A 7805 supplies 500 mA from a 12 V input. How much power does it dissipate?",
+  "options": [
+   "2.5 W",
+   "6 W",
+   "0.5 W",
+   "3.5 W"
+  ],
+  "answerIndex": 3,
+  "explanation": "(12 − 5) × 0.5 = 3.5 W."
+ },
+ {
+  "text": "In the same 7805 circuit (12 V in, 5 V out, 500 mA), how much power does the load receive?",
+  "options": [
+   "3.5 W",
+   "6 W",
+   "12 W",
+   "2.5 W"
+  ],
+  "answerIndex": 3,
+  "explanation": "5 × 0.5 = 2.5 W, less than is wasted."
+ },
+ {
+  "text": "A linear regulator drops 9 V to 5 V at 300 mA. How much power does it dissipate?",
+  "options": [
+   "1.5 W",
+   "2.7 W",
+   "4 W",
+   "1.2 W"
+  ],
+  "answerIndex": 3,
+  "explanation": "(9 − 5) × 0.3 = 1.2 W."
+ },
+ {
+  "text": "A microcontroller needs 3.3 V at 200 mA from a 3.7 V lithium battery. Which regulator is best?",
+  "options": [
+   "A standard 7805-type regulator with 2 V dropout",
+   "A boost converter",
+   "A buck-boost inverting converter",
+   "An LDO"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only 0.4 V headroom, which a standard linear regulator cannot handle."
+ },
+ {
+  "text": "What is the efficiency of an LDO dropping 3.7 V to 3.3 V?",
+  "options": [
+   "About 40 percent",
+   "About 50 percent",
+   "About 89 percent",
+   "100 percent"
+  ],
+  "answerIndex": 2,
+  "explanation": "3.3 ÷ 3.7 ≈ 0.89."
+ },
+ {
+  "text": "An LDO drops 3.7 V to 3.3 V at 200 mA. How much power does it dissipate?",
+  "options": [
+   "0.74 W",
+   "0.08 W",
+   "0.66 W",
+   "2 W"
+  ],
+  "answerIndex": 1,
+  "explanation": "(3.7 − 3.3) × 0.2 = 0.08 W, so no heat sink is needed."
+ },
+ {
+  "text": "When should an engineer consider a switching regulator instead of a linear one?",
+  "options": [
+   "When the load is a few milliamps",
+   "When noise must be as low as possible",
+   "When the linear regulator would waste a lot of power as heat",
+   "When the input is only 0.2 V above the output"
+  ],
+  "answerIndex": 2,
+  "explanation": "High dissipation needs large heat sinks."
+ },
+ {
+  "text": "The input capacitor of a regulator",
+  "options": [
+   "Filters input ripple, supplies transient current and prevents oscillation",
+   "Sets the output voltage",
+   "Acts as the reference",
+   "Replaces the heat sink"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fit it close to the input pin."
+ },
+ {
+  "text": "The output capacitor of a regulator",
+  "options": [
+   "Sets the dropout voltage",
+   "Filters output ripple, improves transient response and keeps the output stable",
+   "Provides the switching action",
+   "Limits the input current"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its type and ESR matter for LDOs and SMPS."
+ },
+ {
+  "text": "OCP in a regulator datasheet stands for",
+  "options": [
+   "Output capacitor polarity",
+   "Open circuit power",
+   "Optical coupling path",
+   "Overcurrent protection"
+  ],
+  "answerIndex": 3,
+  "explanation": "It limits output current to prevent damage."
+ },
+ {
+  "text": "TSD in a regulator datasheet stands for",
+  "options": [
+   "Thermal shutdown",
+   "Total supply drop",
+   "Transistor saturation duty",
+   "Transient suppression diode"
+  ],
+  "answerIndex": 0,
+  "explanation": "It switches off the regulator if it gets too hot."
+ },
+ {
+  "text": "Which protection feature guards a regulator against a short across its output?",
+  "options": [
+   "Ripple rejection",
+   "Quiescent current",
+   "Line regulation",
+   "Short circuit protection"
+  ],
+  "answerIndex": 3,
+  "explanation": "Many regulator ICs include it."
+ },
+ {
+  "text": "Which is a good layout rule for switching regulators?",
+  "options": [
+   "Use long thin tracks for high current",
+   "Keep high-current paths short and wide and use a solid ground plane",
+   "Place capacitors as far from the regulator as possible",
+   "Make the switching loops as large as possible"
+  ],
+  "answerIndex": 1,
+  "explanation": "This reduces resistance, inductance and EMI."
+ },
+ {
+  "text": "Where should regulator input and output capacitors be placed?",
+  "options": [
+   "At the far end of the board",
+   "Inside the transformer",
+   "Close to the regulator pins",
+   "On the mains side of the fuse"
+  ],
+  "answerIndex": 2,
+  "explanation": "Short connections keep them effective."
+ },
+ {
+  "text": "What is the authority for recommended regulator component values and layout?",
+  "options": [
+   "The colour of the package",
+   "The manufacturer's datasheet",
+   "The size of the heat sink",
+   "The mains frequency"
+  ],
+  "answerIndex": 1,
+  "explanation": "No two regulator families behave identically."
+ },
+ {
+  "text": "Thermal vias on a PCB help",
+  "options": [
+   "Increase the output voltage",
+   "Reduce the switching frequency",
+   "Remove the need for capacitors",
+   "Conduct heat away from regulators"
+  ],
+  "answerIndex": 3,
+  "explanation": "Even switching regulators produce some heat."
+ }
+]

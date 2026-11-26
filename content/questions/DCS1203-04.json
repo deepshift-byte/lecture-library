@@ -1,0 +1,1135 @@
+[
+ {
+  "text": "What can a transistor do that a diode cannot?",
+  "options": [
+   "Conduct in one direction only",
+   "Control a large current with a small current",
+   "Convert a.c. into d.c.",
+   "Emit light when forward biased"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is what makes amplification and digital logic possible."
+ },
+ {
+  "text": "A transistor is defined as a semiconductor device which",
+  "options": [
+   "Converts a.c. into d.c.",
+   "Stores charge between two plates",
+   "Transfers a signal from a low resistance to a high resistance",
+   "Emits light when current flows"
+  ],
+  "answerIndex": 2,
+  "explanation": "The name comes from \"transfer resistor\"."
+ },
+ {
+  "text": "A bipolar junction transistor consists of",
+  "options": [
+   "Two pn junctions formed by sandwiching one type of semiconductor between two of the opposite type",
+   "One pn junction only",
+   "A metal–semiconductor junction",
+   "A single bar of n-type silicon with no junctions"
+  ],
+  "answerIndex": 0,
+  "explanation": "It has three layers and two junctions."
+ },
+ {
+  "text": "In a pnp transistor, the middle layer is",
+  "options": [
+   "n-type",
+   "p-type",
+   "Intrinsic",
+   "Metal"
+  ],
+  "answerIndex": 0,
+  "explanation": "n-type material is sandwiched between two p-type layers."
+ },
+ {
+  "text": "In an npn transistor, the middle layer is",
+  "options": [
+   "n-type",
+   "Intrinsic",
+   "Insulating oxide",
+   "p-type"
+  ],
+  "answerIndex": 3,
+  "explanation": "p-type material is sandwiched between two n-type layers."
+ },
+ {
+  "text": "On a transistor circuit symbol, the emitter arrow indicates",
+  "options": [
+   "The direction of electron flow into the base",
+   "The direction of conventional current flow",
+   "The collector terminal",
+   "That the device is light sensitive"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the quickest way to tell npn from pnp."
+ },
+ {
+  "text": "The three sections of a bipolar transistor are the",
+  "options": [
+   "Gate, source and drain",
+   "Emitter, base and collector",
+   "Anode, cathode and gate",
+   "Input, output and ground"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gate, source and drain belong to the JFET."
+ },
+ {
+  "text": "The emitter of a transistor",
+  "options": [
+   "Supplies the charge carriers",
+   "Collects the charge carriers",
+   "Is always reverse biased",
+   "Is thin and lightly doped"
+  ],
+  "answerIndex": 0,
+  "explanation": "It supplies a large number of majority carriers."
+ },
+ {
+  "text": "The emitter–base junction of a transistor in normal operation is",
+  "options": [
+   "Reverse biased",
+   "Unbiased",
+   "In breakdown",
+   "Forward biased"
+  ],
+  "answerIndex": 3,
+  "explanation": "This allows the emitter to supply carriers."
+ },
+ {
+  "text": "The collector–base junction of a transistor in normal operation is",
+  "options": [
+   "Forward biased",
+   "Short-circuited",
+   "Unbiased",
+   "Reverse biased"
+  ],
+  "answerIndex": 3,
+  "explanation": "The collector removes carriers from its junction with the base."
+ },
+ {
+  "text": "The base of a transistor is made",
+  "options": [
+   "Thick and heavily doped",
+   "Of metal",
+   "Thin and lightly doped",
+   "Of insulating material"
+  ],
+  "answerIndex": 2,
+  "explanation": "Most carriers then pass straight through it to the collector."
+ },
+ {
+  "text": "Why is the base of a transistor thin and lightly doped?",
+  "options": [
+   "So that it can carry the largest current",
+   "So that most carriers pass through it to the collector",
+   "So that it emits light",
+   "So that it has a high breakdown voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "Little recombination happens in a thin, lightly doped base."
+ },
+ {
+  "text": "The function of the collector is to",
+  "options": [
+   "Supply the carriers",
+   "Collect the carriers and remove charges from its junction with the base",
+   "Control the gate voltage",
+   "Emit photons"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is reverse biased with respect to the base."
+ },
+ {
+  "text": "Which is an advantage of the transistor over the vacuum tube?",
+  "options": [
+   "Needs a high supply voltage",
+   "Fragile construction",
+   "Small size and no heating required",
+   "Requires a heated cathode"
+  ],
+  "answerIndex": 2,
+  "explanation": "Transistors are also light, strong and work from low voltages."
+ },
+ {
+  "text": "In an npn transistor, the input (emitter) side has",
+  "options": [
+   "High resistance because it is reverse biased",
+   "Infinite resistance",
+   "Negative resistance",
+   "Low resistance because the base–emitter junction is forward biased"
+  ],
+  "answerIndex": 3,
+  "explanation": "The output side has high resistance."
+ },
+ {
+  "text": "In a pnp transistor, conduction is mainly due to",
+  "options": [
+   "Electrons",
+   "Ions",
+   "Photons",
+   "Holes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Holes are the majority carriers in p-type emitters."
+ },
+ {
+  "text": "What is the relation between the three transistor currents?",
+  "options": [
+   "IC = IB + IE",
+   "IB = IE + IC",
+   "IE = IB × IC",
+   "IE = IB + IC"
+  ],
+  "answerIndex": 3,
+  "explanation": "This follows from Kirchhoff's current law."
+ },
+ {
+  "text": "If IC = 4.9 mA and IB = 0.1 mA, what is IE?",
+  "options": [
+   "5.0 mA",
+   "4.8 mA",
+   "0.49 mA",
+   "49 mA"
+  ],
+  "answerIndex": 0,
+  "explanation": "IE = IB + IC = 0.1 + 4.9 = 5.0 mA."
+ },
+ {
+  "text": "In a common base connection, IE = 1 mA and IC = 0.95 mA. What is IB?",
+  "options": [
+   "0.05 mA",
+   "1.95 mA",
+   "0.95 mA",
+   "0.5 mA"
+  ],
+  "answerIndex": 0,
+  "explanation": "IB = IE − IC = 0.05 mA."
+ },
+ {
+  "text": "Which transistor current is always the smallest?",
+  "options": [
+   "Base current",
+   "Collector current",
+   "Emitter current",
+   "They are all equal"
+  ],
+  "answerIndex": 0,
+  "explanation": "A small base current controls a much larger collector current."
+ },
+ {
+  "text": "When testing a transistor with a multimeter, it can be treated as",
+  "options": [
+   "A single resistor",
+   "Two diodes connected back to back",
+   "A capacitor",
+   "A single diode"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each junction should read like a diode."
+ },
+ {
+  "text": "Why does a transistor circuit need one terminal common to input and output?",
+  "options": [
+   "To increase the supply voltage",
+   "To make the transistor emit light",
+   "The transistor has only three terminals but input and output each need two",
+   "To reverse bias both junctions"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sharing a terminal gives the three configurations."
+ },
+ {
+  "text": "In the common base configuration, the terminal common to input and output is the",
+  "options": [
+   "Emitter",
+   "Collector",
+   "Base",
+   "Gate"
+  ],
+  "answerIndex": 2,
+  "explanation": "The input is between base and emitter, the output between base and collector."
+ },
+ {
+  "text": "The common base configuration provides",
+  "options": [
+   "Voltage gain but no current gain",
+   "Current gain but no voltage gain",
+   "Both current and voltage gain",
+   "Neither current nor voltage gain"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its current gain α is slightly less than 1."
+ },
+ {
+  "text": "The common emitter configuration provides",
+  "options": [
+   "Voltage gain only",
+   "Current gain only",
+   "No gain at all",
+   "Both current gain and voltage gain"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is the most widely used amplifier configuration."
+ },
+ {
+  "text": "The common collector configuration provides",
+  "options": [
+   "Voltage gain but no current gain",
+   "Current gain but no voltage gain",
+   "Both current gain and voltage gain",
+   "Only negative resistance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the emitter follower."
+ },
+ {
+  "text": "Which configuration is the most commonly used for transistor amplifiers?",
+  "options": [
+   "Common base",
+   "Common emitter",
+   "Common collector",
+   "Common gate"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the normal way of connecting a BJT."
+ },
+ {
+  "text": "In the common emitter configuration, the output is taken between",
+  "options": [
+   "The base and the emitter",
+   "The base and the collector",
+   "The gate and the source",
+   "The collector and the emitter"
+  ],
+  "answerIndex": 3,
+  "explanation": "The input is applied to the base."
+ },
+ {
+  "text": "Another name for the common collector circuit is the",
+  "options": [
+   "Grounded base amplifier",
+   "Phase splitter",
+   "Emitter follower (voltage follower)",
+   "Darlington pair"
+  ],
+  "answerIndex": 2,
+  "explanation": "The emitter voltage follows the base voltage."
+ },
+ {
+  "text": "Which is a characteristic of the emitter follower?",
+  "options": [
+   "Low input impedance and high output impedance",
+   "High voltage gain",
+   "180° phase shift between input and output",
+   "High input impedance and low output impedance"
+  ],
+  "answerIndex": 3,
+  "explanation": "This makes it ideal for impedance matching."
+ },
+ {
+  "text": "In an emitter follower, the input and output voltages are",
+  "options": [
+   "180° out of phase",
+   "90° out of phase",
+   "In phase",
+   "Unrelated"
+  ],
+  "answerIndex": 2,
+  "explanation": "The output follows the input."
+ },
+ {
+  "text": "The emitter follower is mainly used for",
+  "options": [
+   "High voltage gain",
+   "Rectification",
+   "Impedance matching",
+   "Light emission"
+  ],
+  "answerIndex": 2,
+  "explanation": "It has high input and low output impedance."
+ },
+ {
+  "text": "In the saturation region of a CE transistor, the transistor behaves like",
+  "options": [
+   "An open switch",
+   "A linear amplifier",
+   "A closed switch, with VCE almost zero",
+   "A light emitting diode"
+  ],
+  "answerIndex": 2,
+  "explanation": "Collector current is at its maximum for the load."
+ },
+ {
+  "text": "In the cut-off region of a CE transistor",
+  "options": [
+   "The collector current is zero and VCE equals VCC",
+   "VCE is zero and the collector current is maximum",
+   "The transistor amplifies linearly",
+   "The base current is maximum"
+  ],
+  "answerIndex": 0,
+  "explanation": "The transistor behaves like an open circuit."
+ },
+ {
+  "text": "In the active region of a CE transistor",
+  "options": [
+   "The collector current is controlled by the base current and is almost independent of VCE",
+   "The collector current is zero",
+   "VCE is zero",
+   "The transistor acts as a closed switch"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is the region used for amplification."
+ },
+ {
+  "text": "Which region of operation is used for amplifiers?",
+  "options": [
+   "Saturation region",
+   "Active region",
+   "Cut-off region",
+   "Breakdown region"
+  ],
+  "answerIndex": 1,
+  "explanation": "Saturation and cut-off are used for switching."
+ },
+ {
+  "text": "A transistor acting as an open switch is in the",
+  "options": [
+   "Saturation region",
+   "Active region",
+   "Cut-off region",
+   "Breakdown region"
+  ],
+  "answerIndex": 2,
+  "explanation": "No collector current flows."
+ },
+ {
+  "text": "Input resistance of a transistor is defined as",
+  "options": [
+   "The ratio of change in output voltage to change in output current",
+   "The ratio of collector current to base current",
+   "The ratio of change in input voltage to change in input current",
+   "The ratio of output power to input power"
+  ],
+  "answerIndex": 2,
+  "explanation": "It measures how much the input loads the source."
+ },
+ {
+  "text": "Output resistance of a transistor is defined as",
+  "options": [
+   "The ratio of change in input voltage to change in input current",
+   "The ratio of emitter current to base current",
+   "The ratio of change in output voltage to change in output current",
+   "Supply voltage divided by collector resistance"
+  ],
+  "answerIndex": 2,
+  "explanation": "It describes the output side."
+ },
+ {
+  "text": "Which configuration has a very high input resistance?",
+  "options": [
+   "Common base",
+   "Common emitter",
+   "Common collector",
+   "All have equal input resistance"
+  ],
+  "answerIndex": 2,
+  "explanation": "CB and CE have low input resistance."
+ },
+ {
+  "text": "Which configuration has a very high output resistance?",
+  "options": [
+   "Common base",
+   "Common collector",
+   "Common emitter",
+   "None"
+  ],
+  "answerIndex": 0,
+  "explanation": "CC has low output resistance."
+ },
+ {
+  "text": "The common base configuration is typically used for",
+  "options": [
+   "High frequency applications",
+   "Audio frequency amplification",
+   "Impedance matching",
+   "Rectification"
+  ],
+  "answerIndex": 0,
+  "explanation": "CE is for audio and CC for impedance matching."
+ },
+ {
+  "text": "The common emitter configuration is typically used for",
+  "options": [
+   "High frequency applications only",
+   "Impedance matching only",
+   "Light detection",
+   "Audio frequency amplification"
+  ],
+  "answerIndex": 3,
+  "explanation": "It gives both current and voltage gain."
+ },
+ {
+  "text": "The current amplification factor α applies to the",
+  "options": [
+   "Common emitter configuration",
+   "Common base configuration",
+   "Common collector configuration",
+   "JFET"
+  ],
+  "answerIndex": 1,
+  "explanation": "α = ΔIC / ΔIE."
+ },
+ {
+  "text": "α is defined as",
+  "options": [
+   "The ratio of change in collector current to change in emitter current",
+   "The ratio of change in collector current to change in base current",
+   "The ratio of change in emitter current to change in base current",
+   "The ratio of base current to collector current"
+  ],
+  "answerIndex": 0,
+  "explanation": "α is slightly less than 1."
+ },
+ {
+  "text": "β is defined as",
+  "options": [
+   "The ratio of change in collector current to change in emitter current",
+   "The ratio of change in emitter current to change in base current",
+   "The ratio of base current to emitter current",
+   "The ratio of change in collector current to change in base current"
+  ],
+  "answerIndex": 3,
+  "explanation": "β applies to the common emitter configuration."
+ },
+ {
+  "text": "The current amplification factor gamma (γ) applies to the",
+  "options": [
+   "Common base configuration",
+   "Common emitter configuration",
+   "Phototransistor only",
+   "Common collector configuration"
+  ],
+  "answerIndex": 3,
+  "explanation": "γ = ΔIE / ΔIB."
+ },
+ {
+  "text": "Which relation between α and β is correct?",
+  "options": [
+   "β = α × (1 − α)",
+   "β = α / (1 − α)",
+   "β = (1 − α) / α",
+   "β = 1 + α"
+  ],
+  "answerIndex": 1,
+  "explanation": "Equivalently α = β / (1 + β)."
+ },
+ {
+  "text": "Which relation between γ and β is correct?",
+  "options": [
+   "γ = β + 1",
+   "γ = β − 1",
+   "γ = 1 / β",
+   "γ = β²"
+  ],
+  "answerIndex": 0,
+  "explanation": "Because IE = IB + IC."
+ },
+ {
+  "text": "If α = 0.98, what is β?",
+  "options": [
+   "0.49",
+   "98",
+   "4.9",
+   "49"
+  ],
+  "answerIndex": 3,
+  "explanation": "β = 0.98 / 0.02 = 49."
+ },
+ {
+  "text": "If α = 0.96, what is β?",
+  "options": [
+   "24",
+   "96",
+   "0.24",
+   "25"
+  ],
+  "answerIndex": 0,
+  "explanation": "β = 0.96 / 0.04 = 24."
+ },
+ {
+  "text": "If β = 19, what is α?",
+  "options": [
+   "0.19",
+   "1.9",
+   "0.05",
+   "0.95"
+  ],
+  "answerIndex": 3,
+  "explanation": "α = 19 / 20 = 0.95."
+ },
+ {
+  "text": "If the base current is 5 percent and the collector current is 95 percent of the emitter current, what is β?",
+  "options": [
+   "0.95",
+   "95",
+   "20",
+   "19"
+  ],
+  "answerIndex": 3,
+  "explanation": "β = 95 / 5 = 19."
+ },
+ {
+  "text": "If β = 49, what is γ?",
+  "options": [
+   "48",
+   "0.98",
+   "49",
+   "50"
+  ],
+  "answerIndex": 3,
+  "explanation": "γ = β + 1."
+ },
+ {
+  "text": "In a common base connection, α = 0.9 and IE = 1 mA. What is IB?",
+  "options": [
+   "0.1 mA",
+   "0.9 mA",
+   "1.9 mA",
+   "0.01 mA"
+  ],
+  "answerIndex": 0,
+  "explanation": "IC = 0.9 mA, so IB = 1 − 0.9 = 0.1 mA."
+ },
+ {
+  "text": "In a common base connection with α = 0.95, a 2 kΩ collector resistor drops 2 V. What is IC?",
+  "options": [
+   "1 mA",
+   "4 mA",
+   "0.5 mA",
+   "2 mA"
+  ],
+  "answerIndex": 0,
+  "explanation": "IC = 2 V ÷ 2000 Ω = 1 mA."
+ },
+ {
+  "text": "In the same circuit (IC = 1 mA, α = 0.95), what is IE?",
+  "options": [
+   "0.95 mA",
+   "1 mA",
+   "About 1.053 mA",
+   "2.05 mA"
+  ],
+  "answerIndex": 2,
+  "explanation": "IE = IC ÷ α = 1 ÷ 0.95."
+ },
+ {
+  "text": "In the same circuit (IC = 1 mA, IE = 1.053 mA), what is IB?",
+  "options": [
+   "1.053 mA",
+   "0.95 mA",
+   "About 0.053 mA",
+   "2.053 mA"
+  ],
+  "answerIndex": 2,
+  "explanation": "IB = IE − IC."
+ },
+ {
+  "text": "A CE circuit has VCC = 8 V and 0.5 V across RC. What is VCE?",
+  "options": [
+   "8.5 V",
+   "0.5 V",
+   "4 V",
+   "7.5 V"
+  ],
+  "answerIndex": 3,
+  "explanation": "VCE = VCC − VRC."
+ },
+ {
+  "text": "A CE circuit has 0.5 V across an 800 Ω collector resistor. What is IC?",
+  "options": [
+   "1.6 mA",
+   "400 mA",
+   "6.25 mA",
+   "0.625 mA"
+  ],
+  "answerIndex": 3,
+  "explanation": "IC = 0.5 ÷ 800."
+ },
+ {
+  "text": "With IC = 0.625 mA and β = 24, what is the base current?",
+  "options": [
+   "About 26 µA",
+   "15 mA",
+   "0.6 mA",
+   "2.6 µA"
+  ],
+  "answerIndex": 0,
+  "explanation": "IB = IC ÷ β = 0.026 mA."
+ },
+ {
+  "text": "A transistor has IB = 68 µA and IE = 30 mA. What is IC?",
+  "options": [
+   "30.07 mA",
+   "68 mA",
+   "2.04 mA",
+   "About 29.93 mA"
+  ],
+  "answerIndex": 3,
+  "explanation": "IC = IE − IB."
+ },
+ {
+  "text": "VCEsat on a transistor datasheet means",
+  "options": [
+   "Maximum collector current",
+   "Collector–emitter cut-off current",
+   "Collector–emitter saturation voltage",
+   "Base–emitter breakdown voltage"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is the small VCE when the transistor is fully on."
+ },
+ {
+  "text": "ICMax on a transistor datasheet means",
+  "options": [
+   "Maximum collector current",
+   "Collector–emitter saturation voltage",
+   "Collector cut-off current",
+   "Minimum base current"
+  ],
+  "answerIndex": 0,
+  "explanation": "Exceeding it can destroy the transistor."
+ },
+ {
+  "text": "VCEO means",
+  "options": [
+   "Collector–emitter voltage with the emitter open",
+   "Collector–emitter voltage with the base open circuit",
+   "Base–emitter voltage at saturation",
+   "Output voltage of the emitter follower"
+  ],
+  "answerIndex": 1,
+  "explanation": "The O stands for open base."
+ },
+ {
+  "text": "ICEO means",
+  "options": [
+   "Collector–emitter cut-off current",
+   "Maximum collector current",
+   "Emitter current at saturation",
+   "Base current at cut-off"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the leakage current with the base open."
+ },
+ {
+  "text": "What is the remedy for excessive power dissipation in a transistor?",
+  "options": [
+   "Increase the base current",
+   "Remove the collector resistor",
+   "Fit a metal heat sink",
+   "Reverse the supply"
+  ],
+  "answerIndex": 2,
+  "explanation": "The heat sink carries the heat away."
+ },
+ {
+  "text": "What happens if the supply polarity to a transistor circuit is reversed?",
+  "options": [
+   "The gain doubles",
+   "It becomes a phototransistor",
+   "Nothing happens",
+   "The transistor can be destroyed at once"
+  ],
+  "answerIndex": 3,
+  "explanation": "Always check polarity before switching on."
+ },
+ {
+  "text": "A phototransistor is",
+  "options": [
+   "A bipolar transistor in a transparent case so light reaches the base–collector junction",
+   "A transistor that emits light",
+   "A JFET with a metal gate",
+   "A diode with two arrows pointing out"
+  ],
+  "answerIndex": 0,
+  "explanation": "Light replaces or adds to the base current."
+ },
+ {
+  "text": "The circuit symbol of a phototransistor shows",
+  "options": [
+   "Arrows pointing out of the transistor",
+   "Tails on the bar",
+   "A Z-shaped bar",
+   "Arrows pointing into the transistor"
+  ],
+  "answerIndex": 3,
+  "explanation": "Inward arrows mean light sensitive."
+ },
+ {
+  "text": "How does a phototransistor work?",
+  "options": [
+   "Photon-generated current at the base–collector junction is amplified by the transistor gain",
+   "It emits light when current flows",
+   "Light raises its breakdown voltage",
+   "Light reverses its polarity"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is more sensitive than a photodiode."
+ },
+ {
+  "text": "What does a phototransistor become if its emitter is left unconnected?",
+  "options": [
+   "An LED",
+   "A Zener diode",
+   "An ordinary photodiode",
+   "A JFET"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only the base–collector junction remains in use."
+ },
+ {
+  "text": "In the active (linear) mode, a phototransistor gives",
+  "options": [
+   "Only on or off outputs",
+   "No output at all",
+   "A constant output regardless of light",
+   "An output proportional to the intensity of light"
+  ],
+  "answerIndex": 3,
+  "explanation": "Used in light measurement."
+ },
+ {
+  "text": "The switch mode of a phototransistor is used for",
+  "options": [
+   "Measuring exact light levels",
+   "Voltage regulation",
+   "Detecting objects, sending data and reading encoders",
+   "Rectifying mains"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only presence or absence of light matters."
+ },
+ {
+  "text": "An optocoupler couples a signal from input to output using",
+  "options": [
+   "Light from an LED received by a photodiode or phototransistor",
+   "A transformer winding",
+   "A direct copper connection",
+   "A capacitor"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is also called an opto-isolator."
+ },
+ {
+  "text": "The main purpose of an optocoupler is to",
+  "options": [
+   "Amplify voltage by 100 times",
+   "Rectify a.c.",
+   "Store data",
+   "Provide electrical isolation between two circuits"
+  ],
+  "answerIndex": 3,
+  "explanation": "Input and output share only a beam of light."
+ },
+ {
+  "text": "Why are optocouplers used when a microcontroller controls a mains-powered machine?",
+  "options": [
+   "They increase the mains voltage",
+   "They make the microcontroller faster",
+   "They convert d.c. to a.c.",
+   "A high voltage fault on one side cannot travel to the other side"
+  ],
+  "answerIndex": 3,
+  "explanation": "They protect the low voltage circuit."
+ },
+ {
+  "text": "Optocouplers are used in optical encoders to",
+  "options": [
+   "Generate radio waves",
+   "Rectify the motor supply",
+   "Store the position in memory",
+   "Detect edge transitions on an encoder wheel to find position"
+  ],
+  "answerIndex": 3,
+  "explanation": "The wheel interrupts the light beam."
+ },
+ {
+  "text": "A JFET is called a unipolar transistor because",
+  "options": [
+   "It has only one pn junction",
+   "It has one terminal",
+   "It works only with one supply polarity",
+   "Conduction is by one type of carrier only"
+  ],
+  "answerIndex": 3,
+  "explanation": "The BJT uses both electrons and holes."
+ },
+ {
+  "text": "The three terminals of a JFET are",
+  "options": [
+   "Emitter, base and collector",
+   "Anode, cathode and gate",
+   "Gate, source and drain",
+   "Base, drain and emitter"
+  ],
+  "answerIndex": 2,
+  "explanation": "G, S and D."
+ },
+ {
+  "text": "An n-channel JFET has a conducting bar made of",
+  "options": [
+   "p-type material",
+   "Metal",
+   "Intrinsic silicon only",
+   "n-type material"
+  ],
+  "answerIndex": 3,
+  "explanation": "A p-type bar gives a p-channel JFET."
+ },
+ {
+  "text": "The JFET operates on the principle that",
+  "options": [
+   "The channel width and resistance vary with the reverse gate–source voltage",
+   "Light changes the channel resistance",
+   "Heating the gate increases current",
+   "Tunnelling occurs through the gate"
+  ],
+  "answerIndex": 0,
+  "explanation": "More reverse gate bias narrows the channel."
+ },
+ {
+  "text": "Why does a JFET have a very high input impedance?",
+  "options": [
+   "Its gate–source junction is always reverse biased",
+   "Its gate is forward biased",
+   "It has no channel",
+   "It uses both carrier types"
+  ],
+  "answerIndex": 0,
+  "explanation": "Almost no gate current flows."
+ },
+ {
+  "text": "In a JFET, the source current is",
+  "options": [
+   "Equal to the drain current",
+   "Twice the drain current",
+   "Equal to the gate current",
+   "Zero"
+  ],
+  "answerIndex": 0,
+  "explanation": "No significant current enters the gate."
+ },
+ {
+  "text": "Which is an application of the JFET?",
+  "options": [
+   "Low-noise RF amplifiers",
+   "Mains rectification",
+   "Light emission",
+   "Voltage regulation by breakdown"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its high input impedance and low noise suit weak antenna signals."
+ },
+ {
+  "text": "JFETs are used in phase shift oscillators to",
+  "options": [
+   "Increase the loading effect",
+   "Rectify the output",
+   "Minimise the loading effect",
+   "Emit light"
+  ],
+  "answerIndex": 2,
+  "explanation": "Their high input impedance draws little current."
+ },
+ {
+  "text": "Transistor biasing is defined as",
+  "options": [
+   "Reversing the supply polarity",
+   "Removing all d.c. from the transistor",
+   "Heating the transistor to working temperature",
+   "The proper flow of zero-signal collector current and maintenance of proper VCE during the signal"
+  ],
+  "answerIndex": 3,
+  "explanation": "It sets the transistor in the right region."
+ },
+ {
+  "text": "The basic purpose of transistor biasing is to keep",
+  "options": [
+   "The base–emitter junction forward biased and the collector–base junction reverse biased",
+   "Both junctions forward biased",
+   "Both junctions reverse biased",
+   "The base–emitter junction reverse biased"
+  ],
+  "answerIndex": 0,
+  "explanation": "This keeps the transistor in its active region."
+ },
+ {
+  "text": "Faithful amplification means",
+  "options": [
+   "Clipping the signal to remove noise",
+   "Raising the strength of a weak signal without changing its shape",
+   "Converting the signal to d.c.",
+   "Doubling the frequency of the signal"
+  ],
+  "answerIndex": 1,
+  "explanation": "Proper biasing is needed for it."
+ },
+ {
+  "text": "Which is NOT a condition for faithful amplification?",
+  "options": [
+   "Proper zero-signal collector current",
+   "Minimum proper base–emitter voltage at any instant",
+   "Maximum possible base current at all times",
+   "Minimum proper collector–emitter voltage at any instant"
+  ],
+  "answerIndex": 2,
+  "explanation": "Too much base current drives the transistor into saturation."
+ },
+ {
+  "text": "Which of the following is a method of transistor biasing?",
+  "options": [
+   "Bridge bias",
+   "Pi bias",
+   "Tunnel bias",
+   "Voltage divider bias"
+  ],
+  "answerIndex": 3,
+  "explanation": "Others include base bias, collector feedback bias and emitter bias."
+ },
+ {
+  "text": "In the base bias circuit, the base resistor RB is approximately",
+  "options": [
+   "VCC / IB",
+   "IB / VCC",
+   "VCC × IB",
+   "β × IB"
+  ],
+  "answerIndex": 0,
+  "explanation": "VBE is small compared with VCC."
+ },
+ {
+  "text": "In the base bias circuit, IC is related to IB by",
+  "options": [
+   "IC = IB / β",
+   "IC = α × IB",
+   "IC = IB + β",
+   "IC = β × IB"
+  ],
+  "answerIndex": 3,
+  "explanation": "β is the CE current gain."
+ },
+ {
+  "text": "The d.c. load line is",
+  "options": [
+   "The input characteristic of the transistor",
+   "A line on the output characteristics giving IC and VCE under zero-signal conditions",
+   "A graph of gain against frequency",
+   "The breakdown curve of the collector"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is drawn between saturation and cut-off."
+ },
+ {
+  "text": "The two end points of the d.c. load line are",
+  "options": [
+   "Zero and infinity",
+   "VBE and IB",
+   "VCC on the voltage axis and VCC/RC on the current axis",
+   "The Q point and the origin"
+  ],
+  "answerIndex": 2,
+  "explanation": "Cut-off gives VCE = VCC; saturation gives IC = VCC/RC."
+ },
+ {
+  "text": "A base bias circuit has VCC = 10 V and RC = 1 kΩ. What is the saturation current on the load line?",
+  "options": [
+   "1 mA",
+   "100 mA",
+   "0.1 mA",
+   "10 mA"
+  ],
+  "answerIndex": 3,
+  "explanation": "IC(sat) = VCC / RC = 10 / 1000."
+ },
+ {
+  "text": "The Q point of a transistor is",
+  "options": [
+   "Its operating (quiescent) point",
+   "Its maximum collector current",
+   "Its breakdown voltage",
+   "The point where it emits light"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is found where the a.c. and d.c. load lines intersect."
+ },
+ {
+  "text": "If the Q point is placed near cut-off, the output signal is",
+  "options": [
+   "Clipped in the positive half cycle",
+   "Not clipped at all",
+   "Doubled in amplitude",
+   "Clipped in the negative half cycle"
+  ],
+  "answerIndex": 3,
+  "explanation": "The transistor turns off during part of the signal."
+ },
+ {
+  "text": "If the Q point is placed near saturation, the output signal is",
+  "options": [
+   "Clipped in the negative half cycle",
+   "Perfectly faithful",
+   "Converted to d.c.",
+   "Clipped in the positive half cycle"
+  ],
+  "answerIndex": 3,
+  "explanation": "The transistor saturates during part of the signal."
+ },
+ {
+  "text": "Where should the Q point be placed for faithful amplification?",
+  "options": [
+   "Near cut-off",
+   "In the middle of the active region",
+   "Near saturation",
+   "In the breakdown region"
+  ],
+  "answerIndex": 1,
+  "explanation": "The signal can swing equally both ways."
+ },
+ {
+  "text": "Stabilisation of the operating point means",
+  "options": [
+   "Fixing the supply voltage at 5 V",
+   "Holding the transistor in saturation",
+   "Removing the collector resistor",
+   "Making it independent of temperature changes and transistor variations"
+  ],
+  "answerIndex": 3,
+  "explanation": "A good bias circuit gives good stabilisation."
+ },
+ {
+  "text": "Thermal runaway in a transistor is",
+  "options": [
+   "A fall in current as temperature rises",
+   "A rise in temperature increasing current, which raises temperature further until the device is destroyed",
+   "The transistor switching off when cold",
+   "Light causing the collector current to rise"
+  ],
+  "answerIndex": 1,
+  "explanation": "Stabilisation protects against it."
+ },
+ {
+  "text": "Which is a reason why stabilisation of the operating point is necessary?",
+  "options": [
+   "The supply frequency changes",
+   "Collector current depends on temperature",
+   "The base is heavily doped",
+   "The emitter arrow can point either way"
+  ],
+  "answerIndex": 1,
+  "explanation": "Transistor-to-transistor variations and thermal runaway are other reasons."
+ }
+]

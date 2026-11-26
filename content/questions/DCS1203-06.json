@@ -1,0 +1,1047 @@
+[
+ {
+  "text": "One of the primary uses of a transistor is to",
+  "options": [
+   "Rectify mains a.c.",
+   "Amplify a.c. signals",
+   "Store charge",
+   "Emit light"
+  ],
+  "answerIndex": 1,
+  "explanation": "The signal might be audio or radio frequency."
+ },
+ {
+  "text": "An amplifier must raise the strength of a signal",
+  "options": [
+   "By clipping both half cycles",
+   "By converting it to d.c.",
+   "Without distorting the original input",
+   "By halving its frequency"
+  ],
+  "answerIndex": 2,
+  "explanation": "This is faithful amplification."
+ },
+ {
+  "text": "The region between cut-off and saturation is called the",
+  "options": [
+   "Linear region",
+   "Breakdown region",
+   "Ohmic region",
+   "Dead zone"
+  ],
+  "answerIndex": 0,
+  "explanation": "A transistor operating there is a linear amplifier."
+ },
+ {
+  "text": "A transistor operating in the linear region is called a",
+  "options": [
+   "Switching transistor",
+   "Saturated switch",
+   "Rectifier",
+   "Linear amplifier"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its output is a faithful enlarged copy of the input."
+ },
+ {
+  "text": "What happens if the operating point strays outside the linear region?",
+  "options": [
+   "The gain becomes infinite",
+   "The output becomes pure d.c.",
+   "Part of the signal is clipped and amplification is no longer faithful",
+   "The frequency doubles"
+  ],
+  "answerIndex": 2,
+  "explanation": "That is why biasing matters."
+ },
+ {
+  "text": "In the single stage CE amplifier, which components form the biasing and stabilisation circuit?",
+  "options": [
+   "C1, C2 and CE",
+   "RC and RL only",
+   "The transistor and the load",
+   "R1, R2 and RE"
+  ],
+  "answerIndex": 3,
+  "explanation": "R1 and R2 form the voltage divider; RE stabilises."
+ },
+ {
+  "text": "The biasing method used in the standard single stage CE amplifier is",
+  "options": [
+   "Base bias only",
+   "Zener bias",
+   "Voltage divider bias",
+   "No bias"
+  ],
+  "answerIndex": 2,
+  "explanation": "R1 and R2 divide the supply to set the base voltage."
+ },
+ {
+  "text": "What could happen if the biasing circuit of a CE amplifier fails to set a proper operating point?",
+  "options": [
+   "The amplifier becomes a rectifier",
+   "The output becomes larger without distortion",
+   "Part of the negative half cycle of the signal may be cut off in the output",
+   "The supply voltage doubles"
+  ],
+  "answerIndex": 2,
+  "explanation": "A poor Q point leads to clipping."
+ },
+ {
+  "text": "The function of the input capacitor in a CE amplifier is to",
+  "options": [
+   "Bypass the emitter resistor",
+   "Increase the supply voltage",
+   "Rectify the input signal",
+   "Couple the signal to the base without changing the bias"
+  ],
+  "answerIndex": 3,
+  "explanation": "It blocks d.c. from the source."
+ },
+ {
+  "text": "If the input capacitor were left out of a CE amplifier",
+  "options": [
+   "The gain would double",
+   "The output would be in phase with the input",
+   "Nothing would change",
+   "The source resistance would appear across R2 and change the bias"
+  ],
+  "answerIndex": 3,
+  "explanation": "The capacitor keeps the source's d.c. path away from the bias network."
+ },
+ {
+  "text": "The emitter bypass capacitor CE is connected",
+  "options": [
+   "In series with the base",
+   "In series with the collector resistor",
+   "In parallel with the emitter resistor RE",
+   "Across the supply"
+  ],
+  "answerIndex": 2,
+  "explanation": "It gives the a.c. signal a low reactance path."
+ },
+ {
+  "text": "The function of the emitter bypass capacitor is to",
+  "options": [
+   "Couple the signal to the next stage",
+   "Block the d.c. supply",
+   "Set the bias voltage",
+   "Provide a low reactance path for the amplified a.c. signal around RE"
+  ],
+  "answerIndex": 3,
+  "explanation": "Without it, RE would reduce the a.c. gain."
+ },
+ {
+  "text": "What happens to the gain of a CE amplifier if the emitter bypass capacitor is removed?",
+  "options": [
+   "The gain rises sharply",
+   "The gain falls",
+   "The output becomes d.c.",
+   "The amplifier oscillates at 50 Hz"
+  ],
+  "answerIndex": 1,
+  "explanation": "RE then gives negative feedback to the a.c. signal."
+ },
+ {
+  "text": "The coupling capacitor (C2 or CC) in a CE amplifier",
+  "options": [
+   "Couples one stage of amplification to the next",
+   "Bypasses the emitter resistor",
+   "Sets the base bias",
+   "Rectifies the output"
+  ],
+  "answerIndex": 0,
+  "explanation": "It passes a.c. and blocks d.c. between stages."
+ },
+ {
+  "text": "The coupling capacitor also reduces",
+  "options": [
+   "The supply voltage",
+   "The transistor's β",
+   "The drastic change caused by the shunting effect of RC",
+   "The input frequency"
+  ],
+  "answerIndex": 2,
+  "explanation": "It isolates the stage's d.c. conditions."
+ },
+ {
+  "text": "All three capacitors in a CE amplifier rely on the fact that a capacitor",
+  "options": [
+   "Passes d.c. and blocks a.c.",
+   "Blocks both a.c. and d.c.",
+   "Amplifies a.c.",
+   "Passes a.c. and blocks d.c."
+  ],
+  "answerIndex": 3,
+  "explanation": "They keep the bias in place while letting the signal through."
+ },
+ {
+  "text": "The capacitors in an amplifier can be thought of as",
+  "options": [
+   "Gatekeepers that let the signal through and keep the bias in place",
+   "Sources of extra gain",
+   "Rectifiers for the signal",
+   "Heat sinks"
+  ],
+  "answerIndex": 0,
+  "explanation": "The d.c. conditions stay where the designer set them."
+ },
+ {
+  "text": "The a.c. load line gives the values of IC and VCE",
+  "options": [
+   "When no signal is applied",
+   "When the signal is applied",
+   "Only at cut-off",
+   "Only at saturation"
+  ],
+  "answerIndex": 1,
+  "explanation": "The d.c. load line applies with no signal."
+ },
+ {
+  "text": "The d.c. load line applies",
+  "options": [
+   "Only while a signal is present",
+   "Only at high frequencies",
+   "When there is no signal",
+   "Only when the transistor is saturated"
+  ],
+  "answerIndex": 2,
+  "explanation": "It describes zero-signal conditions."
+ },
+ {
+  "text": "In a CE amplifier, the a.c. load RAC is",
+  "options": [
+   "RC alone",
+   "RL alone",
+   "RC in series with RL",
+   "RC in parallel with RL"
+  ],
+  "answerIndex": 3,
+  "explanation": "The load and the collector resistor share the a.c. signal."
+ },
+ {
+  "text": "Compared with the d.c. load line, the a.c. load line is",
+  "options": [
+   "Steeper",
+   "Less steep",
+   "Identical",
+   "Horizontal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The a.c. load is smaller than RC alone."
+ },
+ {
+  "text": "Where do the a.c. and d.c. load lines intersect?",
+  "options": [
+   "At cut-off",
+   "At saturation",
+   "At the Q point",
+   "At the origin"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Q point is true with or without a signal."
+ },
+ {
+  "text": "The maximum collector–emitter voltage on the a.c. load line is",
+  "options": [
+   "VCE − IC × RAC",
+   "VCC × RAC",
+   "IC / RAC",
+   "VCE + IC × RAC"
+  ],
+  "answerIndex": 3,
+  "explanation": "This is where the a.c. line meets the voltage axis."
+ },
+ {
+  "text": "The maximum collector current on the a.c. load line is",
+  "options": [
+   "IC − VCE / RAC",
+   "VCE × RAC",
+   "IC + VCE / RAC",
+   "VCC / RC only"
+  ],
+  "answerIndex": 2,
+  "explanation": "This is where the a.c. line meets the current axis."
+ },
+ {
+  "text": "RC = 4.7 kΩ and RL = 4.7 kΩ. What is the a.c. load RAC?",
+  "options": [
+   "9.4 kΩ",
+   "2.35 kΩ",
+   "4.7 kΩ",
+   "1 kΩ"
+  ],
+  "answerIndex": 1,
+  "explanation": "Equal resistors in parallel give half the value."
+ },
+ {
+  "text": "RC = 6 kΩ and RL = 3 kΩ. What is RAC?",
+  "options": [
+   "9 kΩ",
+   "4.5 kΩ",
+   "3 kΩ",
+   "2 kΩ"
+  ],
+  "answerIndex": 3,
+  "explanation": "(6 × 3) ÷ (6 + 3) = 2 kΩ."
+ },
+ {
+  "text": "At the Q point VCE = 5 V, IC = 2 mA and RAC = 2 kΩ. What is VCE(max) on the a.c. load line?",
+  "options": [
+   "9 V",
+   "7 V",
+   "5 V",
+   "10 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "5 + 0.002 × 2000 = 9 V."
+ },
+ {
+  "text": "At the Q point VCE = 4 V, IC = 1 mA and RAC = 2 kΩ. What is IC(max) on the a.c. load line?",
+  "options": [
+   "2 mA",
+   "3 mA",
+   "5 mA",
+   "1 mA"
+  ],
+  "answerIndex": 1,
+  "explanation": "1 mA + 4 V ÷ 2 kΩ = 3 mA."
+ },
+ {
+  "text": "The voltage gain of an amplifier is defined as",
+  "options": [
+   "The ratio of d.c. collector voltage to supply voltage",
+   "The ratio of a.c. output voltage to a.c. input voltage",
+   "Output power divided by input power",
+   "Input voltage divided by output voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only a.c. quantities are considered."
+ },
+ {
+  "text": "To find the voltage gain, we consider",
+  "options": [
+   "Only the d.c. bias values",
+   "Both the d.c. and a.c. values added together",
+   "Only the supply voltage",
+   "Only the a.c. currents and voltages, not the d.c. bias values"
+  ],
+  "answerIndex": 3,
+  "explanation": "The bias sets the operating point; the signal is a.c."
+ },
+ {
+  "text": "In a CE amplifier, the a.c. output voltage is",
+  "options": [
+   "ib × Rin",
+   "ic × RAC",
+   "ic × Rin",
+   "ib × RAC"
+  ],
+  "answerIndex": 1,
+  "explanation": "The collector signal current flows through the a.c. load."
+ },
+ {
+  "text": "In a CE amplifier, the a.c. input voltage is",
+  "options": [
+   "ic × RAC",
+   "ic × Rin",
+   "β × Rin",
+   "ib × Rin"
+  ],
+  "answerIndex": 3,
+  "explanation": "The base signal current flows through the input resistance."
+ },
+ {
+  "text": "The voltage gain of a CE amplifier is given by",
+  "options": [
+   "Av = β² × RAC / Rin",
+   "Av = Rin / RAC",
+   "Av = β / RAC",
+   "Av = β × RAC / Rin"
+  ],
+  "answerIndex": 3,
+  "explanation": "Since β = ic / ib."
+ },
+ {
+  "text": "The power gain of a CE amplifier is given by",
+  "options": [
+   "AP = β × RAC / Rin",
+   "AP = β / Rin",
+   "AP = β² × RAC / Rin",
+   "AP = RAC / β"
+  ],
+  "answerIndex": 2,
+  "explanation": "Power gain is current gain times voltage gain."
+ },
+ {
+  "text": "Power gain is equal to",
+  "options": [
+   "Voltage gain divided by current gain",
+   "Current gain plus voltage gain",
+   "Current gain multiplied by voltage gain",
+   "Voltage gain squared only"
+  ],
+  "answerIndex": 2,
+  "explanation": "β × (β × RAC / Rin)."
+ },
+ {
+  "text": "An amplifier has β = 100, RAC = 2.35 kΩ and Rin = 2 kΩ. What is its voltage gain?",
+  "options": [
+   "117.5",
+   "1175",
+   "85",
+   "11 750"
+  ],
+  "answerIndex": 0,
+  "explanation": "100 × 2350 ÷ 2000."
+ },
+ {
+  "text": "An amplifier has β = 100, RAC = 2.35 kΩ and Rin = 2 kΩ. What is its power gain?",
+  "options": [
+   "117.5",
+   "1175",
+   "235",
+   "11 750"
+  ],
+  "answerIndex": 3,
+  "explanation": "100² × 1.175."
+ },
+ {
+  "text": "An amplifier with a voltage gain of 117.5 receives a 10 mV input. What is the output?",
+  "options": [
+   "117.5 mV",
+   "11.75 V",
+   "About 1.175 V",
+   "10 mV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Provided the transistor stays in the linear region."
+ },
+ {
+  "text": "An amplifier has β = 80, RAC = 3 kΩ and Rin = 1.5 kΩ. What is its voltage gain?",
+  "options": [
+   "160",
+   "40",
+   "120",
+   "12 800"
+  ],
+  "answerIndex": 0,
+  "explanation": "80 × 3 ÷ 1.5 = 160."
+ },
+ {
+  "text": "An amplifier has β = 80, RAC = 3 kΩ and Rin = 1.5 kΩ. What is its power gain?",
+  "options": [
+   "160",
+   "6400",
+   "240",
+   "12 800"
+  ],
+  "answerIndex": 3,
+  "explanation": "80² × 2 = 12 800."
+ },
+ {
+  "text": "An amplifier has β = 50, RAC = 2 kΩ and Rin = 1 kΩ. What is its voltage gain?",
+  "options": [
+   "100",
+   "25",
+   "5000",
+   "50"
+  ],
+  "answerIndex": 0,
+  "explanation": "50 × 2 = 100."
+ },
+ {
+  "text": "The output of a common emitter amplifier is",
+  "options": [
+   "In phase with the input",
+   "90 degrees out of phase with the input",
+   "180 degrees out of phase with the input",
+   "Always equal to the input"
+  ],
+  "answerIndex": 2,
+  "explanation": "The CE amplifier inverts the signal."
+ },
+ {
+  "text": "As the input voltage to a CE amplifier rises, the collector voltage",
+  "options": [
+   "Rises",
+   "Stays the same",
+   "Becomes zero permanently",
+   "Falls"
+  ],
+  "answerIndex": 3,
+  "explanation": "More collector current drops more voltage across RC."
+ },
+ {
+  "text": "The bel represents a power ratio of",
+  "options": [
+   "10 to 1",
+   "2 to 1",
+   "100 to 1",
+   "3 to 1"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a logarithmic unit."
+ },
+ {
+  "text": "The bel was named after",
+  "options": [
+   "Alexander Graham Bell",
+   "Georg Ohm",
+   "James Watt",
+   "Michael Faraday"
+  ],
+  "answerIndex": 0,
+  "explanation": "He invented the telephone."
+ },
+ {
+  "text": "A power ratio of 100 to 1 is equal to",
+  "options": [
+   "1 bel",
+   "10 bels",
+   "100 bels",
+   "2 bels"
+  ],
+  "answerIndex": 3,
+  "explanation": "log10(100) = 2."
+ },
+ {
+  "text": "A power ratio of 1000 to 1 is equal to",
+  "options": [
+   "30 bels",
+   "3 bels",
+   "1 bel",
+   "1000 bels"
+  ],
+  "answerIndex": 1,
+  "explanation": "log10(1000) = 3."
+ },
+ {
+  "text": "The number of bels for a power ratio is given by",
+  "options": [
+   "10 log (P2 / P1)",
+   "log (P2 / P1)",
+   "20 log (P2 / P1)",
+   "P2 / P1"
+  ],
+  "answerIndex": 1,
+  "explanation": "The bel is the base-10 logarithm of the power ratio."
+ },
+ {
+  "text": "How many decibels make one bel?",
+  "options": [
+   "1",
+   "2",
+   "10",
+   "100"
+  ],
+  "answerIndex": 2,
+  "explanation": "The decibel is one tenth of a bel."
+ },
+ {
+  "text": "The power gain in decibels is given by",
+  "options": [
+   "10 log (P2 / P1)",
+   "log (P2 / P1)",
+   "20 log (P2 / P1)",
+   "P2 / P1 × 10"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ten decibels make one bel."
+ },
+ {
+  "text": "Why is the decibel used instead of the bel?",
+  "options": [
+   "The bel cannot measure power",
+   "The decibel is linear",
+   "The bel is a rather large and inconvenient unit",
+   "The bel is only for sound"
+  ],
+  "answerIndex": 2,
+  "explanation": "A smaller unit is more practical."
+ },
+ {
+  "text": "A power ratio of 10 to 1 is",
+  "options": [
+   "1 dB",
+   "10 dB",
+   "20 dB",
+   "100 dB"
+  ],
+  "answerIndex": 1,
+  "explanation": "10 log 10 = 10 dB."
+ },
+ {
+  "text": "A power ratio of 100 to 1 is",
+  "options": [
+   "10 dB",
+   "20 dB",
+   "2 dB",
+   "100 dB"
+  ],
+  "answerIndex": 1,
+  "explanation": "10 log 100 = 20 dB."
+ },
+ {
+  "text": "A power ratio of 1000 to 1 is",
+  "options": [
+   "10 dB",
+   "20 dB",
+   "30 dB",
+   "100 dB"
+  ],
+  "answerIndex": 2,
+  "explanation": "10 log 1000 = 30 dB."
+ },
+ {
+  "text": "A power ratio of 10 000 to 1 is",
+  "options": [
+   "4 dB",
+   "10 000 dB",
+   "40 dB",
+   "400 dB"
+  ],
+  "answerIndex": 2,
+  "explanation": "10 log 10 000 = 40 dB."
+ },
+ {
+  "text": "A power gain of one million is",
+  "options": [
+   "6 dB",
+   "600 dB",
+   "1 000 000 dB",
+   "60 dB"
+  ],
+  "answerIndex": 3,
+  "explanation": "10 log 10⁶ = 60 dB."
+ },
+ {
+  "text": "A power gain of 2 is approximately",
+  "options": [
+   "2 dB",
+   "20 dB",
+   "3 dB",
+   "0.3 dB"
+  ],
+  "answerIndex": 2,
+  "explanation": "10 log 2 ≈ 3 dB."
+ },
+ {
+  "text": "An amplifier has a power gain of 30 dB. What is the power ratio?",
+  "options": [
+   "30",
+   "1000",
+   "300",
+   "100"
+  ],
+  "answerIndex": 1,
+  "explanation": "30 dB = 3 bels = 10³."
+ },
+ {
+  "text": "An amplifier has a power gain of 20 dB. What is the power ratio?",
+  "options": [
+   "20",
+   "200",
+   "100",
+   "10"
+  ],
+  "answerIndex": 2,
+  "explanation": "20 dB = 2 bels = 10²."
+ },
+ {
+  "text": "An amplifier delivers 5 W from an input of 0.05 W. What is its power gain in dB?",
+  "options": [
+   "20 dB",
+   "10 dB",
+   "100 dB",
+   "40 dB"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ratio 100, so 10 log 100 = 20 dB."
+ },
+ {
+  "text": "An amplifier delivers 10 W from an input of 10 mW. What is its power gain in dB?",
+  "options": [
+   "20 dB",
+   "10 dB",
+   "1000 dB",
+   "30 dB"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ratio 1000, so 30 dB."
+ },
+ {
+  "text": "A power gain of 0 dB means",
+  "options": [
+   "Output power is zero",
+   "The gain is infinite",
+   "Output power equals input power",
+   "The output is ten times the input"
+  ],
+  "answerIndex": 2,
+  "explanation": "10 log 1 = 0."
+ },
+ {
+  "text": "A main advantage of expressing gains in decibels is that",
+  "options": [
+   "They become linear",
+   "Phase shift disappears",
+   "They are always larger numbers",
+   "Stage gains can be added instead of multiplied"
+  ],
+  "answerIndex": 3,
+  "explanation": "Decibels also keep large numbers manageable."
+ },
+ {
+  "text": "Bandwidth is",
+  "options": [
+   "The highest frequency an amplifier passes",
+   "The gain at 1 kHz",
+   "The band of frequencies between the upper and lower cut-off frequencies",
+   "The width of the PCB track"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bandwidth = fu − fl."
+ },
+ {
+  "text": "Bandwidth is calculated as",
+  "options": [
+   "fu + fl",
+   "fu − fl",
+   "fu × fl",
+   "fl − fu"
+  ],
+  "answerIndex": 1,
+  "explanation": "fu is upper and fl is lower cut-off frequency."
+ },
+ {
+  "text": "The upper and lower cut-off frequencies are also called the",
+  "options": [
+   "3 dB frequencies",
+   "10 dB frequencies",
+   "Resonant frequencies",
+   "Ripple frequencies"
+  ],
+  "answerIndex": 0,
+  "explanation": "The power has fallen 3 dB below maximum."
+ },
+ {
+  "text": "At the cut-off frequencies, the signal power falls to",
+  "options": [
+   "Half of its maximum value",
+   "Zero",
+   "One tenth of its maximum value",
+   "Twice its maximum value"
+  ],
+  "answerIndex": 0,
+  "explanation": "Half power is 3 dB down."
+ },
+ {
+  "text": "At the cut-off frequencies, the voltage gain falls to about",
+  "options": [
+   "0.5 of its maximum",
+   "0.707 of its maximum",
+   "0.1 of its maximum",
+   "1.414 times its maximum"
+  ],
+  "answerIndex": 1,
+  "explanation": "0.707² ≈ 0.5, the half power point."
+ },
+ {
+  "text": "An amplifier has a lower cut-off of 50 Hz and an upper cut-off of 20 kHz. What is its bandwidth?",
+  "options": [
+   "20 050 Hz",
+   "20 kHz exactly",
+   "19 950 Hz",
+   "400 Hz"
+  ],
+  "answerIndex": 2,
+  "explanation": "20 000 − 50."
+ },
+ {
+  "text": "An amplifier's gain falls 3 dB at 100 Hz and at 100 kHz. What is its bandwidth?",
+  "options": [
+   "100 100 Hz",
+   "99 900 Hz",
+   "1000 Hz",
+   "200 kHz"
+  ],
+  "answerIndex": 1,
+  "explanation": "100 000 − 100."
+ },
+ {
+  "text": "Why does the gain of an amplifier fall at very low frequencies?",
+  "options": [
+   "The coupling capacitors have a high reactance and block part of the signal",
+   "The transistor's internal capacitances short the signal",
+   "The supply voltage drops",
+   "The transistor enters breakdown"
+  ],
+  "answerIndex": 0,
+  "explanation": "XC = 1/(2πfC) is large at low f."
+ },
+ {
+  "text": "Why does the gain of an amplifier fall at very high frequencies?",
+  "options": [
+   "The coupling capacitors block the signal",
+   "The bias resistors overheat",
+   "The transformer saturates",
+   "The internal capacitances of the transistor start to short the signal away"
+  ],
+  "answerIndex": 3,
+  "explanation": "These small capacitances have low reactance at high f."
+ },
+ {
+  "text": "The flat part of an amplifier's frequency response curve is",
+  "options": [
+   "The region where the amplifier is cut off",
+   "Its useful bandwidth, where gain is roughly constant",
+   "The region of maximum distortion",
+   "The ripple region"
+  ],
+  "answerIndex": 1,
+  "explanation": "Between the two cut-off frequencies."
+ },
+ {
+  "text": "Frequency response is usually plotted on",
+  "options": [
+   "Semi-logarithmic paper, with frequency on the log axis",
+   "Ordinary linear graph paper only",
+   "A pie chart",
+   "Polar paper"
+  ],
+  "answerIndex": 0,
+  "explanation": "The frequency range spans many decades."
+ },
+ {
+  "text": "Bandwidth enables the computation of",
+  "options": [
+   "The β of the transistor",
+   "The value of R2",
+   "The PIV of a diode",
+   "The power required to transmit a signal"
+  ],
+  "answerIndex": 3,
+  "explanation": "Wider bandwidth signals need more transmission power."
+ },
+ {
+  "text": "A multistage amplifier is",
+  "options": [
+   "An amplifier with three transistor terminals",
+   "A single stage with two capacitors",
+   "A rectifier with a filter",
+   "A transistor circuit with more than one stage of amplification"
+  ],
+  "answerIndex": 3,
+  "explanation": "Stages are connected in cascade."
+ },
+ {
+  "text": "In a cascade arrangement",
+  "options": [
+   "All stages share one transistor",
+   "The output of each stage is connected to the input of the next through a coupling device",
+   "Stages are connected in parallel across the supply only",
+   "The output of the last stage feeds the first"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is how multistage amplifiers are built."
+ },
+ {
+  "text": "One purpose of the coupling device in a multistage amplifier is to",
+  "options": [
+   "Rectify the signal between stages",
+   "Increase the d.c. bias of the next stage",
+   "Transfer the a.c. output of one stage to the input of the next",
+   "Remove the signal from the next stage"
+  ],
+  "answerIndex": 2,
+  "explanation": "It passes the signal forward."
+ },
+ {
+  "text": "The other purpose of the coupling device in a multistage amplifier is to",
+  "options": [
+   "Join the d.c. bias of all stages together",
+   "Isolate the d.c. conditions of one stage from the next",
+   "Provide power to the next stage",
+   "Invert the supply voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each stage keeps its own Q point."
+ },
+ {
+  "text": "Why are multistage amplifiers needed?",
+  "options": [
+   "A single stage always distorts",
+   "The gain of a single stage is not enough for most practical purposes",
+   "Single stages cannot be biased",
+   "To reduce the gain"
+  ],
+  "answerIndex": 1,
+  "explanation": "Two or three stages are commonly used."
+ },
+ {
+  "text": "As a ratio, the total gain of a multistage amplifier is",
+  "options": [
+   "The product of the individual stage gains",
+   "The sum of the individual stage gains",
+   "The gain of the first stage only",
+   "The average of the stage gains"
+  ],
+  "answerIndex": 0,
+  "explanation": "GT = G1 × G2 × … × Gn."
+ },
+ {
+  "text": "In decibels, the total gain of a multistage amplifier is",
+  "options": [
+   "The product of the stage gains in dB",
+   "The sum of the individual stage gains in dB",
+   "The gain of the last stage only",
+   "The difference between the first and last stage gains"
+  ],
+  "answerIndex": 1,
+  "explanation": "Logarithms turn multiplication into addition."
+ },
+ {
+  "text": "Three stages have gains of 20, 30 and 15. What is the total gain as a ratio?",
+  "options": [
+   "65",
+   "600",
+   "450",
+   "9000"
+  ],
+  "answerIndex": 3,
+  "explanation": "20 × 30 × 15 = 9000."
+ },
+ {
+  "text": "Two stages have gains of 25 and 40. What is the total gain?",
+  "options": [
+   "65",
+   "1000",
+   "15",
+   "625"
+  ],
+  "answerIndex": 1,
+  "explanation": "25 × 40 = 1000."
+ },
+ {
+  "text": "Two stages have power gains of 20 dB and 30 dB. What is the total power gain in dB?",
+  "options": [
+   "600 dB",
+   "50 dB",
+   "10 dB",
+   "25 dB"
+  ],
+  "answerIndex": 1,
+  "explanation": "Decibel gains add."
+ },
+ {
+  "text": "Two stages have power gains of 20 dB and 30 dB. What is the total power ratio?",
+  "options": [
+   "50",
+   "100 000",
+   "600",
+   "3000"
+  ],
+  "answerIndex": 1,
+  "explanation": "50 dB = 10⁵."
+ },
+ {
+  "text": "Three stages each have a power gain of 10 dB. What is the total power gain?",
+  "options": [
+   "10 dB, a ratio of 10",
+   "1000 dB",
+   "30 dB, a ratio of 1000",
+   "30 dB, a ratio of 30"
+  ],
+  "answerIndex": 2,
+  "explanation": "10 + 10 + 10 dB; 10 × 10 × 10."
+ },
+ {
+  "text": "Two stages have voltage gains of 10 and 50. A 2 mV signal enters the first stage. What is the final output?",
+  "options": [
+   "1 V",
+   "120 mV",
+   "100 mV",
+   "10 V"
+  ],
+  "answerIndex": 0,
+  "explanation": "Total gain 500, so 2 mV × 500."
+ },
+ {
+  "text": "When converting gains to decibels, why must you check whether the question is about power or voltage gain?",
+  "options": [
+   "Voltage gain cannot be expressed in decibels",
+   "Power and voltage gains use different multipliers (10 log and 20 log)",
+   "Power gain is always negative in decibels",
+   "There is no difference"
+  ],
+  "answerIndex": 1,
+  "explanation": "10 log applies to power ratios."
+ },
+ {
+  "text": "When testing the amplifier with no signal, the collector voltage should be roughly",
+  "options": [
+   "Zero",
+   "Equal to the supply voltage",
+   "Twice the supply voltage",
+   "Half the supply voltage"
+  ],
+  "answerIndex": 3,
+  "explanation": "This shows the Q point is near the middle of the active region."
+ },
+ {
+  "text": "To measure the voltage gain of an amplifier in the lab, you use",
+  "options": [
+   "A multimeter on the resistance range only",
+   "A battery and a bulb",
+   "A signal generator for the input and an oscilloscope on input and output",
+   "A soldering iron"
+  ],
+  "answerIndex": 2,
+  "explanation": "Compare peak-to-peak input and output."
+ },
+ {
+  "text": "A typical test signal for measuring amplifier gain is",
+  "options": [
+   "A 50 Hz mains voltage",
+   "A 10 V d.c. level",
+   "A 1 MHz square wave of 50 V",
+   "A 1 kHz sine wave of about 20 mV"
+  ],
+  "answerIndex": 3,
+  "explanation": "Small signals keep the transistor in the linear region."
+ },
+ {
+  "text": "When the input to an amplifier is increased until the output clips, what does the first half cycle to clip tell you?",
+  "options": [
+   "The value of the supply frequency",
+   "The value of the coupling capacitor",
+   "Whether the Q point is closer to cut-off or saturation",
+   "Nothing useful"
+  ],
+  "answerIndex": 2,
+  "explanation": "Uneven clipping reveals a poorly centred Q point."
+ },
+ {
+  "text": "If an amplifier's input is very large, even with the Q point centred,",
+  "options": [
+   "The output stays perfectly faithful",
+   "Clipping occurs on both half cycles",
+   "The gain increases without limit",
+   "The output becomes d.c."
+  ],
+  "answerIndex": 1,
+  "explanation": "The swing reaches both cut-off and saturation."
+ },
+ {
+  "text": "Which transistor is suggested for building the practical CE amplifier?",
+  "options": [
+   "1N4007",
+   "7805",
+   "BC547",
+   "LM317"
+  ],
+  "answerIndex": 2,
+  "explanation": "BC547 is a small-signal npn transistor."
+ }
+]

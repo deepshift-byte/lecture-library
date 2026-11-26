@@ -1,0 +1,1410 @@
+[
+ {
+  "text": "What is the primary function of a vacuum tube in electronic circuits?",
+  "options": [
+   "To store electrical energy",
+   "To amplify electrical signals",
+   "To regulate voltage",
+   "To rectify alternating current only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Vacuum tubes were the first active amplifying devices."
+ },
+ {
+  "text": "Which type of emission occurs due to the bombardment of high speed electrons or other particles?",
+  "options": [
+   "Thermionic emission",
+   "Field emission",
+   "Photoelectric emission",
+   "Secondary emission"
+  ],
+  "answerIndex": 3,
+  "explanation": "Primary electrons knock out secondary electrons."
+ },
+ {
+  "text": "What is the range of energies possessed by valence electrons called?",
+  "options": [
+   "Forbidden energy gap",
+   "Conduction band",
+   "Work function",
+   "Valence band"
+  ],
+  "answerIndex": 3,
+  "explanation": "Valence electrons occupy the valence band."
+ },
+ {
+  "text": "Which emission type occurs due to the application of light on a metallic surface?",
+  "options": [
+   "Thermionic emission",
+   "Field emission",
+   "Secondary emission",
+   "Photoelectric emission"
+  ],
+  "answerIndex": 3,
+  "explanation": "Photon energy frees the electrons."
+ },
+ {
+  "text": "Which material is commonly used as an emitter in thermionic emission?",
+  "options": [
+   "Silicon",
+   "Tungsten",
+   "Copper",
+   "Glass"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tungsten, thoriated tungsten and oxide coatings are used."
+ },
+ {
+  "text": "What type of impurity is added to a semiconductor to create an n-type semiconductor?",
+  "options": [
+   "Trivalent",
+   "Hexavalent",
+   "Octavalent",
+   "Pentavalent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Five valence electrons leave one free electron."
+ },
+ {
+  "text": "Which emission type occurs due to heating a metal electrode to a sufficient temperature?",
+  "options": [
+   "Field emission",
+   "Thermionic emission",
+   "Secondary emission",
+   "Photoelectric emission"
+  ],
+  "answerIndex": 1,
+  "explanation": "Heat energy frees the electrons."
+ },
+ {
+  "text": "What is the primary purpose of making an extrinsic semiconductor?",
+  "options": [
+   "To store electrical energy",
+   "To regulate voltage",
+   "To modify its electrical properties",
+   "To make it an insulator"
+  ],
+  "answerIndex": 2,
+  "explanation": "Doping changes conductivity for use in devices."
+ },
+ {
+  "text": "Which of the following is not commonly used as an impurity in semiconductor doping?",
+  "options": [
+   "Boron",
+   "Silver",
+   "Arsenic",
+   "Phosphorus"
+  ],
+  "answerIndex": 1,
+  "explanation": "Silver is a conductor, not a trivalent or pentavalent dopant."
+ },
+ {
+  "text": "Electronics is defined as the branch of engineering dealing with current conduction through:",
+  "options": [
+   "Copper wires only",
+   "Water pipes",
+   "A vacuum, a gas or a semiconductor",
+   "Magnetic fields only"
+  ],
+  "answerIndex": 2,
+  "explanation": "An electronic device conducts through vacuum, gas or semiconductor."
+ },
+ {
+  "text": "A passive component:",
+  "options": [
+   "Always needs a power supply",
+   "Amplifies signals",
+   "Has at least three terminals",
+   "Can operate without an external power source"
+  ],
+  "answerIndex": 3,
+  "explanation": "Resistors, capacitors and inductors are passive."
+ },
+ {
+  "text": "Which of these is an active component?",
+  "options": [
+   "Resistor",
+   "Transistor",
+   "Capacitor",
+   "Inductor"
+  ],
+  "answerIndex": 1,
+  "explanation": "Active components need power and can control or amplify signals."
+ },
+ {
+  "text": "Which statement is true of active components?",
+  "options": [
+   "They can only store or oppose a signal",
+   "They never need power",
+   "They always have two terminals",
+   "They can control or increase the strength of a signal"
+  ],
+  "answerIndex": 3,
+  "explanation": "This makes amplification possible."
+ },
+ {
+  "text": "Passive components usually have:",
+  "options": [
+   "Two terminals",
+   "Three or more terminals",
+   "No terminals",
+   "Ten terminals"
+  ],
+  "answerIndex": 0,
+  "explanation": "Active components usually have three or more."
+ },
+ {
+  "text": "Which of these is listed as an active component?",
+  "options": [
+   "Resistor",
+   "LED",
+   "Inductor",
+   "Capacitor"
+  ],
+  "answerIndex": 1,
+  "explanation": "LEDs, TRIACs, SCRs, transistors and ICs are active."
+ },
+ {
+  "text": "On a circuit board, the code C stands for:",
+  "options": [
+   "Coil",
+   "Cathode",
+   "Capacitor",
+   "Crystal"
+  ],
+  "answerIndex": 2,
+  "explanation": "Standard component letter code."
+ },
+ {
+  "text": "On a circuit board, the code R stands for:",
+  "options": [
+   "Relay",
+   "Rectifier",
+   "Resistor",
+   "Regulator"
+  ],
+  "answerIndex": 2,
+  "explanation": "Relays use RLA or RY."
+ },
+ {
+  "text": "On a circuit board, VR stands for:",
+  "options": [
+   "Voltage regulator",
+   "Vacuum relay",
+   "Very resistive",
+   "Variable resistor"
+  ],
+  "answerIndex": 3,
+  "explanation": "VC is variable capacitor."
+ },
+ {
+  "text": "On a circuit board, the letter L stands for:",
+  "options": [
+   "Inductor",
+   "Lamp",
+   "LED",
+   "Logic gate"
+  ],
+  "answerIndex": 0,
+  "explanation": "Inductors are coded L."
+ },
+ {
+  "text": "On a circuit board, Q or Tr stands for:",
+  "options": [
+   "Transistor",
+   "Transformer",
+   "Quartz crystal",
+   "Thermistor"
+  ],
+  "answerIndex": 0,
+  "explanation": "T is transformer, TH is thermistor."
+ },
+ {
+  "text": "On a circuit board, IC or U stands for:",
+  "options": [
+   "Integrated circuit",
+   "Inductor coil",
+   "Uninterruptible supply",
+   "Universal connector"
+  ],
+  "answerIndex": 0,
+  "explanation": "Integrated circuits are coded IC or U."
+ },
+ {
+  "text": "On a circuit board, LDR stands for:",
+  "options": [
+   "Low drain regulator",
+   "Light dependent resistor",
+   "Linear digital relay",
+   "Light diode receiver"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its resistance falls in bright light."
+ },
+ {
+  "text": "On a circuit board, TH stands for:",
+  "options": [
+   "Thermistor",
+   "Transformer",
+   "Transistor",
+   "Thermocouple"
+  ],
+  "answerIndex": 0,
+  "explanation": "Thermistors change resistance with temperature."
+ },
+ {
+  "text": "On a circuit board, T stands for:",
+  "options": [
+   "Transistor",
+   "Thermistor",
+   "Timer",
+   "Transformer"
+  ],
+  "answerIndex": 3,
+  "explanation": "Transformers are coded T."
+ },
+ {
+  "text": "Which is the largest single market for electronic components in the world?",
+  "options": [
+   "Military electronics",
+   "Medical electronics",
+   "Automobile electronics",
+   "Consumer electronics"
+  ],
+  "answerIndex": 3,
+  "explanation": "Home audio, video, computers and phones."
+ },
+ {
+  "text": "An electrocardiogram (ECG) is an example of electronics applied in:",
+  "options": [
+   "Automation",
+   "Communication",
+   "Consumer goods",
+   "Medicine"
+  ],
+  "answerIndex": 3,
+  "explanation": "Medical electronics includes X-ray, ECG and hearing aids."
+ },
+ {
+  "text": "Electron microscopes can magnify a specimen by:",
+  "options": [
+   "About ten times",
+   "About one hundred times",
+   "One million times or more",
+   "Two times"
+  ],
+  "answerIndex": 2,
+  "explanation": "They use electrons rather than visible light."
+ },
+ {
+  "text": "A multimeter and a cathode ray oscilloscope are examples of electronics in:",
+  "options": [
+   "Instrumentation",
+   "Consumer electronics",
+   "Automobiles",
+   "Communication"
+  ],
+  "answerIndex": 0,
+  "explanation": "Measuring instruments are used in laboratories."
+ },
+ {
+  "text": "Air bag control is an application of:",
+  "options": [
+   "Instrumentation",
+   "Information processing",
+   "Medicine",
+   "Automobile electronics"
+  ],
+  "answerIndex": 3,
+  "explanation": "Vehicles use electronic controls for engines and safety."
+ },
+ {
+  "text": "A microwave oven heats food with short radio waves produced by:",
+  "options": [
+   "A resistor",
+   "A capacitor",
+   "A diode bridge",
+   "A vacuum tube"
+  ],
+  "answerIndex": 3,
+  "explanation": "The magnetron is a vacuum tube."
+ },
+ {
+  "text": "Electron emission is:",
+  "options": [
+   "The flow of current in a wire",
+   "The storage of charge in a capacitor",
+   "The liberation of electrons from the surface of a metal",
+   "The joining of electrons to atoms"
+  ],
+  "answerIndex": 2,
+  "explanation": "Electrons must escape the metal to travel in a vacuum."
+ },
+ {
+  "text": "Why are metals used for electron emission?",
+  "options": [
+   "They have no electrons",
+   "They are insulators",
+   "They contain many free electrons",
+   "They are transparent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Free electrons can be given energy to escape."
+ },
+ {
+  "text": "The barrier at the metal surface that prevents free electrons from leaving is called:",
+  "options": [
+   "The forbidden gap",
+   "The depletion layer",
+   "The conduction band",
+   "The surface barrier"
+  ],
+  "answerIndex": 3,
+  "explanation": "Extra energy is needed to cross it."
+ },
+ {
+  "text": "The work function of a metal is:",
+  "options": [
+   "The current flowing through it",
+   "The additional energy required to emit an electron from its surface",
+   "Its resistance",
+   "Its melting point"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the minimum energy to escape with zero velocity."
+ },
+ {
+  "text": "The work function of pure metals ranges roughly from:",
+  "options": [
+   "0.01 eV to 0.1 eV",
+   "2 eV to 6 eV",
+   "50 eV to 100 eV",
+   "1000 eV to 2000 eV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Values depend on the metal and surface."
+ },
+ {
+  "text": "Which factor does NOT affect a metal's work function according to the notes?",
+  "options": [
+   "The nature of the metal",
+   "The colour of the casing",
+   "The purity of the metal",
+   "The condition of the surface"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nature, purity and surface condition matter."
+ },
+ {
+  "text": "A metal with a low work function is:",
+  "options": [
+   "A poor emitter",
+   "A good emitter",
+   "An insulator",
+   "Unable to emit"
+  ],
+  "answerIndex": 1,
+  "explanation": "It releases electrons easily."
+ },
+ {
+  "text": "The work function is written as:",
+  "options": [
+   "Vf",
+   "Eg",
+   "W0",
+   "Rw"
+  ],
+  "answerIndex": 2,
+  "explanation": "W0 denotes the work function."
+ },
+ {
+  "text": "How many principal methods of obtaining electron emission are described?",
+  "options": [
+   "Two",
+   "Four",
+   "Three",
+   "Six"
+  ],
+  "answerIndex": 1,
+  "explanation": "Thermionic, field, secondary and photoelectric."
+ },
+ {
+  "text": "Each type of emission is named after:",
+  "options": [
+   "The scientist who discovered it",
+   "The metal used",
+   "The colour of the light emitted",
+   "The form of energy supplied to the electron"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heat, field, particle bombardment or light."
+ },
+ {
+  "text": "Thermionic emission typically requires heating to about:",
+  "options": [
+   "25 degrees Celsius",
+   "100 degrees Celsius",
+   "2500 degrees Celsius",
+   "10000 degrees Celsius"
+  ],
+  "answerIndex": 2,
+  "explanation": "The electrode must be very hot."
+ },
+ {
+  "text": "In thermionic emission, the higher the temperature:",
+  "options": [
+   "The lower the emission",
+   "Emission stops",
+   "Emission is unaffected",
+   "The greater the emission of electrons"
+  ],
+  "answerIndex": 3,
+  "explanation": "More heat gives more energy to electrons."
+ },
+ {
+  "text": "Thermionic emission is used in:",
+  "options": [
+   "Solar cells",
+   "Resistors",
+   "Copper wires",
+   "The cathode of diode valves, triodes and cathode ray tubes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heated cathodes emit electrons in tubes."
+ },
+ {
+  "text": "The work function of tungsten is:",
+  "options": [
+   "1.1 eV",
+   "2.63 eV",
+   "0.5 eV",
+   "4.52 eV"
+  ],
+  "answerIndex": 3,
+  "explanation": "It operates at about 2327 degrees Celsius."
+ },
+ {
+  "text": "Thoriated tungsten has a work function of about:",
+  "options": [
+   "4.52 eV",
+   "1.1 eV",
+   "6.0 eV",
+   "2.63 eV"
+  ],
+  "answerIndex": 3,
+  "explanation": "It operates at about 1700 degrees Celsius."
+ },
+ {
+  "text": "Oxide coated emitters have a work function of about:",
+  "options": [
+   "1.1 eV",
+   "4.52 eV",
+   "2.63 eV",
+   "8.0 eV"
+  ],
+  "answerIndex": 0,
+  "explanation": "They operate at about 750 degrees Celsius."
+ },
+ {
+  "text": "Why can an oxide coated emitter work at 750 °C while tungsten needs 2327 °C?",
+  "options": [
+   "Oxide is a better conductor of heat",
+   "Tungsten has no free electrons",
+   "Its work function is much lower, so less energy is needed to free electrons",
+   "Oxide coatings are transparent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Lower work function means lower operating temperature."
+ },
+ {
+  "text": "What is a benefit of an emitter with a lower operating temperature?",
+  "options": [
+   "It emits fewer electrons",
+   "It saves power and makes the device last longer",
+   "It needs a larger heater",
+   "It stops working sooner"
+  ],
+  "answerIndex": 1,
+  "explanation": "Less heating means less waste and wear."
+ },
+ {
+  "text": "Which emitter materials are commonly used for thermionic emission?",
+  "options": [
+   "Copper, silver and gold",
+   "Tungsten, thoriated tungsten and oxides of barium and strontium",
+   "Glass, rubber and plastic",
+   "Silicon and germanium only"
+  ],
+  "answerIndex": 1,
+  "explanation": "These have suitable work functions."
+ },
+ {
+  "text": "Field emission is caused by:",
+  "options": [
+   "Heating the metal",
+   "A strong electric field at the metal surface",
+   "Shining light on the metal",
+   "Bombarding with particles"
+  ],
+  "answerIndex": 1,
+  "explanation": "The field pulls electrons out."
+ },
+ {
+  "text": "Field emission is also called:",
+  "options": [
+   "Hot cathode emission",
+   "Photo emission",
+   "Cold cathode emission or auto electronic emission",
+   "Secondary emission"
+  ],
+  "answerIndex": 2,
+  "explanation": "No heating is needed."
+ },
+ {
+  "text": "Thermionic emission is also called:",
+  "options": [
+   "Cold cathode emission",
+   "Hot cathode emission",
+   "Auto electronic emission",
+   "Photo emission"
+  ],
+  "answerIndex": 1,
+  "explanation": "The cathode is heated."
+ },
+ {
+  "text": "In secondary emission, the electrons that strike the metal are called:",
+  "options": [
+   "Primary electrons",
+   "Secondary electrons",
+   "Photo electrons",
+   "Valence electrons"
+  ],
+  "answerIndex": 0,
+  "explanation": "The emitted ones are secondary electrons."
+ },
+ {
+  "text": "The intensity of secondary emission depends on:",
+  "options": [
+   "Only the colour of light",
+   "Only the temperature",
+   "The emitter material and the mass and energy of the bombarding particles",
+   "The casing material"
+  ],
+  "answerIndex": 2,
+  "explanation": "Particle energy is transferred to free electrons."
+ },
+ {
+  "text": "Secondary emission is used in:",
+  "options": [
+   "Copper cables",
+   "Electron multiplier action inside tubes",
+   "Batteries",
+   "Resistors"
+  ],
+  "answerIndex": 1,
+  "explanation": "One electron can release several more."
+ },
+ {
+  "text": "Photoelectric cathodes are normally made of:",
+  "options": [
+   "Tungsten",
+   "Potassium or sodium",
+   "Copper",
+   "Glass"
+  ],
+  "answerIndex": 1,
+  "explanation": "These release electrons under light."
+ },
+ {
+  "text": "In photoelectric emission, the greater the intensity of light:",
+  "options": [
+   "The smaller the emission",
+   "The greater the emission",
+   "Emission stops",
+   "Emission becomes thermionic"
+  ],
+  "answerIndex": 1,
+  "explanation": "More photons free more electrons."
+ },
+ {
+  "text": "Electrons emitted by photoelectric emission are called:",
+  "options": [
+   "Primary electrons",
+   "Secondary electrons",
+   "Holes",
+   "Photo electrons"
+  ],
+  "answerIndex": 3,
+  "explanation": "They are freed by photons."
+ },
+ {
+  "text": "Photoelectric emission is used in:",
+  "options": [
+   "Heater elements",
+   "Photo tubes, the basis of television and sound films",
+   "Transformers",
+   "Fuses"
+  ],
+  "answerIndex": 1,
+  "explanation": "Light controls electron flow."
+ },
+ {
+  "text": "Which emission type requires heating?",
+  "options": [
+   "Field emission",
+   "Secondary emission",
+   "Thermionic emission",
+   "Photoelectric emission"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only thermionic emission needs heat."
+ },
+ {
+  "text": "Why is an LDR not a true photoelectric emitter?",
+  "options": [
+   "It has no electrons",
+   "It works only in darkness",
+   "It is made of tungsten",
+   "Its electrons move into the conduction band but do not leave the surface"
+  ],
+  "answerIndex": 3,
+  "explanation": "Photoconductivity is different from emission."
+ },
+ {
+  "text": "The valence band is:",
+  "options": [
+   "The range of energies possessed by valence electrons",
+   "The range of energies of conduction electrons",
+   "The gap between bands",
+   "A metal casing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It may be completely or partly filled."
+ },
+ {
+  "text": "The conduction band is:",
+  "options": [
+   "The range of energies possessed by conduction electrons",
+   "The energy of nucleus",
+   "The gap between bands",
+   "The surface barrier"
+  ],
+  "answerIndex": 0,
+  "explanation": "Free electrons conduct current."
+ },
+ {
+  "text": "The forbidden energy gap is:",
+  "options": [
+   "The space inside a vacuum tube",
+   "The separation between the conduction band and the valence band",
+   "The gap between two wires",
+   "The work function"
+  ],
+  "answerIndex": 1,
+  "explanation": "No electron can have energy within this gap."
+ },
+ {
+  "text": "Why is the forbidden energy gap called forbidden?",
+  "options": [
+   "No electron in the material can have energy lying inside it",
+   "It is illegal to measure",
+   "It contains only protons",
+   "It is always empty space"
+  ],
+  "answerIndex": 0,
+  "explanation": "Electrons must jump across it in one step."
+ },
+ {
+  "text": "Conductivity is measured in:",
+  "options": [
+   "Ohms per metre",
+   "Volts per second",
+   "Amperes per gram",
+   "Siemens per centimetre"
+  ],
+  "answerIndex": 3,
+  "explanation": "S/cm; a large value means current passes easily."
+ },
+ {
+  "text": "The typical conductivity of an insulator such as diamond is about:",
+  "options": [
+   "10 to the power 6 S/cm",
+   "10 to the power 3 S/cm",
+   "10 to the power minus 14 S/cm",
+   "1 S/cm"
+  ],
+  "answerIndex": 2,
+  "explanation": "Insulators have extremely low conductivity."
+ },
+ {
+  "text": "The typical conductivity of a conductor such as silver is about:",
+  "options": [
+   "10 to the power minus 14 S/cm",
+   "10 to the power minus 5 S/cm",
+   "10 to the power 6 S/cm",
+   "1 S/cm"
+  ],
+  "answerIndex": 2,
+  "explanation": "Conductors pass current very easily."
+ },
+ {
+  "text": "A material with conductivity of about 10 to the power 6 S/cm is:",
+  "options": [
+   "An insulator",
+   "A conductor",
+   "A semiconductor",
+   "A vacuum"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is typical of metals like silver."
+ },
+ {
+  "text": "Semiconductors such as silicon have conductivity ranging from:",
+  "options": [
+   "10 to the power minus 14 S/cm only",
+   "10 to the power minus 5 up to 10 to the power 3 S/cm",
+   "10 to the power 6 S/cm only",
+   "Zero"
+  ],
+  "answerIndex": 1,
+  "explanation": "This wide range makes silicon so useful."
+ },
+ {
+  "text": "The energy gap of an insulator is about:",
+  "options": [
+   "1 eV",
+   "0 eV",
+   "0.01 eV",
+   "15 eV"
+  ],
+  "answerIndex": 3,
+  "explanation": "The gap is very large."
+ },
+ {
+  "text": "The energy gap of a semiconductor is about:",
+  "options": [
+   "15 eV",
+   "100 eV",
+   "0 eV",
+   "1 eV"
+  ],
+  "answerIndex": 3,
+  "explanation": "A small gap can be crossed with heat or light."
+ },
+ {
+  "text": "In a conductor, the valence and conduction bands:",
+  "options": [
+   "Are separated by 15 eV",
+   "Are separated by 1 eV",
+   "Overlap",
+   "Do not exist"
+  ],
+  "answerIndex": 2,
+  "explanation": "Even a slight voltage causes current."
+ },
+ {
+  "text": "In an insulator's energy band diagram:",
+  "options": [
+   "Both bands overlap",
+   "The valence band is empty",
+   "The valence band is full and the conduction band is empty",
+   "There is no gap"
+  ],
+  "answerIndex": 2,
+  "explanation": "The large gap blocks conduction."
+ },
+ {
+  "text": "In a semiconductor's energy band diagram:",
+  "options": [
+   "The bands overlap",
+   "The valence band is empty",
+   "The valence band is almost full and the conduction band almost empty",
+   "The gap is 15 eV"
+  ],
+  "answerIndex": 2,
+  "explanation": "The gap is very small."
+ },
+ {
+  "text": "When an insulator is heated, its resistance:",
+  "options": [
+   "Rises",
+   "Falls",
+   "Stays the same",
+   "Becomes infinite"
+  ],
+  "answerIndex": 1,
+  "explanation": "Some valence electrons gain enough energy to cross the gap."
+ },
+ {
+  "text": "A material whose resistance falls as temperature rises has:",
+  "options": [
+   "A negative temperature coefficient of resistance",
+   "A positive temperature coefficient",
+   "Zero resistance",
+   "No temperature dependence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Insulators and semiconductors behave this way."
+ },
+ {
+  "text": "When a conductor is heated, its resistance:",
+  "options": [
+   "Falls",
+   "Becomes zero",
+   "Stays exactly constant",
+   "Rises"
+  ],
+  "answerIndex": 3,
+  "explanation": "Conductors have a positive temperature coefficient."
+ },
+ {
+  "text": "Why does a semiconductor conduct?",
+  "options": [
+   "It has as many free electrons as a conductor",
+   "A small amount of energy lifts a few electrons across the small forbidden gap",
+   "It has no forbidden gap",
+   "It is made of metal"
+  ],
+  "answerIndex": 1,
+  "explanation": "This controllability is why semiconductors are used."
+ },
+ {
+  "text": "Which of these is an insulator?",
+  "options": [
+   "Copper",
+   "Silicon",
+   "Rubber",
+   "Aluminium"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wood, glass, plastics, rubber and diamond are insulators."
+ },
+ {
+  "text": "Which of these is a semiconductor?",
+  "options": [
+   "Silver",
+   "Glass",
+   "Germanium",
+   "Copper"
+  ],
+  "answerIndex": 2,
+  "explanation": "Silicon and germanium are semiconductors."
+ },
+ {
+  "text": "An intrinsic semiconductor is:",
+  "options": [
+   "A heavily doped semiconductor",
+   "A metal",
+   "An insulator",
+   "A semiconductor in an extremely pure form"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pure silicon or germanium."
+ },
+ {
+  "text": "In a pure silicon crystal, each atom shares its four valence electrons through:",
+  "options": [
+   "Covalent bonds",
+   "Ionic bonds",
+   "Metallic bonds",
+   "Magnetic bonds"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each atom bonds with four neighbours."
+ },
+ {
+  "text": "When a covalent bond is broken by heat, it creates:",
+  "options": [
+   "Two free electrons",
+   "Two holes",
+   "A free electron and a hole",
+   "A proton"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hole and electron pairs are created together."
+ },
+ {
+  "text": "A hole is:",
+  "options": [
+   "A gap in the casing",
+   "A free proton",
+   "A vacancy left in the valence band when an electron leaves a bond",
+   "A broken wire"
+  ],
+  "answerIndex": 2,
+  "explanation": "It behaves like a positive charge."
+ },
+ {
+  "text": "In an intrinsic semiconductor, current is carried by:",
+  "options": [
+   "Free electrons only",
+   "Holes only",
+   "Protons",
+   "Both free electrons and holes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Total current is the sum of both."
+ },
+ {
+  "text": "Under an electric field, holes appear to drift towards:",
+  "options": [
+   "The negative terminal",
+   "The positive terminal",
+   "Neither terminal",
+   "The casing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Electrons fill holes, creating new holes toward the negative terminal."
+ },
+ {
+  "text": "In an intrinsic semiconductor, the numbers of electrons and holes are:",
+  "options": [
+   "Equal",
+   "Unequal, with more holes",
+   "Unequal, with more electrons",
+   "Both zero"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are always created in pairs."
+ },
+ {
+  "text": "Doping is:",
+  "options": [
+   "Removing all impurities",
+   "Heating a metal",
+   "Coating a wire",
+   "The process of adding impurities to a semiconductor"
+  ],
+  "answerIndex": 3,
+  "explanation": "It increases free electrons or holes."
+ },
+ {
+  "text": "A pentavalent impurity has how many valence electrons?",
+  "options": [
+   "Five",
+   "Three",
+   "Four",
+   "Six"
+  ],
+  "answerIndex": 0,
+  "explanation": "One electron is left over to become free."
+ },
+ {
+  "text": "Which of these is a pentavalent (donor) impurity?",
+  "options": [
+   "Arsenic",
+   "Boron",
+   "Gallium",
+   "Indium"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arsenic, antimony, bismuth and phosphorus are donors."
+ },
+ {
+  "text": "Which of these is a trivalent (acceptor) impurity?",
+  "options": [
+   "Phosphorus",
+   "Arsenic",
+   "Boron",
+   "Antimony"
+  ],
+  "answerIndex": 2,
+  "explanation": "Gallium, indium and boron are acceptors."
+ },
+ {
+  "text": "Pentavalent impurities are called donor impurities because they:",
+  "options": [
+   "Donate free electrons to the crystal",
+   "Accept electrons",
+   "Remove holes",
+   "Donate protons"
+  ],
+  "answerIndex": 0,
+  "explanation": "They produce n-type material."
+ },
+ {
+  "text": "Trivalent impurities are called acceptor impurities because:",
+  "options": [
+   "They donate free electrons",
+   "They remove all electrons",
+   "They are metals",
+   "The holes created can accept electrons"
+  ],
+  "answerIndex": 3,
+  "explanation": "They produce p-type material."
+ },
+ {
+  "text": "In an n-type semiconductor, the majority carriers are:",
+  "options": [
+   "Holes",
+   "Electrons",
+   "Protons",
+   "Neutrons"
+  ],
+  "answerIndex": 1,
+  "explanation": "Holes are the minority carriers."
+ },
+ {
+  "text": "In a p-type semiconductor, the majority carriers are:",
+  "options": [
+   "Holes",
+   "Electrons",
+   "Protons",
+   "Ions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Electrons are the minority carriers."
+ },
+ {
+  "text": "In an n-type semiconductor, the minority carriers are:",
+  "options": [
+   "Holes",
+   "Electrons",
+   "Protons",
+   "Neutrons"
+  ],
+  "answerIndex": 0,
+  "explanation": "Electrons are majority."
+ },
+ {
+  "text": "A p-type semiconductor is made by adding:",
+  "options": [
+   "A pentavalent impurity",
+   "A trivalent impurity",
+   "Nothing",
+   "Copper"
+  ],
+  "answerIndex": 1,
+  "explanation": "Three valence electrons leave one bond short."
+ },
+ {
+  "text": "Overall, a doped semiconductor crystal is:",
+  "options": [
+   "Strongly positive",
+   "Strongly negative",
+   "Electrically neutral",
+   "Magnetic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Doping changes moving carriers, not total charge."
+ },
+ {
+  "text": "The conductivity of an extrinsic semiconductor depends mainly on:",
+  "options": [
+   "Only temperature",
+   "The colour of the crystal",
+   "The level of doping",
+   "The casing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Intrinsic conductivity depends almost entirely on temperature."
+ },
+ {
+  "text": "Why are intrinsic semiconductors rarely used on their own?",
+  "options": [
+   "They have few carriers and low conductivity; they are starting material",
+   "They conduct too well",
+   "They are insulators",
+   "They contain metal"
+  ],
+  "answerIndex": 0,
+  "explanation": "Doping makes them useful."
+ },
+ {
+  "text": "In a vacuum tube, electrons travel from the cathode to the anode because:",
+  "options": [
+   "The anode is heated",
+   "The heated cathode emits electrons and the positive anode attracts them",
+   "Air carries them",
+   "The glass conducts"
+  ],
+  "answerIndex": 1,
+  "explanation": "There is no air to collide with."
+ },
+ {
+  "text": "Which is an advantage of vacuum tubes over transistors?",
+  "options": [
+   "They are smaller",
+   "They need lower voltages",
+   "They tolerate large overloads and voltage spikes",
+   "They consume less power"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tubes are robust against overload."
+ },
+ {
+  "text": "Which is a disadvantage of vacuum tubes?",
+  "options": [
+   "They cannot amplify",
+   "They are bulky and consume a lot of power",
+   "They are too small",
+   "They need no heater"
+  ],
+  "answerIndex": 1,
+  "explanation": "The heater wastes energy."
+ },
+ {
+  "text": "Why are vacuum tubes not used in mobile phones?",
+  "options": [
+   "They are too cheap",
+   "They are too small",
+   "They need no power",
+   "They are bulky, need high voltages and consume much power"
+  ],
+  "answerIndex": 3,
+  "explanation": "Transistors suit portable products."
+ },
+ {
+  "text": "Which is an advantage of transistors?",
+  "options": [
+   "They tolerate overloads better than tubes",
+   "They need a warm up time",
+   "They are fragile glass",
+   "Millions can be combined on one cheap die"
+  ],
+  "answerIndex": 3,
+  "explanation": "Integration is a major advantage."
+ },
+ {
+  "text": "Which is a disadvantage of transistors?",
+  "options": [
+   "They are bulky",
+   "They need very high voltages",
+   "They have short lives due to cathode use",
+   "Their parameters vary with temperature, risking thermal runaway"
+  ],
+  "answerIndex": 3,
+  "explanation": "Temperature sensitivity complicates biasing."
+ },
+ {
+  "text": "A vacuum tube needs warm up time because:",
+  "options": [
+   "The cathode must be heated",
+   "The glass must cool",
+   "The anode must melt",
+   "The air must leave"
+  ],
+  "answerIndex": 0,
+  "explanation": "Semiconductors operate immediately."
+ },
+ {
+  "text": "Which device has the longer life?",
+  "options": [
+   "The vacuum tube",
+   "The semiconductor device",
+   "Both equal",
+   "Neither lasts"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tube cathode material is used up."
+ },
+ {
+  "text": "How many functional units can a single glass vacuum bulb hold at most?",
+  "options": [
+   "About three",
+   "About a thousand",
+   "About one million",
+   "Unlimited"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chips can hold millions of transistors."
+ },
+ {
+  "text": "For a cheap portable Bluetooth speaker, the better device is:",
+  "options": [
+   "A vacuum tube",
+   "Neither",
+   "A relay",
+   "A semiconductor device"
+  ],
+  "answerIndex": 3,
+  "explanation": "Small size, low voltage and low cost win."
+ },
+ {
+  "text": "For a guitar amplifier where the musician wants a warm sound and will pay more, the better choice may be:",
+  "options": [
+   "A vacuum tube",
+   "A light dependent resistor",
+   "A thermistor",
+   "A capacitor only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tubes offer superior sound quality."
+ },
+ {
+  "text": "An integrated circuit is:",
+  "options": [
+   "A single large resistor",
+   "A semiconductor wafer on which thousands or millions of tiny components are fabricated",
+   "A vacuum tube",
+   "A printed manual"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is also called a chip or microchip."
+ },
+ {
+  "text": "Integrated circuits are categorised as:",
+  "options": [
+   "Hot and cold",
+   "Primary and secondary",
+   "Intrinsic and extrinsic",
+   "Linear, digital and mixed"
+  ],
+  "answerIndex": 3,
+  "explanation": "Category depends on application."
+ },
+ {
+  "text": "A linear integrated circuit has:",
+  "options": [
+   "Only two output states",
+   "No output",
+   "A continuously variable output that is a linear function of the input",
+   "Only digital outputs"
+  ],
+  "answerIndex": 2,
+  "explanation": "Linear ICs are also called analog ICs."
+ },
+ {
+  "text": "The operational amplifier is a common example of:",
+  "options": [
+   "A digital integrated circuit",
+   "A vacuum tube",
+   "A passive component",
+   "A linear integrated circuit"
+  ],
+  "answerIndex": 3,
+  "explanation": "Op amps are used in audio and RF amplifiers."
+ },
+ {
+  "text": "Which is a linear integrated circuit application?",
+  "options": [
+   "Flip flop",
+   "Voltage regulator",
+   "Microprocessor",
+   "Counter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Regulators, amplifiers and comparators are linear."
+ },
+ {
+  "text": "Digital integrated circuits operate at:",
+  "options": [
+   "A continuous range of amplitudes",
+   "Only a few defined levels or states",
+   "Infinite states",
+   "No voltage at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "Usually low (0) and high (1)."
+ },
+ {
+  "text": "The fundamental building blocks of digital integrated circuits are:",
+  "options": [
+   "Vacuum tubes",
+   "Transformers",
+   "Logic gates",
+   "Inductors"
+  ],
+  "answerIndex": 2,
+  "explanation": "Logic gates work with binary data."
+ },
+ {
+  "text": "Digital integrated circuits are also called:",
+  "options": [
+   "Linear circuits",
+   "Passive circuits",
+   "Switching circuits",
+   "Emission circuits"
+  ],
+  "answerIndex": 2,
+  "explanation": "Their inputs and outputs are limited to two levels."
+ },
+ {
+  "text": "Which is a digital integrated circuit type?",
+  "options": [
+   "Power amplifier",
+   "Microcontroller",
+   "Radio frequency amplifier",
+   "Voltage regulator"
+  ],
+  "answerIndex": 1,
+  "explanation": "Flip flops, counters, memory and microprocessors are digital."
+ },
+ {
+  "text": "The most common application of mixed type integrated circuits is:",
+  "options": [
+   "The light bulb",
+   "The digital watch",
+   "The copper cable",
+   "The fuse"
+  ],
+  "answerIndex": 1,
+  "explanation": "The scientific calculator is another."
+ },
+ {
+  "text": "Integrated circuits have high reliability because:",
+  "options": [
+   "They are made of glass",
+   "They use vacuum tubes",
+   "They run very hot",
+   "There are no soldered connections inside and few interconnections"
+  ],
+  "answerIndex": 3,
+  "explanation": "The failure rate is low."
+ },
+ {
+  "text": "An integrated circuit is about how much smaller than the same circuit built from discrete components?",
+  "options": [
+   "Two times",
+   "The same size",
+   "A hundred times",
+   "Ten thousand times larger"
+  ],
+  "answerIndex": 2,
+  "explanation": "Very small size is a key advantage."
+ },
+ {
+  "text": "Which is an advantage of integrated circuits?",
+  "options": [
+   "Very large size",
+   "High weight",
+   "Low power requirement",
+   "Difficult replacement"
+  ],
+  "answerIndex": 2,
+  "explanation": "Small size means low power consumption."
+ },
+ {
+  "text": "A chip marked 74HC00 on a board is most likely:",
+  "options": [
+   "A linear power amplifier",
+   "A vacuum tube",
+   "A digital integrated circuit",
+   "A resistor"
+  ],
+  "answerIndex": 2,
+  "explanation": "The 74 series are digital logic gates."
+ },
+ {
+  "text": "Under CBET, formative assessment should contribute at least what share of the final grade?",
+  "options": [
+   "50 percent",
+   "10 percent",
+   "25 percent",
+   "90 percent"
+  ],
+  "answerIndex": 0,
+  "explanation": "Summative assessment should not exceed 50 percent."
+ },
+ {
+  "text": "Criterion referenced assessment means students are judged:",
+  "options": [
+   "Against the class average",
+   "Against a standard, not against classmates",
+   "By attendance",
+   "By handwriting"
+  ],
+  "answerIndex": 1,
+  "explanation": "Competence is measured against stated criteria."
+ }
+]

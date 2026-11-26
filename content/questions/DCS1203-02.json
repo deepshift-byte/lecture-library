@@ -1,0 +1,1124 @@
+[
+ {
+  "text": "What is the process of converting alternating current into direct current called?",
+  "options": [
+   "Amplification",
+   "Rectification",
+   "Modulation",
+   "Oscillation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Diodes are used in rectifiers to convert a.c. to d.c."
+ },
+ {
+  "text": "Which of the following is NOT a typical application of a diode?",
+  "options": [
+   "Rectification",
+   "Clipping",
+   "Amplifying a weak signal",
+   "Clamping"
+  ],
+  "answerIndex": 2,
+  "explanation": "A diode cannot amplify; it conducts in one direction only."
+ },
+ {
+  "text": "A pn junction is formed by",
+  "options": [
+   "Pressing a p-type crystal against an n-type crystal",
+   "Gluing two metal plates together",
+   "Doping one part of a single crystal p-type and the adjacent part n-type",
+   "Coating a metal with an insulator"
+  ],
+  "answerIndex": 2,
+  "explanation": "The junction must be formed within a single continuous crystal."
+ },
+ {
+  "text": "The region around a pn junction that is emptied of free charge carriers is called the",
+  "options": [
+   "Depletion region",
+   "Conduction region",
+   "Diffusion zone",
+   "Ohmic region"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is also called the space charge region."
+ },
+ {
+  "text": "Another name for the depletion region is the",
+  "options": [
+   "Neutral region",
+   "Metallurgical layer",
+   "Drift layer",
+   "Space charge region"
+  ],
+  "answerIndex": 3,
+  "explanation": "It contains fixed ionised charges but no free carriers."
+ },
+ {
+  "text": "The typical barrier voltage of a silicon pn junction is about",
+  "options": [
+   "0.1 to 0.2 V",
+   "0.5 to 0.7 V",
+   "1.5 to 2 V",
+   "5 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "Silicon has a barrier potential of roughly 0.6–0.7 V."
+ },
+ {
+  "text": "The typical barrier voltage of a germanium pn junction is about",
+  "options": [
+   "0.7 V",
+   "0.3 V",
+   "1.2 V",
+   "3 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "Germanium has a lower barrier potential than silicon."
+ },
+ {
+  "text": "The capacitance of a reverse-biased pn junction is called",
+  "options": [
+   "Diffusion capacitance",
+   "Junction (transition) capacitance",
+   "Stray capacitance",
+   "Load capacitance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It arises from the charge stored either side of the depletion layer."
+ },
+ {
+  "text": "The capacitance that dominates a forward-biased pn junction is the",
+  "options": [
+   "Diffusion capacitance",
+   "Junction capacitance",
+   "Parasitic inductance",
+   "Barrier resistance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stored minority carriers give rise to diffusion capacitance in forward bias."
+ },
+ {
+  "text": "As the reverse voltage across a pn junction increases, the junction capacitance",
+  "options": [
+   "Increases",
+   "Decreases",
+   "Stays the same",
+   "Becomes infinite"
+  ],
+  "answerIndex": 1,
+  "explanation": "The depletion layer widens, like moving capacitor plates apart."
+ },
+ {
+  "text": "A diode designed to make use of its voltage-variable junction capacitance is the",
+  "options": [
+   "Zener diode",
+   "Tunnel diode",
+   "Schottky diode",
+   "Varactor diode"
+  ],
+  "answerIndex": 3,
+  "explanation": "Varactors are used for electronic tuning."
+ },
+ {
+  "text": "The two terminals of a diode are the",
+  "options": [
+   "Base and emitter",
+   "Anode and cathode",
+   "Gate and drain",
+   "Collector and base"
+  ],
+  "answerIndex": 1,
+  "explanation": "Current flows conventionally from anode to cathode."
+ },
+ {
+  "text": "On a diode body, the cathode is usually identified by",
+  "options": [
+   "A longer lead",
+   "A painted band or line",
+   "A flat on the anode side only",
+   "A red dot on the anode"
+  ],
+  "answerIndex": 1,
+  "explanation": "The band marks the cathode (k) end."
+ },
+ {
+  "text": "The cathode of a diode is often labelled",
+  "options": [
+   "a",
+   "g",
+   "b",
+   "k"
+  ],
+  "answerIndex": 3,
+  "explanation": "The anode is labelled a and the cathode k."
+ },
+ {
+  "text": "The typical forward voltage drop of a conducting silicon diode is about",
+  "options": [
+   "0.2 V",
+   "1.5 V",
+   "0.7 V",
+   "3.3 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "Silicon diodes drop roughly 0.7 V when conducting."
+ },
+ {
+  "text": "The typical forward voltage drop of a conducting germanium diode is about",
+  "options": [
+   "0.7 V",
+   "1.2 V",
+   "0.2 V",
+   "2 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "Germanium has a lower forward drop than silicon."
+ },
+ {
+  "text": "The reverse leakage current of a typical silicon diode is of the order of",
+  "options": [
+   "Microamperes",
+   "Amperes",
+   "Kiloamperes",
+   "Tens of milliamperes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only a tiny leakage current flows under reverse bias."
+ },
+ {
+  "text": "What happens if the reverse voltage across an ordinary diode exceeds its maximum rating?",
+  "options": [
+   "The diode stops conducting forever without damage",
+   "The forward voltage doubles",
+   "The diode breaks down and conducts heavily in reverse",
+   "The diode becomes an LED"
+  ],
+  "answerIndex": 2,
+  "explanation": "Exceeding the reverse rating causes breakdown and usually damage."
+ },
+ {
+  "text": "The 1N4148 is an example of a",
+  "options": [
+   "Rectifier diode rated at 3 A",
+   "Zener diode",
+   "Small signal diode",
+   "Light emitting diode"
+  ],
+  "answerIndex": 2,
+  "explanation": "The 1N4148 is a general-purpose signal diode for currents up to about 100 mA."
+ },
+ {
+  "text": "The OA90 is an example of a",
+  "options": [
+   "Silicon rectifier diode",
+   "Zener diode",
+   "Germanium signal diode",
+   "Photodiode"
+  ],
+  "answerIndex": 2,
+  "explanation": "OA-series diodes are germanium devices."
+ },
+ {
+  "text": "The 1N4001 to 1N4007 family are",
+  "options": [
+   "Zener diodes",
+   "Tunnel diodes",
+   "LEDs",
+   "Rectifier diodes"
+  ],
+  "answerIndex": 3,
+  "explanation": "They are common 1 A silicon rectifier diodes with different reverse voltage ratings."
+ },
+ {
+  "text": "When soldering a germanium OA-series diode, it is advisable to",
+  "options": [
+   "Solder it as hot as possible",
+   "Remove the cathode band",
+   "Use a heat sink on the lead",
+   "Bend the leads at the body"
+  ],
+  "answerIndex": 2,
+  "explanation": "Germanium diodes are easily damaged by heat."
+ },
+ {
+  "text": "When a healthy silicon diode is tested with a multimeter on diode-test range, it should read",
+  "options": [
+   "About 0.7 V one way and over-range the other way",
+   "0 V both ways",
+   "Over-range both ways",
+   "About 0.7 V both ways"
+  ],
+  "answerIndex": 0,
+  "explanation": "A good diode conducts in one direction only."
+ },
+ {
+  "text": "A diode that reads close to 0 V in both directions on a multimeter is",
+  "options": [
+   "Open-circuited",
+   "Healthy",
+   "Short-circuited",
+   "A germanium diode"
+  ],
+  "answerIndex": 2,
+  "explanation": "A shorted diode conducts both ways."
+ },
+ {
+  "text": "A diode that reads over-range in both directions on a multimeter is",
+  "options": [
+   "Short-circuited",
+   "Healthy",
+   "Open-circuited",
+   "Forward biased"
+  ],
+  "answerIndex": 2,
+  "explanation": "An open diode conducts in neither direction."
+ },
+ {
+  "text": "Under zero bias conditions, the net current through a pn junction is",
+  "options": [
+   "Maximum",
+   "Equal to the reverse breakdown current",
+   "Zero, because forward and reverse currents balance",
+   "Equal to the load current"
+  ],
+  "answerIndex": 2,
+  "explanation": "Diffusion and drift currents are equal and opposite."
+ },
+ {
+  "text": "A diode is forward biased when",
+  "options": [
+   "The positive terminal is connected to the n-type (cathode)",
+   "No voltage is applied",
+   "The voltage exceeds the breakdown voltage",
+   "The positive terminal of the supply is connected to the p-type (anode)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Forward bias opposes the barrier potential."
+ },
+ {
+  "text": "Forward biasing a pn junction causes the depletion layer to",
+  "options": [
+   "Become wider",
+   "Become narrower",
+   "Stay the same width",
+   "Disappear permanently"
+  ],
+  "answerIndex": 1,
+  "explanation": "The applied voltage pushes carriers towards the junction."
+ },
+ {
+  "text": "Reverse biasing a pn junction causes the depletion layer to",
+  "options": [
+   "Become wider",
+   "Become narrower",
+   "Disappear",
+   "Fill with free electrons"
+  ],
+  "answerIndex": 0,
+  "explanation": "Carriers are pulled away from the junction, widening the depletion layer."
+ },
+ {
+  "text": "A forward-biased diode behaves approximately like",
+  "options": [
+   "A closed switch",
+   "An open switch",
+   "A capacitor",
+   "An inductor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Forward bias gives low resistance."
+ },
+ {
+  "text": "A reverse-biased diode behaves approximately like",
+  "options": [
+   "A closed switch",
+   "A short circuit",
+   "An open switch",
+   "A resistor of zero ohms"
+  ],
+  "answerIndex": 2,
+  "explanation": "Reverse bias gives very high resistance."
+ },
+ {
+  "text": "In forward bias, the impedance of a diode is",
+  "options": [
+   "Very high",
+   "Infinite",
+   "Negative",
+   "Low"
+  ],
+  "answerIndex": 3,
+  "explanation": "Current flows easily once the barrier is overcome."
+ },
+ {
+  "text": "The point on the forward characteristic where current starts to rise sharply is called the",
+  "options": [
+   "Breakdown voltage",
+   "Peak inverse voltage",
+   "Pinch-off voltage",
+   "Knee voltage"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is about 0.7 V for silicon and 0.3 V for germanium."
+ },
+ {
+  "text": "The knee voltage of a germanium diode is about",
+  "options": [
+   "0.7 V",
+   "1.1 V",
+   "0.3 V",
+   "5.5 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "Germanium turns on at a lower voltage than silicon."
+ },
+ {
+  "text": "The maximum reverse voltage that a diode can withstand without breakdown is the",
+  "options": [
+   "Forward voltage",
+   "Peak inverse voltage (PIV)",
+   "Knee voltage",
+   "Barrier voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "PIV must exceed the highest reverse voltage in the circuit."
+ },
+ {
+  "text": "The power dissipated in a conducting diode is approximately",
+  "options": [
+   "Reverse voltage × forward current",
+   "Forward current squared × PIV",
+   "Forward voltage × forward current",
+   "PIV ÷ forward current"
+  ],
+  "answerIndex": 2,
+  "explanation": "P = Vf × If."
+ },
+ {
+  "text": "A silicon diode carries a forward current of 0.5 A. Approximately how much power does it dissipate?",
+  "options": [
+   "0.35 W",
+   "0.5 W",
+   "12 W",
+   "0.07 W"
+  ],
+  "answerIndex": 0,
+  "explanation": "P = 0.7 V × 0.5 A = 0.35 W."
+ },
+ {
+  "text": "A diode rated 1 A and 50 V is used with a 0.5 A load on a 24 V peak supply. Is it suitable?",
+  "options": [
+   "No, the current rating is too low",
+   "Yes, both current and reverse voltage are within ratings",
+   "No, the voltage rating is too low",
+   "No, it will dissipate 12 W"
+  ],
+  "answerIndex": 1,
+  "explanation": "0.5 A < 1 A and 24 V < 50 V, with only 0.35 W dissipated."
+ },
+ {
+  "text": "The small current that flows in a reverse-biased diode due to minority carriers is the",
+  "options": [
+   "Reverse saturation current",
+   "Forward current",
+   "Avalanche current",
+   "Tunnelling current"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is almost independent of reverse voltage until breakdown."
+ },
+ {
+  "text": "Which rating tells you the largest continuous current a diode can carry in the forward direction?",
+  "options": [
+   "Peak inverse voltage",
+   "Maximum forward current",
+   "Reverse saturation current",
+   "Knee voltage"
+  ],
+  "answerIndex": 1,
+  "explanation": "Exceeding it overheats the diode."
+ },
+ {
+  "text": "A Zener diode is designed to operate in",
+  "options": [
+   "Reverse breakdown",
+   "Forward bias only",
+   "Zero bias only",
+   "The negative resistance region"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its voltage stays nearly constant in reverse breakdown."
+ },
+ {
+  "text": "Compared with an ordinary diode, a Zener diode is",
+  "options": [
+   "More lightly doped",
+   "Undoped",
+   "Made of metal",
+   "More heavily doped"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heavy doping gives a narrow depletion layer and a sharp breakdown."
+ },
+ {
+  "text": "A Zener diode in forward bias behaves like",
+  "options": [
+   "An ordinary silicon diode, turning on at about 0.6–0.7 V",
+   "An open circuit at all voltages",
+   "A constant 5.1 V source",
+   "A negative resistance"
+  ],
+  "answerIndex": 0,
+  "explanation": "In forward bias it acts like a normal diode."
+ },
+ {
+  "text": "What does the marking 4V7 on a Zener diode mean?",
+  "options": [
+   "47 V Zener voltage",
+   "4 V at 7 mA",
+   "4.7 V Zener voltage",
+   "4.7 W power rating"
+  ],
+  "answerIndex": 2,
+  "explanation": "The letter V replaces the decimal point."
+ },
+ {
+  "text": "The prefix BZX or BZY on a component identifies it as a",
+  "options": [
+   "Signal transistor",
+   "Zener diode",
+   "LED",
+   "Rectifier bridge"
+  ],
+  "answerIndex": 1,
+  "explanation": "BZX and BZY are common Zener diode series."
+ },
+ {
+  "text": "The lowest commonly available Zener voltage is about",
+  "options": [
+   "0.7 V",
+   "12 V",
+   "47 V",
+   "2.7 V"
+  ],
+  "answerIndex": 3,
+  "explanation": "Standard Zener voltages start at about 2.7 V."
+ },
+ {
+  "text": "Common power ratings for Zener diodes include",
+  "options": [
+   "10 W and 50 W",
+   "400 mW and 1.3 W",
+   "1 mW and 5 mW",
+   "100 W and 200 W"
+  ],
+  "answerIndex": 1,
+  "explanation": "Small Zeners are typically 400 mW or 1.3 W."
+ },
+ {
+  "text": "Below about 5.5 V, breakdown in a Zener diode is mainly due to",
+  "options": [
+   "Impact ionisation (avalanche)",
+   "Thermionic emission",
+   "The Zener effect",
+   "Photoemission"
+  ],
+  "answerIndex": 2,
+  "explanation": "The strong field in a narrow junction pulls electrons out of bonds."
+ },
+ {
+  "text": "Above about 5.5 V, breakdown in a Zener diode is mainly due to",
+  "options": [
+   "The Zener effect",
+   "Impact ionisation (avalanche effect)",
+   "Tunnelling",
+   "Electroluminescence"
+  ],
+  "answerIndex": 1,
+  "explanation": "Accelerated carriers knock out further carriers."
+ },
+ {
+  "text": "Why must a Zener diode always be used with a series resistor?",
+  "options": [
+   "To increase the Zener voltage",
+   "To make it forward biased",
+   "To limit the current and prevent the diode being destroyed",
+   "To reduce the ripple frequency to zero"
+  ],
+  "answerIndex": 2,
+  "explanation": "Without a resistor the current would rise until the Zener burns out."
+ },
+ {
+  "text": "A 5.1 V Zener is fed from a 12 V supply at 20 mA. What voltage is across the series resistor?",
+  "options": [
+   "5.1 V",
+   "6.9 V",
+   "12 V",
+   "17.1 V"
+  ],
+  "answerIndex": 1,
+  "explanation": "12 − 5.1 = 6.9 V."
+ },
+ {
+  "text": "A 5.1 V Zener is fed from 12 V at 20 mA. What value of series resistor is needed?",
+  "options": [
+   "255 Ω",
+   "600 Ω",
+   "345 Ω (330 Ω nearest standard)",
+   "34.5 Ω"
+  ],
+  "answerIndex": 2,
+  "explanation": "R = 6.9 V ÷ 0.02 A = 345 Ω."
+ },
+ {
+  "text": "In a 12 V to 5.1 V Zener circuit with 20 mA flowing, the power in the Zener is about",
+  "options": [
+   "0.138 W",
+   "0.102 W",
+   "0.24 W",
+   "1.3 W"
+  ],
+  "answerIndex": 1,
+  "explanation": "P = 5.1 V × 0.02 A = 0.102 W."
+ },
+ {
+  "text": "In a 12 V to 5.1 V Zener circuit with 20 mA flowing, the power in the series resistor is about",
+  "options": [
+   "0.102 W",
+   "0.24 W",
+   "0.02 W",
+   "0.138 W"
+  ],
+  "answerIndex": 3,
+  "explanation": "P = 6.9 V × 0.02 A = 0.138 W."
+ },
+ {
+  "text": "Which is a typical application of a Zener diode?",
+  "options": [
+   "Voltage regulation (stabiliser)",
+   "Light emission",
+   "High-frequency oscillation by tunnelling",
+   "Light detection"
+  ],
+  "answerIndex": 0,
+  "explanation": "Zeners hold a nearly constant voltage."
+ },
+ {
+  "text": "Zener diodes can also be used as",
+  "options": [
+   "Voltage references and clippers",
+   "Light sources",
+   "Microwave mixers only",
+   "Solar cells"
+  ],
+  "answerIndex": 0,
+  "explanation": "They clip voltages above the Zener level and act as references."
+ },
+ {
+  "text": "Zener breakdown occurs in junctions that are",
+  "options": [
+   "Lightly doped with a wide depletion layer",
+   "Undoped",
+   "Heavily doped with a narrow depletion layer",
+   "Made from metal–semiconductor contacts"
+  ],
+  "answerIndex": 2,
+  "explanation": "The narrow layer produces a very strong electric field."
+ },
+ {
+  "text": "Avalanche breakdown occurs in junctions that are",
+  "options": [
+   "Lightly doped with a wide depletion layer",
+   "Heavily doped with a narrow depletion layer",
+   "Made of gallium arsenide only",
+   "Forward biased"
+  ],
+  "answerIndex": 0,
+  "explanation": "Carriers gain enough energy over the wide layer to ionise atoms."
+ },
+ {
+  "text": "In avalanche breakdown, the large current is produced by",
+  "options": [
+   "Quantum tunnelling through the barrier",
+   "Collisions of energetic carriers multiplying the number of carriers",
+   "Light falling on the junction",
+   "Thermionic emission from a heated cathode"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each collision frees more carriers, causing an avalanche."
+ },
+ {
+  "text": "Which statement about Zener and avalanche breakdown is correct?",
+  "options": [
+   "Zener breakdown is normally non-destructive, while avalanche breakdown can destroy the device if uncontrolled",
+   "Both always destroy the device",
+   "Avalanche breakdown occurs only in forward bias",
+   "Zener breakdown requires light doping"
+  ],
+  "answerIndex": 0,
+  "explanation": "Uncontrolled avalanche multiplication can overheat the junction."
+ },
+ {
+  "text": "A tunnel diode is characterised by",
+  "options": [
+   "Very heavy doping",
+   "Very light doping",
+   "No doping",
+   "A metal–semiconductor junction"
+  ],
+  "answerIndex": 0,
+  "explanation": "Extreme doping makes the depletion layer thin enough for tunnelling."
+ },
+ {
+  "text": "The operation of a tunnel diode is based on",
+  "options": [
+   "Avalanche multiplication",
+   "Electroluminescence",
+   "Thermionic emission",
+   "Quantum mechanical tunnelling"
+  ],
+  "answerIndex": 3,
+  "explanation": "Electrons tunnel through the very thin barrier."
+ },
+ {
+  "text": "The special feature of a tunnel diode's characteristic is a region of",
+  "options": [
+   "Infinite resistance",
+   "Constant voltage",
+   "Negative resistance",
+   "Zero current"
+  ],
+  "answerIndex": 2,
+  "explanation": "Current falls as voltage rises over part of the curve."
+ },
+ {
+  "text": "The current in a tunnel diode is made up of",
+  "options": [
+   "Only avalanche current",
+   "Only leakage current",
+   "Photocurrent and dark current",
+   "Normal diode current, tunnelling current and excess current"
+  ],
+  "answerIndex": 3,
+  "explanation": "The three components combine to give its characteristic."
+ },
+ {
+  "text": "Which is an advantage of a tunnel diode?",
+  "options": [
+   "High peak-to-valley current ratio",
+   "Excellent reproducibility",
+   "Very high speed of operation",
+   "High output power"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tunnelling is extremely fast."
+ },
+ {
+  "text": "Which is a disadvantage of a tunnel diode?",
+  "options": [
+   "Very slow switching",
+   "Low peak-to-valley current ratio",
+   "Short life",
+   "Need for a heated cathode"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its small current swing limits output power."
+ },
+ {
+  "text": "Which is another disadvantage of tunnel diodes?",
+  "options": [
+   "Large size",
+   "Poor reproducibility in manufacture",
+   "Very slow operation",
+   "Inability to work at microwave frequencies"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is hard to make devices with identical characteristics."
+ },
+ {
+  "text": "Tunnel diodes are used in",
+  "options": [
+   "Mains rectifiers",
+   "Indicator lamps",
+   "High-frequency oscillators and microwave circuits",
+   "Solar panels"
+  ],
+  "answerIndex": 2,
+  "explanation": "Their negative resistance allows oscillation up to many GHz."
+ },
+ {
+  "text": "Tunnel diodes are suited to military and satellite equipment because they",
+  "options": [
+   "Emit visible light",
+   "Need very high voltages",
+   "Tolerate radiation well",
+   "Are very large"
+  ],
+  "answerIndex": 2,
+  "explanation": "They resist radiation damage."
+ },
+ {
+  "text": "On a circuit symbol, a tunnel diode can be recognised by",
+  "options": [
+   "Two arrows pointing outward",
+   "Two arrows pointing inward",
+   "Small tails or hooks on the ends of the bar",
+   "A Z-shaped bar"
+  ],
+  "answerIndex": 2,
+  "explanation": "The modified bar distinguishes it from other diodes."
+ },
+ {
+  "text": "Which diode has the fastest switching speed?",
+  "options": [
+   "1N4007 rectifier diode",
+   "Tunnel diode",
+   "Zener diode",
+   "Photodiode"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tunnelling takes place almost instantly."
+ },
+ {
+  "text": "An LED emits light by",
+  "options": [
+   "Heating a filament",
+   "Electroluminescence when electrons and holes recombine",
+   "Avalanche breakdown",
+   "Absorbing light"
+  ],
+  "answerIndex": 1,
+  "explanation": "Recombination releases energy as photons."
+ },
+ {
+  "text": "An LED emits light when it is",
+  "options": [
+   "Reverse biased",
+   "Unbiased",
+   "In avalanche breakdown",
+   "Forward biased"
+  ],
+  "answerIndex": 3,
+  "explanation": "Current must flow in the forward direction."
+ },
+ {
+  "text": "Why do silicon and germanium junctions not emit useful light?",
+  "options": [
+   "The energy released on recombination is mostly given off as heat",
+   "They have no free electrons",
+   "They cannot be forward biased",
+   "They are always reverse biased"
+  ],
+  "answerIndex": 0,
+  "explanation": "Indirect band gap materials produce heat rather than light."
+ },
+ {
+  "text": "Materials used to make visible LEDs include",
+  "options": [
+   "Pure silicon only",
+   "Pure germanium only",
+   "Gallium arsenide phosphide (GaAsP) and gallium phosphide (GaP)",
+   "Copper and aluminium"
+  ],
+  "answerIndex": 2,
+  "explanation": "These compound semiconductors emit visible light."
+ },
+ {
+  "text": "The circuit symbol of an LED shows",
+  "options": [
+   "Two arrows pointing towards the diode",
+   "Two arrows pointing away from the diode",
+   "A bent bar",
+   "Hooks on the bar"
+  ],
+  "answerIndex": 1,
+  "explanation": "The outward arrows show emitted light."
+ },
+ {
+  "text": "The typical operating voltage of an LED is about",
+  "options": [
+   "0.2 V",
+   "12 V",
+   "1 to 2 V",
+   "230 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "LEDs drop a little more than ordinary silicon diodes."
+ },
+ {
+  "text": "The typical operating current of an indicator LED is about",
+  "options": [
+   "1 to 5 A",
+   "1 µA",
+   "5 to 20 mA",
+   "500 mA"
+  ],
+  "answerIndex": 2,
+  "explanation": "Small currents are enough for good brightness."
+ },
+ {
+  "text": "When an LED is used as an indicator on a.c. or where reverse voltage may occur, it is protected by",
+  "options": [
+   "A capacitor in series",
+   "A diode connected in inverse parallel with it",
+   "Removing the series resistor",
+   "Connecting it directly across the mains"
+  ],
+  "answerIndex": 1,
+  "explanation": "The protective diode prevents excessive reverse voltage across the LED."
+ },
+ {
+  "text": "Which is an advantage of LEDs?",
+  "options": [
+   "Long life of over 20 years and fast response",
+   "They need no current limiting",
+   "They tolerate any overvoltage",
+   "They have a narrower bandwidth than lasers"
+  ],
+  "answerIndex": 0,
+  "explanation": "They respond in about 10 ns and last a very long time."
+ },
+ {
+  "text": "Which is a disadvantage of LEDs?",
+  "options": [
+   "They are very slow to switch on",
+   "They have a very short life",
+   "They need a heated cathode",
+   "They are easily damaged by excess voltage or current"
+  ],
+  "answerIndex": 3,
+  "explanation": "A series resistor is required to protect them."
+ },
+ {
+  "text": "Compared with a laser, the light from an LED has",
+  "options": [
+   "A wider bandwidth",
+   "A narrower bandwidth",
+   "Exactly the same bandwidth",
+   "No wavelength"
+  ],
+  "answerIndex": 0,
+  "explanation": "LED output covers a broader range of wavelengths."
+ },
+ {
+  "text": "The typical response time of an LED is about",
+  "options": [
+   "1 s",
+   "10 ms",
+   "1 minute",
+   "10 ns"
+  ],
+  "answerIndex": 3,
+  "explanation": "LEDs switch very quickly."
+ },
+ {
+  "text": "A photodiode converts",
+  "options": [
+   "Light into electric current",
+   "Electric current into light",
+   "Heat into light",
+   "Sound into current"
+  ],
+  "answerIndex": 0,
+  "explanation": "Photons generate electron-hole pairs at the junction."
+ },
+ {
+  "text": "The small current that flows in a photodiode with no light falling on it is called",
+  "options": [
+   "Photocurrent",
+   "Tunnelling current",
+   "Zener current",
+   "Dark current"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is the leakage current in darkness."
+ },
+ {
+  "text": "Photodiodes are normally operated in",
+  "options": [
+   "Reverse bias",
+   "Forward bias above 2 V",
+   "Avalanche breakdown at all times",
+   "The negative resistance region"
+  ],
+  "answerIndex": 0,
+  "explanation": "Reverse bias makes the current proportional to light intensity."
+ },
+ {
+  "text": "In a photodiode, light reaches the depletion region through",
+  "options": [
+   "A thin, transparent layer over the junction",
+   "The cathode lead",
+   "A thick metal case",
+   "The heat sink"
+  ],
+  "answerIndex": 0,
+  "explanation": "The window lets photons reach the junction."
+ },
+ {
+  "text": "The most common material for photodiodes is",
+  "options": [
+   "Gallium phosphide",
+   "Copper",
+   "Carbon",
+   "Silicon"
+  ],
+  "answerIndex": 3,
+  "explanation": "Silicon is cheap and responds well to visible and near-infrared light."
+ },
+ {
+  "text": "Which of these devices uses a photodiode?",
+  "options": [
+   "An infrared remote control receiver",
+   "A mains rectifier",
+   "A Zener stabiliser",
+   "A tunnel diode oscillator"
+  ],
+  "answerIndex": 0,
+  "explanation": "Photodiodes also appear in CD players, smoke detectors and light meters."
+ },
+ {
+  "text": "A solar cell is essentially",
+  "options": [
+   "A large LED",
+   "A tunnel diode",
+   "A Zener diode",
+   "A large-area photodiode"
+  ],
+  "answerIndex": 3,
+  "explanation": "It converts light into electrical energy."
+ },
+ {
+  "text": "The function of a photodiode is to",
+  "options": [
+   "Detect light",
+   "Emit light",
+   "Regulate voltage",
+   "Rectify high-frequency signals"
+  ],
+  "answerIndex": 0,
+  "explanation": "It produces a current that depends on light intensity."
+ },
+ {
+  "text": "An infrared LED is usually made from",
+  "options": [
+   "Gallium arsenide (GaAs)",
+   "Pure silicon",
+   "Gallium phosphide only",
+   "Germanium"
+  ],
+  "answerIndex": 0,
+  "explanation": "GaAs emits infrared radiation."
+ },
+ {
+  "text": "How can you check whether an infrared LED is working?",
+  "options": [
+   "Look directly at it with the naked eye",
+   "Measure its resistance with an ohmmeter only",
+   "Listen for a hum",
+   "View it through a phone camera"
+  ],
+  "answerIndex": 3,
+  "explanation": "Infrared light is invisible to the eye but visible to many camera sensors."
+ },
+ {
+  "text": "The function of an infrared LED is to",
+  "options": [
+   "Detect light",
+   "Emit infrared radiation",
+   "Regulate voltage",
+   "Provide negative resistance"
+  ],
+  "answerIndex": 1,
+  "explanation": "IR LEDs are used in remote controls and sensors."
+ },
+ {
+  "text": "Infrared LEDs are used in",
+  "options": [
+   "Mains rectifiers",
+   "Voltage regulators",
+   "Optoelectronic switches, smoke detectors and surveillance cameras",
+   "Varactor tuning circuits"
+  ],
+  "answerIndex": 2,
+  "explanation": "They provide an invisible light source."
+ },
+ {
+  "text": "A Schottky diode is formed by",
+  "options": [
+   "Two heavily doped semiconductors",
+   "Two metals",
+   "A glass envelope with a heated cathode",
+   "A junction between a metal and a semiconductor"
+  ],
+  "answerIndex": 3,
+  "explanation": "The metal–semiconductor contact gives a Schottky barrier."
+ },
+ {
+  "text": "The main advantages of a Schottky diode are",
+  "options": [
+   "High forward voltage drop and slow switching",
+   "Low forward voltage drop and fast switching",
+   "Light emission and long life",
+   "Negative resistance and tunnelling"
+  ],
+  "answerIndex": 1,
+  "explanation": "These make it ideal for high-frequency use."
+ },
+ {
+  "text": "Schottky diodes are commonly used to",
+  "options": [
+   "Emit visible light",
+   "Detect light in smoke detectors",
+   "Rectify high-frequency signals, as in switch-mode power supplies",
+   "Provide a reference voltage of 4.7 V"
+  ],
+  "answerIndex": 2,
+  "explanation": "Fast recovery suits high-frequency rectification."
+ },
+ {
+  "text": "Which diode would you choose to regulate a supply voltage?",
+  "options": [
+   "LED",
+   "Zener diode",
+   "Photodiode",
+   "Infrared LED"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Zener holds a constant voltage in reverse breakdown."
+ },
+ {
+  "text": "Which diode would you choose to detect light falling on a sensor?",
+  "options": [
+   "Photodiode",
+   "Zener diode",
+   "Schottky diode",
+   "Tunnel diode"
+  ],
+  "answerIndex": 0,
+  "explanation": "A photodiode produces current in response to light."
+ },
+ {
+  "text": "Which diode would you choose for rectification in a high-frequency switch-mode power supply?",
+  "options": [
+   "Zener diode",
+   "Schottky diode",
+   "LED",
+   "Germanium OA90"
+  ],
+  "answerIndex": 1,
+  "explanation": "Schottky diodes switch quickly with low losses."
+ },
+ {
+  "text": "The pn junction diode allows current to flow",
+  "options": [
+   "Easily in one direction only",
+   "Equally in both directions",
+   "In neither direction",
+   "Only when light falls on it"
+  ],
+  "answerIndex": 0,
+  "explanation": "This one-way property is what makes rectification possible."
+ }
+]
