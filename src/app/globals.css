@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe7ff;
+  --color-brand-200: #bcd2ff;
+  --color-brand-500: #2f5bd3;
+  --color-brand-600: #2449b4;
+  --color-brand-700: #1d3a8f;
+  --color-brand-900: #14275e;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f5f7fb;
+  color: #0f172a;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+}
+.input {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 disabled:bg-slate-100 disabled:text-slate-500;
+}
+.label {
+  @apply mb-1 block text-sm font-medium text-slate-700;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-200 disabled:cursor-not-allowed disabled:opacity-60;
+}
+.btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+.btn-secondary {
+  @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50;
+}
+.btn-danger {
+  @apply btn bg-red-600 text-white hover:bg-red-700;
+}
+.btn-ghost {
+  @apply btn text-slate-600 hover:bg-slate-100;
+}
+.btn-sm {
+  @apply px-3 py-1.5 text-xs;
+}
+.table-wrap {
+  @apply overflow-x-auto rounded-xl border border-slate-200 bg-white;
+}
+.table {
+  @apply min-w-full divide-y divide-slate-200 text-sm;
+}
+.table th {
+  @apply bg-slate-50 px-3 py-2.5 text-left text-xs font-semibold uppercase tracking-wide text-slate-500 whitespace-nowrap;
+}
+.table td {
+  @apply px-3 py-2.5 align-top text-slate-700;
+}
+.table tbody tr {
+  @apply border-t border-slate-100 hover:bg-slate-50/60;
+}
+
+/* ---------- Protected reader ---------- */
+.protected {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+.protected img,
+.protected canvas {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.watermark {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-content: space-around;
+  opacity: 0.13;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 600;
+}
+.watermark span {
+  transform: rotate(-28deg);
+  white-space: nowrap;
+  text-align: center;
+  padding: 2.5rem 0;
+}
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  body::after {
+    content: "Printing is disabled on this platform.";
+    visibility: visible;
+  }
+}
+
+/* Video player: the overlay stops clicks reaching YouTube links */
+.yt-shell:fullscreen {
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

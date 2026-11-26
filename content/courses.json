@@ -1,0 +1,45 @@
+[
+  {
+    "code": "COS2102",
+    "name": "Systems Analysis and Design",
+    "description": "How information systems are investigated, designed, built, tested and maintained.",
+    "sortOrder": 1,
+    "chapters": [
+      { "number": 1, "title": "Foundations of Systems and System Analysis", "from": 1, "to": 50, "video": "EN68EAIflJg" },
+      { "number": 2, "title": "System Development Methodologies", "from": 51, "to": 80, "video": "6W1Mzcn5fpc" },
+      { "number": 3, "title": "Investigating System Requirements", "from": 81, "to": 113, "video": "l5LfjCGqnWI" },
+      { "number": 4, "title": "Project Management in System Development", "from": 114, "to": 126, "video": "M3DF6eVcreM" },
+      { "number": 5, "title": "System Design", "from": 127, "to": 141, "video": "_-SnJwwWRZw" },
+      { "number": 6, "title": "System Implementation and Testing", "from": 142, "to": 155, "video": "kWR4HdtWfls" },
+      { "number": 7, "title": "System Maintenance and Documentation", "from": 156, "to": 164, "video": "1uAFYDIIxys" },
+      { "number": 8, "title": "CASE Tools and Emerging Trends", "from": 165, "to": 173, "video": "fHW735GxePk" },
+      { "number": 9, "title": "Case Studies and Practical Applications", "from": 174, "to": 195 }
+    ]
+  },
+  {
+    "code": "DCS1203",
+    "name": "Principles of Electronics",
+    "description": "Electronic devices, diodes, rectifiers, transistors, regulators, amplifiers and integrated circuits.",
+    "sortOrder": 2,
+    "chapters": [
+      { "number": 1, "title": "Electronic Devices", "from": 1, "to": 32 },
+      { "number": 2, "title": "Diodes and the PN Junction", "from": 33, "to": 60, "video": "r-EHdC3_CQY" },
+      { "number": 3, "title": "Rectifiers and Filters", "from": 61, "to": 82 },
+      { "number": 4, "title": "Transistors", "from": 83, "to": 100 },
+      { "number": 5, "title": "Regulators", "from": 101, "to": 116, "video": "t4KgcxPnZjk" },
+      { "number": 6, "title": "Small Signal Amplifiers", "from": 117, "to": 128, "video": "KX5yTPo9RGc" },
+      { "number": 7, "title": "Integrated Circuits", "from": 129, "to": 140, "video": "Lh3JsJrtxp8" }
+    ]
+  },
+  {
+    "code": "ITE6103",
+    "name": "Operating Systems",
+    "description": "Chapters, notes and videos will be added by the lecturer.",
+    "sortOrder": 3,
+    "chapters": [
+      { "number": 4, "title": "Chapter 4" },
+      { "number": 5, "title": "Chapter 5" },
+      { "number": 6, "title": "Chapter 6" }
+    ]
+  }
+]
