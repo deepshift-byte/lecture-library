@@ -10,6 +10,7 @@ import { hash, tempPassword } from "@/lib/password";
 import { requireAdmin, revokeUserSessions } from "@/lib/session";
 import { setSetting, DEFAULTS, type SettingKey } from "@/lib/settings";
 import { youtubeId } from "@/lib/util";
+import { notifyAll } from "@/lib/notify";
 
 const now = () => new Date();
 const done = (...paths: string[]) => {
@@ -166,7 +167,10 @@ export const saveVideo = guarded(async (fd) => {
   };
   if (!vals.title) throw new UserError("Give the video a title.");
   if (id) await db.update(t.videos).set(vals).where(eq(t.videos.id, id));
-  else await db.insert(t.videos).values(vals);
+  else {
+    const [v] = await db.insert(t.videos).values(vals).returning({ id: t.videos.id });
+    await notifyAll("content", `New video: ${vals.title}`, vals.description, `/learn/videos/${v.id}`);
+  }
   done("/admin/videos", "/learn/videos");
   if (!id) redirect("/admin/videos");
   return { ok: "Video saved." };
@@ -211,6 +215,10 @@ export async function finalizeDocument(id: number, pageCount: number) {
       .update(t.documents)
       .set({ deletedAt: now() })
       .where(and(eq(t.documents.chapterId, d.chapterId), eq(t.documents.kind, "notes"), isNull(t.documents.deletedAt), sql`${t.documents.id} <> ${id}`));
+  }
+  if (d) {
+    const label = d.kind === "notes" ? `New notes: ${d.title}` : `New in the library: ${d.title}`;
+    await notifyAll("content", label, d.description, d.kind === "notes" && d.chapterId ? `/learn/chapters/${d.chapterId}` : "/learn/library");
   }
   done("/admin/library", "/learn/library");
   return { ok: true };

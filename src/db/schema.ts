@@ -245,3 +245,47 @@ export const settings = pgTable("settings", {
   value: text("value").notNull(),
   updatedAt: ts("updated_at").notNull().default(sql`now()`),
 });
+
+// ---------- communication ----------
+/** One conversation per student, between that student and the administrator. */
+export const messages = pgTable(
+  "messages",
+  {
+    id: serial("id").primaryKey(),
+    studentId: uuid("student_id")
+      .notNull()
+      .references(() => students.id, { onDelete: "cascade" }),
+    fromAdmin: boolean("from_admin").notNull(),
+    body: text("body").notNull(),
+    /** when the recipient opened it */
+    readAt: ts("read_at"),
+    createdAt: created(),
+  },
+  (m) => [index("messages_student_idx").on(m.studentId, m.createdAt)],
+);
+
+export const announcements = pgTable("announcements", {
+  id: serial("id").primaryKey(),
+  title: text("title").notNull(),
+  body: text("body").notNull(),
+  pinned: boolean("pinned").notNull().default(false),
+  createdAt: created(),
+});
+
+/** Per-student notifications: announcements, replies from the lecturer, new content. */
+export const notifications = pgTable(
+  "notifications",
+  {
+    id: serial("id").primaryKey(),
+    studentId: uuid("student_id")
+      .notNull()
+      .references(() => students.id, { onDelete: "cascade" }),
+    kind: text("kind", { enum: ["announcement", "message", "content", "account"] }).notNull(),
+    title: text("title").notNull(),
+    body: text("body"),
+    href: text("href"),
+    readAt: ts("read_at"),
+    createdAt: created(),
+  },
+  (n) => [index("notifications_student_idx").on(n.studentId, n.createdAt)],
+);

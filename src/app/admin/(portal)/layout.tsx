@@ -1,5 +1,7 @@
 import { eq, sql } from "drizzle-orm";
-import { BarChart3, BookOpen, KeyRound, LayoutDashboard, Library, PlayCircle, Settings, Trash2, Users } from "lucide-react";
+import { and, isNull } from "drizzle-orm";
+import { BarChart3, BookOpen, KeyRound, LayoutDashboard, Library, Megaphone, MessageSquare, PlayCircle, Settings, Trash2, Users } from "lucide-react";
+import { AutoRefresh } from "@/components/live";
 import { db, t } from "@/db";
 import { Brand } from "@/components/brand";
 import { AppNav } from "@/components/nav";
@@ -11,9 +13,15 @@ export const dynamic = "force-dynamic";
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const a = await requireAdmin();
   const [{ n }] = await db.select({ n: sql<number>`count(*)::int` }).from(t.passwordResetRequests).where(eq(t.passwordResetRequests.status, "pending"));
+  const [{ m }] = await db
+    .select({ m: sql<number>`count(distinct ${t.messages.studentId})::int` })
+    .from(t.messages)
+    .where(and(eq(t.messages.fromAdmin, false), isNull(t.messages.readAt)));
   const items = [
     { href: "/admin", label: "Dashboard", icon: <LayoutDashboard />, exact: true },
     { href: "/admin/students", label: "Students", icon: <Users /> },
+    { href: "/admin/messages", label: "Messages", icon: <MessageSquare />, badge: m },
+    { href: "/admin/announcements", label: "Announcements", icon: <Megaphone /> },
     { href: "/admin/requests", label: "Password requests", icon: <KeyRound />, badge: n },
     { href: "/admin/courses", label: "Courses & quizzes", icon: <BookOpen /> },
     { href: "/admin/videos", label: "Videos", icon: <PlayCircle /> },
@@ -24,6 +32,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   ];
   return (
     <div className="min-h-dvh">
+      <AutoRefresh seconds={60} />
       <AppNav
         items={items}
         brand={<Brand href="/admin" />}

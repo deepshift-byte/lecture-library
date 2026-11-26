@@ -37,6 +37,12 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
   const [zoom, setZoom] = useState(1);
   const [full, setFull] = useState(false);
   const [pageInput, setPageInput] = useState(String(page));
+  /** "page" fits the whole page on screen; "width" fills the width (better for small print on phones) */
+  const [fit, setFit] = useState<"page" | "width">("page");
+  const [dims, setDims] = useState({ w: 1240, h: 1754 });
+  const [area, setArea] = useState({ w: 0, h: 0 });
+  const scroller = useRef<HTMLDivElement>(null);
+  const touch = useRef<{ x: number; y: number } | null>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const shell = useRef<HTMLDivElement>(null);
   const cache = useRef(new Map<number, Promise<ImageBitmap>>());
@@ -72,6 +78,7 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
         const c = canvas.current;
         c.width = bmp.width;
         c.height = bmp.height;
+        setDims({ w: bmp.width, h: bmp.height });
         const ctx = c.getContext("2d");
         ctx?.drawImage(bmp, 0, 0);
         setLoading(false);
@@ -83,11 +90,35 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
           setLoading(false);
         }
       });
-    shell.current?.querySelector("[data-scroll]")?.scrollTo({ top: 0 });
+    scroller.current?.scrollTo({ top: 0, left: 0 });
     return () => {
       alive = false;
     };
   }, [page, pageCount, getPage]);
+
+  // measure the space available for the page
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const measure = () => setArea({ w: el.clientWidth, h: el.clientHeight });
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("ll-reader-fit");
+      if (saved === "page" || saved === "width") setFit(saved);
+    } catch {}
+  }, []);
+  const chooseFit = (f: "page" | "width") => {
+    setFit(f);
+    setZoom(1);
+    try {
+      localStorage.setItem("ll-reader-fit", f);
+    } catch {}
+  };
 
   // progress + time tracking (refs so late events never send a stale page)
   const pageRef = useRef(page);
@@ -194,10 +225,27 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
   const pctDone = Math.round((page / Math.max(1, pageCount)) * 100);
   const marks = Array.from({ length: 10 }, (_, i) => i);
   const covered = hidden || elsewhere;
+  const pad = 16;
+  const availW = Math.max(200, area.w - pad * 2);
+  const availH = Math.max(200, area.h - pad * 2);
+  const baseW = fit === "page" ? Math.min(availW, availH * (dims.w / dims.h)) : Math.min(availW, 1000);
+  const pageW = Math.round(baseW * zoom);
+  const onTouchStart = (e: React.TouchEvent) => {
+    if (e.touches.length !== 1) return (touch.current = null);
+    touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const s0 = touch.current;
+    touch.current = null;
+    if (!s0 || zoom > 1) return;
+    const dx = e.changedTouches[0].clientX - s0.x;
+    const dy = e.changedTouches[0].clientY - s0.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(page + (dx < 0 ? 1 : -1));
+  };
 
   return (
     <div ref={shell} className="protected flex h-dvh flex-col bg-slate-800" onContextMenu={(e) => e.preventDefault()}>
-      <header className="flex items-center gap-2 bg-slate-900 px-3 py-2 text-white">
+      <header className="flex shrink-0 items-center gap-1.5 bg-slate-900 px-3 py-2 text-white">
         <Link href={backHref} className="rounded p-1.5 hover:bg-white/10" aria-label="Back">
           <ArrowLeft className="h-5 w-5" />
         </Link>
@@ -205,6 +253,14 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
         <button type="button" onClick={() => setZoom((z) => Math.max(0.6, +(z - 0.2).toFixed(1)))} className="rounded p-1.5 hover:bg-white/10" aria-label="Zoom out">
           <ZoomOut className="h-5 w-5" />
         </button>
+        <div className="flex overflow-hidden rounded-lg bg-white/10 text-xs font-medium">
+          <button type="button" onClick={() => chooseFit("page")} className={`px-2 py-1.5 ${fit === "page" ? "bg-white text-slate-900" : "hover:bg-white/10"}`}>
+            Whole page
+          </button>
+          <button type="button" onClick={() => chooseFit("width")} className={`px-2 py-1.5 ${fit === "width" ? "bg-white text-slate-900" : "hover:bg-white/10"}`}>
+            Fit width
+          </button>
+        </div>
         <span className="hidden w-10 text-center text-xs tabular-nums sm:block">{Math.round(zoom * 100)}%</span>
         <button type="button" onClick={() => setZoom((z) => Math.min(3, +(z + 0.2).toFixed(1)))} className="rounded p-1.5 hover:bg-white/10" aria-label="Zoom in">
           <ZoomIn className="h-5 w-5" />
@@ -218,25 +274,25 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
           {full ? <Minimize className="h-5 w-5" /> : <Maximize className="h-5 w-5" />}
         </button>
       </header>
-      <div className="h-1 bg-slate-700">
+      <div className="h-1 shrink-0 bg-slate-700">
         <div className="h-1 bg-brand-500 transition-all" style={{ width: `${pctDone}%` }} />
       </div>
 
-      <div data-scroll className="relative flex-1 overflow-auto">
-        <div className="mx-auto my-3 px-2" style={{ width: `min(100%, ${Math.round(900 * zoom)}px)`, maxWidth: zoom > 1 ? "none" : undefined }}>
-          <div className={`relative bg-white shadow-xl transition ${covered ? "blur-2xl" : ""}`}>
-            <canvas ref={canvas} className="block h-auto w-full" aria-label={`Page ${page} of ${pageCount}`} />
+      <div ref={scroller} data-scroll className="relative min-h-0 flex-1 overflow-auto" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+        <div className="flex min-h-full min-w-full items-start justify-center" style={{ padding: pad, width: pageW + pad * 2 > area.w ? pageW + pad * 2 : undefined }}>
+          <div className={`relative shrink-0 bg-white shadow-xl transition ${covered ? "blur-2xl" : ""}`} style={{ width: pageW, aspectRatio: `${dims.w} / ${dims.h}` }}>
+            <canvas ref={canvas} className="block h-full w-full" aria-label={`Page ${page} of ${pageCount}`} />
             <div className="watermark" aria-hidden>
               {marks.map((i) => (
                 <span key={i}>{watermark}</span>
               ))}
             </div>
             {loading && (
-              <div className="absolute inset-0 flex min-h-[60vh] items-center justify-center bg-white/70">
+              <div className="absolute inset-0 flex items-center justify-center bg-white/70">
                 <Loader2 className="h-8 w-8 animate-spin text-brand-600" aria-label="Loading page" />
               </div>
             )}
-            {error && <div className="flex min-h-[40vh] items-center justify-center p-6 text-center text-sm text-red-700">{error}</div>}
+            {error && <div className="absolute inset-0 flex items-center justify-center bg-white p-6 text-center text-sm text-red-700">{error}</div>}
           </div>
         </div>
         {covered && (
@@ -265,8 +321,8 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
         )}
       </div>
 
-      <footer className="flex items-center justify-center gap-3 bg-slate-900 px-3 py-2 text-white">
-        <button type="button" className="rounded-lg bg-white/10 p-2 hover:bg-white/20 disabled:opacity-40" onClick={() => go(page - 1)} disabled={page <= 1} aria-label="Previous page">
+      <footer className="flex shrink-0 items-center justify-center gap-3 bg-slate-900 px-3 py-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] text-white">
+        <button type="button" className="rounded-lg bg-white/10 p-2.5 hover:bg-white/20 disabled:opacity-40" onClick={() => go(page - 1)} disabled={page <= 1} aria-label="Previous page">
           <ChevronLeft className="h-5 w-5" />
         </button>
         <form
@@ -285,7 +341,7 @@ export function Reader({ docId, title, pageCount, startPage, watermark, backHref
           />
           <span className="text-white/60">/ {pageCount}</span>
         </form>
-        <button type="button" className="rounded-lg bg-white/10 p-2 hover:bg-white/20 disabled:opacity-40" onClick={() => go(page + 1)} disabled={page >= pageCount} aria-label="Next page">
+        <button type="button" className="rounded-lg bg-white/10 p-2.5 hover:bg-white/20 disabled:opacity-40" onClick={() => go(page + 1)} disabled={page >= pageCount} aria-label="Next page">
           <ChevronRight className="h-5 w-5" />
         </button>
       </footer>

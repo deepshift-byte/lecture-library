@@ -52,6 +52,11 @@ export default async function StudentDetail({ params }: { params: Promise<{ id: 
               {s.regNo} · joined {fmtDate(s.createdAt)} · last seen {fmtDate(s.lastSeenAt ?? s.lastLoginAt)} <ActiveBadge active={s.active} />
             </>
           }
+          actions={
+            <Link href={`/admin/messages/${s.id}`} className="btn-primary btn-sm">
+              Message
+            </Link>
+          }
         />
       </div>
       <div className="grid gap-6 lg:grid-cols-2">

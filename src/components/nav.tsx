@@ -7,7 +7,7 @@ import { LogOut, Menu, X } from "lucide-react";
 
 export type NavItem = { href: string; label: string; icon: React.ReactNode; exact?: boolean; badge?: number };
 
-export function AppNav({ items, brand, user, logout }: { items: NavItem[]; brand: React.ReactNode; user: React.ReactNode; logout: () => Promise<void> }) {
+export function AppNav({ items, brand, user, logout, headerExtra }: { items: NavItem[]; brand: React.ReactNode; user: React.ReactNode; logout: () => Promise<void>; headerExtra?: React.ReactNode }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
   const active = (i: NavItem) => (i.exact ? path === i.href : path === i.href || path.startsWith(i.href + "/"));
@@ -44,9 +44,13 @@ export function AppNav({ items, brand, user, logout }: { items: NavItem[]; brand
     <>
       <header className="sticky top-0 z-40 flex items-center justify-between border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur lg:hidden">
         {brand}
-        <button className="btn-ghost btn-sm" onClick={() => setOpen(true)} aria-label="Open menu">
-          <Menu className="h-5 w-5" />
-        </button>
+        <div className="flex items-center gap-1">
+          {headerExtra}
+          <button className="btn-ghost btn-sm relative" onClick={() => setOpen(true)} aria-label="Open menu">
+            <Menu className="h-5 w-5" />
+            {items.some((i) => i.badge) && <span className="absolute right-1 top-1 h-2 w-2 rounded-full bg-red-500" />}
+          </button>
+        </div>
       </header>
       {open && (
         <div className="fixed inset-0 z-50 lg:hidden">

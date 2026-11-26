@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { and, desc, eq, isNotNull, sql } from "drizzle-orm";
-import { BookOpen, ClipboardCheck, Library, PlayCircle } from "lucide-react";
+import { BookOpen, ClipboardCheck, Library, Megaphone, PlayCircle } from "lucide-react";
 import { db, t } from "@/db";
 import { requireStudent } from "@/lib/session";
 import { liveCourses, readingList } from "@/lib/content";
@@ -34,9 +34,24 @@ export default async function LearnHome() {
     .where(sql`${t.chapters.deletedAt} is null`)
     .groupBy(t.chapters.courseId);
   const chapterCount = new Map(counts.map((c) => [c.courseId, c.chapters]));
+  const latest = await db.select().from(t.announcements).orderBy(desc(t.announcements.pinned), desc(t.announcements.createdAt)).limit(2);
   return (
     <>
       <PageHeader title={`Welcome, ${s.fullName.split(" ")[0]}`} description="Pick up where you left off, or choose a course to study." />
+
+      {latest.length > 0 && (
+        <section className="mb-8 space-y-2">
+          {latest.map((a) => (
+            <Link key={a.id} href="/learn/announcements" className="flex gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 transition hover:border-amber-300">
+              <Megaphone className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" aria-hidden />
+              <div className="min-w-0">
+                <p className="font-semibold text-amber-950">{a.title}</p>
+                <p className="mt-0.5 line-clamp-2 text-sm text-amber-900/80">{a.body}</p>
+              </div>
+            </Link>
+          ))}
+        </section>
+      )}
 
       {reading.length > 0 && (
         <section className="mb-8">
