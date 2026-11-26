@@ -1,0 +1,1201 @@
+[
+ {
+  "text": "An analyst interviews staff who say the process takes ten minutes, but observation shows it takes forty. The most valuable thing she has found is:",
+  "options": [
+   "A contradiction that points to a hidden problem",
+   "That staff are dishonest",
+   "That observation is the only reliable method",
+   "That the interview was wasted"
+  ],
+  "answerIndex": 0,
+  "explanation": "Where techniques disagree you have found a hidden problem worth investigating."
+ },
+ {
+  "text": "What is the primary objective of the analysis phase?",
+  "options": [
+   "Writing code",
+   "Testing the system",
+   "Identifying system requirements",
+   "Deploying the system"
+  ],
+  "answerIndex": 2,
+  "explanation": "Analysis gathers, analyses and documents requirements."
+ },
+ {
+  "text": "Which statement is a non functional requirement?",
+  "options": [
+   "The results page shall load within three seconds",
+   "The system shall print a receipt",
+   "The system shall allow course registration",
+   "The system shall record fee payments"
+  ],
+  "answerIndex": 0,
+  "explanation": "Non functional requirements state how well the system performs."
+ },
+ {
+  "text": "A clerk keeps a private notebook of exceptions she has never mentioned to anyone. Which technique is most likely to discover it?",
+  "options": [
+   "Questionnaire",
+   "Document review",
+   "Sampling",
+   "Observation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Observation uncovers workarounds users have stopped noticing."
+ },
+ {
+  "text": "A key advantage of observation is that:",
+  "options": [
+   "It is the fastest technique",
+   "It uses minimal resources",
+   "It reveals actual behaviour rather than reported behaviour",
+   "It removes the need for interviews"
+  ],
+  "answerIndex": 2,
+  "explanation": "Observation shows what people actually do."
+ },
+ {
+  "text": "An analyst needs opinions from eight hundred students in four campuses within one week. The best technique is:",
+  "options": [
+   "Interviews",
+   "Observation",
+   "JAD sessions",
+   "Questionnaires"
+  ],
+  "answerIndex": 3,
+  "explanation": "Questionnaires reach many scattered people cheaply and quickly."
+ },
+ {
+  "text": "The purpose of prototyping during requirements analysis is:",
+  "options": [
+   "To create the final system",
+   "To remove the need for testing",
+   "To confirm technical feasibility only",
+   "To gather and refine user requirements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Prototypes let users react to something concrete."
+ },
+ {
+  "text": "The main benefit of JAD is:",
+  "options": [
+   "Reduced project cost",
+   "Simplified system testing",
+   "Automated coding",
+   "Increased stakeholder involvement and faster agreement"
+  ],
+  "answerIndex": 3,
+  "explanation": "JAD brings everyone into one room to reach consensus quickly."
+ },
+ {
+  "text": "Which feasibility type asks whether the organisation has the technology and skills to build the system?",
+  "options": [
+   "Economic",
+   "Operational",
+   "Technical",
+   "Schedule"
+  ],
+  "answerIndex": 2,
+  "explanation": "Technical feasibility checks available technology and capability."
+ },
+ {
+  "text": "A system is technically excellent but staff refuse to change how they work. Which feasibility test did the analyst fail?",
+  "options": [
+   "Technical",
+   "Schedule",
+   "Operational and cultural",
+   "Legal"
+  ],
+  "answerIndex": 2,
+  "explanation": "Operational feasibility asks whether people will actually adopt the system."
+ },
+ {
+  "text": "What does a cost benefit analysis primarily assess?",
+  "options": [
+   "Project risk",
+   "Financial viability",
+   "Technical compatibility",
+   "User satisfaction"
+  ],
+  "answerIndex": 1,
+  "explanation": "It compares expected costs and benefits."
+ },
+ {
+  "text": "Requirement documentation ensures that requirements are:",
+  "options": [
+   "Clearly defined and understood",
+   "Flexible and ambiguous",
+   "Automatically implemented",
+   "Based only on technical needs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Documentation gives all stakeholders one shared understanding."
+ },
+ {
+  "text": "A significant drawback of interviews is that they:",
+  "options": [
+   "Provide inaccurate data",
+   "Lack flexibility",
+   "Require technical tools",
+   "Are time consuming"
+  ],
+  "answerIndex": 3,
+  "explanation": "Interviews take time, especially with large groups."
+ },
+ {
+  "text": "Which is an example of a tangible benefit?",
+  "options": [
+   "Faster transaction processing that saves measurable staff hours",
+   "Improved employee morale",
+   "Enhanced reputation",
+   "Greater user satisfaction"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tangible benefits can be measured in money or time."
+ },
+ {
+  "text": "Prototyping is most effective when:",
+  "options": [
+   "The system is a large industrial control system",
+   "There is no user involvement",
+   "Minimal testing is needed",
+   "Requirements are vague or incomplete"
+  ],
+  "answerIndex": 3,
+  "explanation": "Prototypes clarify ambiguous needs."
+ },
+ {
+  "text": "Structured walkthroughs of requirements are conducted during which phase?",
+  "options": [
+   "Testing",
+   "Deployment",
+   "Maintenance",
+   "Analysis"
+  ],
+  "answerIndex": 3,
+  "explanation": "They validate requirements before design begins."
+ },
+ {
+  "text": "The golden rule of a structured walkthrough is:",
+  "options": [
+   "The author must defend every point",
+   "Review the document, never the person",
+   "Solve every problem in the room",
+   "Only developers may attend"
+  ],
+  "answerIndex": 1,
+  "explanation": "A walkthrough fails when the author starts defending instead of listening."
+ },
+ {
+  "text": "Users change their behaviour because they know an analyst is watching them. This is called:",
+  "options": [
+   "The Hawthorne effect",
+   "Triangulation",
+   "Scope creep",
+   "Sampling bias"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Hawthorne effect is a known weakness of observation."
+ },
+ {
+  "text": "An analyst examines only the forms already in the complaints file and concludes the error rate is very high. Her mistake was:",
+  "options": [
+   "Using sampling at all",
+   "Choosing a biased sample",
+   "Reading too few forms",
+   "Failing to interview anyone"
+  ],
+  "answerIndex": 1,
+  "explanation": "A sample must be chosen without bias."
+ },
+ {
+  "text": "Why is validating requirements important?",
+  "options": [
+   "To avoid costly errors later in development",
+   "To reduce system functionality",
+   "To shorten development time",
+   "To prioritise user feedback over business need"
+  ],
+  "answerIndex": 0,
+  "explanation": "Errors caught in requirements are far cheaper to fix."
+ },
+ {
+  "text": "Which requirement is written correctly?",
+  "options": [
+   "The system should be fast",
+   "Use MySQL to store the data",
+   "Handle student data properly",
+   "The system shall retain fee records for seven years and retrieve any record within ten seconds"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is unambiguous, testable and free of design."
+ },
+ {
+  "text": "The main output of the analysis phase is:",
+  "options": [
+   "Working code",
+   "A purchased server",
+   "A trained user",
+   "An approved requirements specification"
+  ],
+  "answerIndex": 3,
+  "explanation": "Analysis ends in a signed requirements specification."
+ },
+ {
+  "text": "An analyst compares an option costing 50,000 with one costing 100,000 and recommends the cheaper one after looking at year one only. The error is:",
+  "options": [
+   "Ignoring the multi year horizon and the annual benefit",
+   "Using dollars",
+   "Including maintenance costs",
+   "Consulting stakeholders"
+  ],
+  "answerIndex": 0,
+  "explanation": "Net benefit must be calculated over three to five years."
+ },
+ {
+  "text": "Which is a limitation of document review?",
+  "options": [
+   "It is expensive",
+   "It cannot produce numbers",
+   "It requires special software",
+   "Documents may be outdated and undocumented practice is invisible"
+  ],
+  "answerIndex": 3,
+  "explanation": "Document review only shows what was written down."
+ },
+ {
+  "text": "Traceability means that:",
+  "options": [
+   "All requirements are numbered alphabetically",
+   "The document has a version history only",
+   "Developers can find the source code",
+   "Every requirement links back to a need and forward to a test case"
+  ],
+  "answerIndex": 3,
+  "explanation": "Traceability connects need, requirement, design, code and test."
+ },
+ {
+  "text": "A hospital system must comply with health data protection rules. This is a matter of:",
+  "options": [
+   "Technical feasibility",
+   "Schedule feasibility",
+   "Legal feasibility",
+   "Cultural feasibility"
+  ],
+  "answerIndex": 2,
+  "explanation": "Legal feasibility covers laws, regulations and contracts."
+ },
+ {
+  "text": "Automating a process may displace staff, which must be assessed under:",
+  "options": [
+   "Technical feasibility",
+   "Schedule feasibility",
+   "Economic feasibility only",
+   "Social feasibility"
+  ],
+  "answerIndex": 3,
+  "explanation": "Social feasibility considers effects on employees and the community."
+ },
+ {
+  "text": "Which combination gives the strongest evidence base for requirements?",
+  "options": [
+   "Interviews plus observation plus document review",
+   "One long interview",
+   "A questionnaire alone",
+   "The analyst's own judgement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Combining at least three techniques allows triangulation."
+ },
+ {
+  "text": "A JAD session includes a neutral facilitator mainly in order to:",
+  "options": [
+   "Keep the discussion productive and prevent one department dominating",
+   "Write the code",
+   "Approve the budget",
+   "Test the system"
+  ],
+  "answerIndex": 0,
+  "explanation": "The facilitator keeps the workshop productive."
+ },
+ {
+  "text": "During a walkthrough, five serious issues are raised but nobody is assigned to fix them. Which step failed?",
+  "options": [
+   "Preparation",
+   "Resolution",
+   "Presentation",
+   "Discussion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Resolution assigns each issue an owner and a date."
+ },
+ {
+  "text": "A stakeholder is best defined as:",
+  "options": [
+   "Only the people who use the screens",
+   "Any individual or group that influences the system or is affected by it",
+   "Only the project sponsor",
+   "Only the developers"
+  ],
+  "answerIndex": 1,
+  "explanation": "The definition is deliberately wide."
+ },
+ {
+  "text": "Which of these is a stakeholder who may never use the screens?",
+  "options": [
+   "The auditor who inspects the records",
+   "The data entry clerk",
+   "The cashier at the counter",
+   "The student logging in"
+  ],
+  "answerIndex": 0,
+  "explanation": "Auditors, regulators and data subjects are stakeholders too."
+ },
+ {
+  "text": "What is the most common and most expensive analysis error regarding stakeholders?",
+  "options": [
+   "Interviewing too many people",
+   "Drawing a stakeholder map",
+   "Asking for documents",
+   "Speaking only to the people who are easy to reach"
+  ],
+  "answerIndex": 3,
+  "explanation": "The system then suits only those who were consulted."
+ },
+ {
+  "text": "If you interview only management, the likely result is:",
+  "options": [
+   "Beautiful reports built from data nobody at the counter has time to enter correctly",
+   "A system perfect for front desk clerks",
+   "No reports at all",
+   "Lower development cost with no downside"
+  ],
+  "answerIndex": 0,
+  "explanation": "Leaving out front line staff produces unrealistic data entry demands."
+ },
+ {
+  "text": "When drawing a stakeholder map, a ring you cannot name a person for indicates:",
+  "options": [
+   "That the ring is unimportant",
+   "That the project is finished",
+   "A gap in your investigation",
+   "A design decision"
+  ],
+  "answerIndex": 2,
+  "explanation": "Every ring should have a named person or job title."
+ },
+ {
+  "text": "Functional requirements describe:",
+  "options": [
+   "How well the system should perform",
+   "What the system should do",
+   "Which programming language is used",
+   "The project budget"
+  ],
+  "answerIndex": 1,
+  "explanation": "Non functional requirements describe how well."
+ },
+ {
+  "text": "A requirement is \"testable\" when:",
+  "options": [
+   "Somebody can prove it has been met",
+   "It names a database product",
+   "It is written by a developer",
+   "It is very short"
+  ],
+  "answerIndex": 0,
+  "explanation": "Testability means it can be verified after delivery."
+ },
+ {
+  "text": "\"Use a MySQL database to store fees\" is weak because:",
+  "options": [
+   "It is too measurable",
+   "It is a design decision, not a requirement",
+   "It is a non functional requirement",
+   "It names no user"
+  ],
+  "answerIndex": 1,
+  "explanation": "Requirements should state need without dictating technology."
+ },
+ {
+  "text": "\"The system must be user friendly\" is weak because:",
+  "options": [
+   "It is not measurable and entirely subjective",
+   "It names a technology",
+   "It is too specific",
+   "It is a constraint"
+  ],
+  "answerIndex": 0,
+  "explanation": "A strong version states a measurable task time for a defined user."
+ },
+ {
+  "text": "\"Unambiguous\" in a requirement means:",
+  "options": [
+   "It contains no numbers",
+   "Only one interpretation is possible",
+   "It is approved by management",
+   "It is written in code"
+  ],
+  "answerIndex": 1,
+  "explanation": "Every requirement should have exactly one reading."
+ },
+ {
+  "text": "\"Necessary\" in a requirement means:",
+  "options": [
+   "It is easy to build",
+   "It traces back to a real need",
+   "It is cheap",
+   "It is requested by developers"
+  ],
+  "answerIndex": 1,
+  "explanation": "Unnecessary requirements add cost with no value."
+ },
+ {
+  "text": "A strong rewrite of \"The system should work offline sometimes\" would specify:",
+  "options": [
+   "Use a local SQLite file",
+   "Offline entry for up to seventy two hours and automatic synchronisation within five minutes of reconnection",
+   "Work offline when convenient",
+   "Never require a network"
+  ],
+  "answerIndex": 1,
+  "explanation": "It defines scope and duration measurably."
+ },
+ {
+  "text": "Why does the chapter say modelling requirements matters?",
+  "options": [
+   "Diagrams replace all requirements",
+   "Diagrams are required by law",
+   "Words alone hide contradictions that a diagram forces into the open",
+   "Diagrams remove the need for users"
+  ],
+  "answerIndex": 2,
+  "explanation": "Two people can read one paragraph and picture different systems."
+ },
+ {
+  "text": "Which tools are named for modelling requirements?",
+  "options": [
+   "Compilers and debuggers",
+   "Spreadsheets of salaries",
+   "Data flow, entity relationship and use case diagrams",
+   "Printers and scanners"
+  ],
+  "answerIndex": 2,
+  "explanation": "These diagrams represent requirements visually."
+ },
+ {
+  "text": "Validation confirms requirements are complete, consistent, feasible and:",
+  "options": [
+   "Expensive",
+   "Verifiable",
+   "Secret",
+   "Coded"
+  ],
+  "answerIndex": 1,
+  "explanation": "Verifiable means there is a way to prove the requirement was satisfied."
+ },
+ {
+  "text": "\"Consistent\" requirements means:",
+  "options": [
+   "They are all written by one person",
+   "They are all functional",
+   "They never change",
+   "No requirement contradicts another"
+  ],
+  "answerIndex": 3,
+  "explanation": "Consistency checks for internal contradictions."
+ },
+ {
+  "text": "Facts expressed in quantitative form are called:",
+  "options": [
+   "Data",
+   "Opinions",
+   "Prototypes",
+   "Use cases"
+  ],
+  "answerIndex": 0,
+  "explanation": "The success of a project depends heavily on accurate data."
+ },
+ {
+  "text": "Why does an analyst normally use more than one fact finding technique?",
+  "options": [
+   "One technique is always illegal",
+   "Each technique reveals a different kind of truth",
+   "It is required by the SDLC",
+   "To make the project longer"
+  ],
+  "answerIndex": 1,
+  "explanation": "Combining techniques gives a complete picture."
+ },
+ {
+  "text": "A structured interview is characterised by:",
+  "options": [
+   "A free conversation with no plan",
+   "Observation of work",
+   "Fixed questions that make answers easy to compare across respondents",
+   "Reading documents"
+  ],
+  "answerIndex": 2,
+  "explanation": "Structured interviews are formal and comparable."
+ },
+ {
+  "text": "An unstructured interview is useful because:",
+  "options": [
+   "Answers are easy to tabulate",
+   "It needs no preparation at all",
+   "Topics are explored in depth and unexpected information emerges",
+   "It replaces observation"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is closer to a guided conversation."
+ },
+ {
+  "text": "Skilled analysts usually sequence interviews by:",
+  "options": [
+   "Beginning structured and never changing",
+   "Beginning unstructured to discover, finishing structured to confirm",
+   "Using only unstructured interviews",
+   "Avoiding interviews entirely"
+  ],
+  "answerIndex": 1,
+  "explanation": "This discovers what to ask, then quantifies it."
+ },
+ {
+  "text": "Interviewing a cashier during the fees deadline week is poor practice because:",
+  "options": [
+   "The time does not suit the respondent and will produce nothing useful",
+   "Cashiers are not stakeholders",
+   "Interviews are illegal then",
+   "Fees data is secret"
+  ],
+  "answerIndex": 0,
+  "explanation": "Choose a time that suits the respondent."
+ },
+ {
+  "text": "After an interview, good practice is to:",
+  "options": [
+   "Destroy the notes",
+   "Send a written summary back to the interviewee for confirmation",
+   "Start coding immediately",
+   "Publish the answers online"
+  ],
+  "answerIndex": 1,
+  "explanation": "Confirmation catches recording errors."
+ },
+ {
+  "text": "Where are people often most at ease during an interview?",
+  "options": [
+   "In the analyst's office",
+   "In a noisy canteen",
+   "Over a bad phone line",
+   "In their own workplace"
+  ],
+  "answerIndex": 3,
+  "explanation": "A comfortable, low distraction setting helps."
+ },
+ {
+  "text": "Which is a strength of interviews?",
+  "options": [
+   "No time required",
+   "Immediate clarification of ambiguity",
+   "No risk of bias",
+   "Reaches thousands at once"
+  ],
+  "answerIndex": 1,
+  "explanation": "Questions can be clarified on the spot."
+ },
+ {
+  "text": "Interviews are best used when:",
+  "options": [
+   "Opinions are needed from thousands of people",
+   "Only historical numbers are needed",
+   "No people are available",
+   "Detailed, personalised insight is needed from key stakeholders"
+  ],
+  "answerIndex": 3,
+  "explanation": "Interviews give depth from experts."
+ },
+ {
+  "text": "Which is a limitation of observation?",
+  "options": [
+   "It is always biased by the interviewer's questions",
+   "It cannot capture intentions or reasoning",
+   "It reaches only remote users",
+   "It is the cheapest technique"
+  ],
+  "answerIndex": 1,
+  "explanation": "Observation is limited to observable actions."
+ },
+ {
+  "text": "Watching warehouse staff during order processing to find manual tasks that could be automated is an example of:",
+  "options": [
+   "Questionnaire",
+   "Sampling",
+   "Observation",
+   "JAD"
+  ],
+  "answerIndex": 2,
+  "explanation": "The analyst watches real work in its environment."
+ },
+ {
+  "text": "Document review may include:",
+  "options": [
+   "Reports, forms, memoranda, policy statements and organisational charts",
+   "Only source code",
+   "Only interviews",
+   "Only questionnaires"
+  ],
+  "answerIndex": 0,
+  "explanation": "These are written materials about the organisation."
+ },
+ {
+  "text": "Record review extends document review to:",
+  "options": [
+   "Private diaries of staff",
+   "Developers' chat logs only",
+   "Published sources such as newspapers, journals and industry documents",
+   "Hardware invoices only"
+  ],
+  "answerIndex": 2,
+  "explanation": "It provides background about the organisation's environment."
+ },
+ {
+  "text": "Document review is often best used:",
+  "options": [
+   "Only after deployment",
+   "As a preparatory step before interviews and observation",
+   "Instead of every other technique",
+   "Only for small systems"
+  ],
+  "answerIndex": 1,
+  "explanation": "It provides history and context before meeting people."
+ },
+ {
+  "text": "Which is a strength of document review?",
+  "options": [
+   "It captures undocumented practice",
+   "It is always up to date",
+   "It needs no interpretation",
+   "It allows cross checking of what stakeholders have said"
+  ],
+  "answerIndex": 3,
+  "explanation": "Objective records can confirm or contradict what people say."
+ },
+ {
+  "text": "Questionnaires are described as:",
+  "options": [
+   "The cheapest fact finding source available",
+   "The most expensive technique",
+   "The only technique allowing follow up questions",
+   "Only for face to face use"
+  ],
+  "answerIndex": 0,
+  "explanation": "They reach many scattered people at low cost."
+ },
+ {
+  "text": "A key weakness of questionnaires is that:",
+  "options": [
+   "They reach too few people",
+   "They are too expensive",
+   "They require observation",
+   "The analyst cannot ask a follow up question when an answer is surprising"
+  ],
+  "answerIndex": 3,
+  "explanation": "Responses may be unclear and cannot be probed."
+ },
+ {
+  "text": "Response rates to questionnaires fall sharply after about:",
+  "options": [
+   "Three questions",
+   "Fifty questions",
+   "Fifteen questions",
+   "One hundred questions"
+  ],
+  "answerIndex": 2,
+  "explanation": "Keep questionnaires short."
+ },
+ {
+  "text": "\"Is the portal fast and easy to use?\" is a poor question because:",
+  "options": [
+   "It is too short",
+   "It is open ended",
+   "It names a product",
+   "It asks two things at once"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ask one thing per question."
+ },
+ {
+  "text": "\"How frustrating is the current queue?\" is a poor question because:",
+  "options": [
+   "It asks about two things",
+   "It is too technical",
+   "It is a leading question that assumes the answer",
+   "It is closed"
+  ],
+  "answerIndex": 2,
+  "explanation": "Avoid leading questions."
+ },
+ {
+  "text": "Before distributing a questionnaire widely, you should:",
+  "options": [
+   "Pilot it on about five people first",
+   "Send it straight to everyone",
+   "Remove all open questions",
+   "Make it longer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Piloting always reveals at least one misread question."
+ },
+ {
+  "text": "Mixing closed and open questions in a questionnaire gives you:",
+  "options": [
+   "Only numbers",
+   "Only opinions",
+   "No useful data",
+   "Numbers from closed questions and explanations from open ones"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both kinds of information are valuable."
+ },
+ {
+  "text": "The fruit tasting illustration explains which technique?",
+  "options": [
+   "Observation",
+   "JAD",
+   "Sampling",
+   "Prototyping"
+  ],
+  "answerIndex": 2,
+  "explanation": "You taste a piece to judge the whole fruit."
+ },
+ {
+  "text": "Examining two hundred randomly selected forms out of forty thousand to estimate the error rate is:",
+  "options": [
+   "Sampling records",
+   "A JAD session",
+   "An unstructured interview",
+   "A walkthrough"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sampling applies to records as well as people."
+ },
+ {
+  "text": "The essential discipline of sampling is that:",
+  "options": [
+   "The sample must be as small as possible",
+   "The sample must come from complaints only",
+   "The sample must be chosen without bias",
+   "The sample must include everyone"
+  ],
+  "answerIndex": 2,
+  "explanation": "A biased sample gives a confidently wrong conclusion."
+ },
+ {
+  "text": "Triangulation means:",
+  "options": [
+   "Drawing triangles on a DFD",
+   "Comparing findings from three or more independent techniques",
+   "Interviewing three managers",
+   "Testing three times"
+  ],
+  "answerIndex": 1,
+  "explanation": "Agreement confirms a fact; disagreement exposes a problem."
+ },
+ {
+  "text": "Interviews tell you what people say they do, while observation tells you:",
+  "options": [
+   "What the records claim happened",
+   "What they will do in future",
+   "What they actually do",
+   "What managers want"
+  ],
+  "answerIndex": 2,
+  "explanation": "Documents tell you what records claim happened."
+ },
+ {
+  "text": "In the student portal example, which technique revealed navigation errors no staff member had mentioned?",
+  "options": [
+   "Interviews with administrative staff",
+   "Document review of feedback logs",
+   "Observation of students using the portal",
+   "A JAD session"
+  ],
+  "answerIndex": 2,
+  "explanation": "Watching users exposed the interface problem."
+ },
+ {
+  "text": "In the student portal example, slow loading during peak registration was found through:",
+  "options": [
+   "Observation",
+   "Interviews",
+   "Sampling",
+   "Document review of the user feedback logs"
+  ],
+  "answerIndex": 3,
+  "explanation": "The logs held repeated complaints."
+ },
+ {
+  "text": "In the library system example, the prototype revealed:",
+  "options": [
+   "That the search was unnecessary",
+   "A need for professors to reserve books for extended periods",
+   "That no system was needed",
+   "A database vendor choice"
+  ],
+  "answerIndex": 1,
+  "explanation": "A need nobody had written down surfaced through the prototype."
+ },
+ {
+  "text": "Which is a benefit of prototyping listed in the chapter?",
+  "options": [
+   "Guaranteed lower cost",
+   "No need for requirements",
+   "Improved stakeholder engagement and sense of ownership",
+   "No need for testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Active participation gives users ownership."
+ },
+ {
+  "text": "JAD stands for:",
+  "options": [
+   "Joint Application Development",
+   "Java Application Design",
+   "Joint Analysis Document",
+   "Just Another Database"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a facilitated stakeholder workshop."
+ },
+ {
+  "text": "How does JAD reduce scope creep?",
+  "options": [
+   "By removing users from the project",
+   "A jointly agreed set of requirements makes later additions harder to slip in unnoticed",
+   "By coding faster",
+   "By skipping documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Agreement in the room creates a clear baseline."
+ },
+ {
+  "text": "In the hospital appointment JAD example, what need was identified?",
+  "options": [
+   "An integrated calendar showing doctor availability alongside appointment slots",
+   "A new payroll module",
+   "A mobile game",
+   "A printing service"
+  ],
+  "answerIndex": 0,
+  "explanation": "Multiple perspectives in one room produced it."
+ },
+ {
+  "text": "The main output of a JAD session is:",
+  "options": [
+   "A clickable prototype",
+   "Production code",
+   "A hardware order",
+   "An agreed and signed set of requirements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Prototyping's main output is a refined, validated design."
+ },
+ {
+  "text": "JAD is the better choice when:",
+  "options": [
+   "Only one user exists",
+   "Diverse stakeholder input is needed quickly and conflicts must be settled",
+   "Only interface details need checking",
+   "No decisions are required"
+  ],
+  "answerIndex": 1,
+  "explanation": "JAD settles conflicting requirements between departments."
+ },
+ {
+  "text": "A weakness of JAD sessions is that they:",
+  "options": [
+   "Exclude stakeholders",
+   "Never produce agreement",
+   "Are slower than interviews with everyone",
+   "Are expensive to convene and need skilled facilitation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bringing many people together is costly."
+ },
+ {
+  "text": "How many feasibility types does the chapter describe?",
+  "options": [
+   "Eight",
+   "Three",
+   "Five",
+   "Ten"
+  ],
+  "answerIndex": 0,
+  "explanation": "Technical, operational, economic, schedule, legal, cultural, political, and environmental and social."
+ },
+ {
+  "text": "Checking whether satellite tracking devices can integrate with existing fleet software is:",
+  "options": [
+   "Political feasibility",
+   "Legal feasibility",
+   "Technical feasibility",
+   "Cultural feasibility"
+  ],
+  "answerIndex": 2,
+  "explanation": "It concerns compatibility with existing infrastructure."
+ },
+ {
+  "text": "Surveying vendors to see if they will switch from cash to digital payments is:",
+  "options": [
+   "Technical feasibility",
+   "Schedule feasibility",
+   "Operational feasibility",
+   "Environmental feasibility"
+  ],
+  "answerIndex": 2,
+  "explanation": "It tests whether users will adopt the system."
+ },
+ {
+  "text": "Comparing the cost of building in house against buying existing software is part of:",
+  "options": [
+   "Legal feasibility",
+   "Economic feasibility",
+   "Cultural feasibility",
+   "Political feasibility"
+  ],
+  "answerIndex": 1,
+  "explanation": "Economic feasibility compares costs and benefits."
+ },
+ {
+  "text": "Considering contractor availability and installation time for a campus network is:",
+  "options": [
+   "Technical feasibility",
+   "Schedule feasibility",
+   "Legal feasibility",
+   "Social feasibility"
+  ],
+  "answerIndex": 1,
+  "explanation": "Schedule feasibility tests whether the timeline is realistic."
+ },
+ {
+  "text": "An e learning platform in a community with limited digital literacy may face:",
+  "options": [
+   "Legal feasibility problems",
+   "Schedule feasibility problems",
+   "Cultural feasibility problems",
+   "Environmental feasibility problems"
+  ],
+  "answerIndex": 2,
+  "explanation": "Cultural fit may require extra user education."
+ },
+ {
+  "text": "A system that shifts control of information from one department to another will meet resistance. This is:",
+  "options": [
+   "Technical feasibility",
+   "Political feasibility",
+   "Economic feasibility",
+   "Schedule feasibility"
+  ],
+  "answerIndex": 1,
+  "explanation": "Internal politics matter as much as external approval."
+ },
+ {
+  "text": "Assessing a data centre's energy consumption and cooling is:",
+  "options": [
+   "Cultural feasibility",
+   "Legal feasibility",
+   "Environmental feasibility",
+   "Operational feasibility"
+  ],
+  "answerIndex": 2,
+  "explanation": "It examines environmental footprint."
+ },
+ {
+  "text": "The central question of political feasibility is:",
+  "options": [
+   "Who supports it, who resists it, and who decides?",
+   "Can we build it with available technology?",
+   "Do benefits outweigh costs?",
+   "Can we finish in time?"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stakeholder power analysis is typical evidence."
+ },
+ {
+  "text": "Downtime during transition and staff resistance are examples of:",
+  "options": [
+   "Tangible benefits",
+   "Tangible costs",
+   "Intangible benefits",
+   "Intangible costs"
+  ],
+  "answerIndex": 3,
+  "explanation": "They are real but hard to price."
+ },
+ {
+  "text": "Hardware, software licences, labour and training are:",
+  "options": [
+   "Tangible costs",
+   "Intangible costs",
+   "Intangible benefits",
+   "Constraints"
+  ],
+  "answerIndex": 0,
+  "explanation": "They can be given a figure."
+ },
+ {
+  "text": "Net benefit is calculated as:",
+  "options": [
+   "Initial cost minus maintenance",
+   "Benefits in year one only",
+   "Total cost plus total benefit",
+   "Total benefit minus total cost over an agreed time horizon"
+  ],
+  "answerIndex": 3,
+  "explanation": "Usually over three to five years."
+ },
+ {
+  "text": "In the worked example, what is the five year net benefit of the off the shelf option?",
+  "options": [
+   "25,000",
+   "0",
+   "50,000",
+   "100,000"
+  ],
+  "answerIndex": 1,
+  "explanation": "Benefit 100,000 minus cost 100,000."
+ },
+ {
+  "text": "In the worked example, what is the five year net benefit of the custom built option?",
+  "options": [
+   "0",
+   "50,000",
+   "150,000",
+   "25,000"
+  ],
+  "answerIndex": 3,
+  "explanation": "Benefit 150,000 minus cost 125,000."
+ },
+ {
+  "text": "In the worked example, the total five year cost of the custom option is:",
+  "options": [
+   "100,000",
+   "125,000",
+   "150,000",
+   "105,000"
+  ],
+  "answerIndex": 1,
+  "explanation": "100,000 plus 5,000 times 5."
+ },
+ {
+  "text": "Using the local example, Option A costs 4,000,000 plus 800,000 a year and saves 1,500,000 a year. Its five year net benefit is:",
+  "options": [
+   "3,500,000 shillings",
+   "7,500,000 shillings",
+   "-500,000 shillings",
+   "0 shillings"
+  ],
+  "answerIndex": 2,
+  "explanation": "Benefit 7,500,000 minus cost 8,000,000."
+ },
+ {
+  "text": "Using the local example, Option B costs 9,000,000 plus 400,000 a year and saves 2,800,000 a year. Its five year net benefit is:",
+  "options": [
+   "14,000,000 shillings",
+   "-1,000,000 shillings",
+   "3,000,000 shillings",
+   "5,000,000 shillings"
+  ],
+  "answerIndex": 2,
+  "explanation": "Benefit 14,000,000 minus cost 11,000,000."
+ },
+ {
+  "text": "In the structured walkthrough, what goes wrong if the preparation step is skipped?",
+  "options": [
+   "Reviewers read the document for the first time in the meeting",
+   "The system is deployed early",
+   "The budget doubles",
+   "Nothing at all"
+  ],
+  "answerIndex": 0,
+  "explanation": "The session becomes a reading exercise."
+ },
+ {
+  "text": "The walkthrough step that confirms every concern was actually addressed is:",
+  "options": [
+   "Preparation",
+   "Follow up",
+   "Presentation",
+   "Discussion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Without it, corrections are assumed rather than verified."
+ },
+ {
+  "text": "Why should the group not solve problems in the walkthrough room?",
+  "options": [
+   "Problems should never be solved",
+   "Solving takes far longer than noting and would consume the session",
+   "Only the client may solve them",
+   "It is against the law"
+  ],
+  "answerIndex": 1,
+  "explanation": "Find problems, record them, solve them later."
+ },
+ {
+  "text": "A walkthrough that finds no problems has most likely:",
+  "options": [
+   "Proven the document perfect",
+   "Saved the project money",
+   "Failed to do its job",
+   "Replaced testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Almost every real document has issues."
+ },
+ {
+  "text": "Giving every requirement a unique identifier supports which best practice?",
+  "options": [
+   "Visual aids",
+   "Version control",
+   "Standardised templates",
+   "Traceability"
+  ],
+  "answerIndex": 3,
+  "explanation": "Identifiers let requirements be tracked through the life cycle."
+ },
+ {
+  "text": "The Software Requirements Specification is an example of:",
+  "options": [
+   "A standardised template",
+   "A prototype",
+   "A test case",
+   "A feasibility type"
+  ],
+  "answerIndex": 0,
+  "explanation": "Templates keep consistency and prevent omissions."
+ },
+ {
+  "text": "In Table 3.8, \"The portal shall comply with the data security policy of the institution\" is classified as:",
+  "options": [
+   "A functional requirement",
+   "A non functional requirement",
+   "A constraint",
+   "A use case"
+  ],
+  "answerIndex": 2,
+  "explanation": "A constraint is a restriction the design must respect."
+ },
+ {
+  "text": "Traceability answers which two questions asked on every project?",
+  "options": [
+   "Who wrote the code, and when?",
+   "What does it cost, and who pays?",
+   "Which server, and which language?",
+   "Why does this feature exist, and have we delivered what we promised?"
+  ],
+  "answerIndex": 3,
+  "explanation": "Without traceability nobody is sure."
+ }
+]

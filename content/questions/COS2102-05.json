@@ -1,0 +1,1157 @@
+[
+ {
+  "text": "A designer says the system will store fees in a MySQL table with an index on student number. This is:",
+  "options": [
+   "Logical design",
+   "A requirement",
+   "A baseline",
+   "Physical design"
+  ],
+  "answerIndex": 3,
+  "explanation": "Naming the product, table and index is physical implementation detail."
+ },
+ {
+  "text": "What is the primary goal of user centred design?",
+  "options": [
+   "To focus solely on system functionality",
+   "To create complex interfaces",
+   "To prioritise user needs, preferences and limitations",
+   "To reduce testing time"
+  ],
+  "answerIndex": 2,
+  "explanation": "UCD keeps users at the centre throughout design."
+ },
+ {
+  "text": "Which principle is NOT part of user centred design?",
+  "options": [
+   "Scalability",
+   "Accessibility",
+   "Usability",
+   "User feedback"
+  ],
+  "answerIndex": 0,
+  "explanation": "The five UCD principles are focus on users, usability, accessibility, user feedback and context awareness."
+ },
+ {
+  "text": "A registration system is designed and tested only on campus fibre. Students on phones during a power cut cannot use it. Which UCD principle was ignored?",
+  "options": [
+   "Usability",
+   "Accessibility",
+   "Context awareness",
+   "User feedback"
+  ],
+  "answerIndex": 2,
+  "explanation": "Design for the conditions users are actually in."
+ },
+ {
+  "text": "What is the main benefit of modular design?",
+  "options": [
+   "Increased redundancy",
+   "Easier maintenance and scalability",
+   "Reduced need for user feedback",
+   "Higher complexity"
+  ],
+  "answerIndex": 1,
+  "explanation": "Modules can be updated and extended independently."
+ },
+ {
+  "text": "In modular design, what does high cohesion mean?",
+  "options": [
+   "A module performs many unrelated tasks",
+   "A module depends heavily on others",
+   "A module performs focused and related tasks",
+   "A module has no defined purpose"
+  ],
+  "answerIndex": 2,
+  "explanation": "A highly cohesive module does one clear job."
+ },
+ {
+  "text": "A team changes the payment module and four other modules stop working. The design suffers from:",
+  "options": [
+   "High cohesion",
+   "Over normalisation",
+   "High coupling",
+   "Too many baselines"
+  ],
+  "answerIndex": 2,
+  "explanation": "Low coupling lets a module change without breaking others."
+ },
+ {
+  "text": "Which of the following is an example of a modular system?",
+  "options": [
+   "One monolithic codebase",
+   "A registration system with separate enrolment, payment and records modules",
+   "A spreadsheet with no separate functions",
+   "A static website"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each module can be updated independently."
+ },
+ {
+  "text": "What is the purpose of normalisation in database design?",
+  "options": [
+   "To denormalise tables for read performance",
+   "To design data dictionaries",
+   "To eliminate redundant data and ensure integrity",
+   "To increase redundancy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Normalisation reduces redundancy and protects integrity."
+ },
+ {
+  "text": "A table stores a student name once for every course they take. This violates:",
+  "options": [
+   "First normal form",
+   "Third normal form",
+   "No normal form",
+   "Second normal form"
+  ],
+  "answerIndex": 3,
+  "explanation": "The name depends only on part of the key (student), a partial dependency."
+ },
+ {
+  "text": "A course table also stores the department name, which depends on the department rather than the course. This is:",
+  "options": [
+   "A transitive dependency",
+   "An atomic value problem",
+   "A partial dependency",
+   "Correct design"
+  ],
+  "answerIndex": 0,
+  "explanation": "A non key attribute depends on another non key attribute."
+ },
+ {
+  "text": "What is achieved at third normal form?",
+  "options": [
+   "Both: non key attributes depend only on the key and transitive dependencies are removed",
+   "Only that duplicate columns are removed",
+   "Only that values are atomic",
+   "Redundancy is deliberately added"
+  ],
+  "answerIndex": 0,
+  "explanation": "3NF removes transitive dependencies so attributes relate only to the key."
+ },
+ {
+  "text": "Which of the following is NOT part of a data dictionary?",
+  "options": [
+   "Table names",
+   "System runtime logs",
+   "Field names",
+   "Data types"
+  ],
+  "answerIndex": 1,
+  "explanation": "A data dictionary holds metadata, not logs."
+ },
+ {
+  "text": "A form lets users type a course code as free text and forty percent of entries are wrong. The best fix is:",
+  "options": [
+   "Replacing free text with a searchable list of valid codes",
+   "A longer error message",
+   "Training every student",
+   "Removing the field"
+  ],
+  "answerIndex": 0,
+  "explanation": "Use selection controls wherever a value can be chosen from a list."
+ },
+ {
+  "text": "Which principle ensures interfaces adapt to different screen sizes and devices?",
+  "options": [
+   "Consistency",
+   "Feedback",
+   "Accessibility",
+   "Responsiveness"
+  ],
+  "answerIndex": 3,
+  "explanation": "Responsiveness adapts layouts to devices."
+ },
+ {
+  "text": "A key characteristic of a well designed output is:",
+  "options": [
+   "Complex data formats",
+   "Static unchangeable reports",
+   "Minimal customisation",
+   "Real time updates and actionable insights"
+  ],
+  "answerIndex": 3,
+  "explanation": "Good outputs present meaning and next steps."
+ },
+ {
+  "text": "Which tool is commonly used for creating user interface prototypes?",
+  "options": [
+   "Figma",
+   "MySQL",
+   "Python",
+   "A spreadsheet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Figma, Adobe XD and Sketch are wireframing tools."
+ },
+ {
+  "text": "A user deletes a record by mistake and cannot get it back. Which principle failed?",
+  "options": [
+   "Error recovery",
+   "Simplicity",
+   "Consistency",
+   "Engagement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users should be able to undo or correct mistakes."
+ },
+ {
+  "text": "A structure chart is used to show:",
+  "options": [
+   "The code inside each module",
+   "The high level architecture and which module calls which",
+   "The database schema",
+   "The project schedule"
+  ],
+  "answerIndex": 1,
+  "explanation": "It shows modules and their relationships, not internals."
+ },
+ {
+  "text": "Which artefact would you use to show that transactions are input, validated, sorted and then used to update a master file?",
+  "options": [
+   "A structure chart",
+   "A system flowchart",
+   "A data dictionary",
+   "An entity relationship diagram"
+  ],
+  "answerIndex": 1,
+  "explanation": "System flowcharts show the flow of data through a system."
+ },
+ {
+  "text": "Analysis asks what the system must do. Design answers:",
+  "options": [
+   "Who will pay for it",
+   "When it will be retired",
+   "How it will do it",
+   "Whether it is legal"
+  ],
+  "answerIndex": 2,
+  "explanation": "Design turns requirements into a buildable blueprint."
+ },
+ {
+  "text": "Systems design is the process of defining:",
+  "options": [
+   "Only the budget",
+   "Only the test plan",
+   "Architecture, components, modules, interfaces and data",
+   "Only the marketing strategy"
+  ],
+  "answerIndex": 2,
+  "explanation": "These are defined so the system satisfies requirements."
+ },
+ {
+  "text": "Which approach has become the most widely used for systems design?",
+  "options": [
+   "Punch card design",
+   "Unstructured coding",
+   "Object oriented methods using the Unified Modelling Language",
+   "Spreadsheet macros"
+  ],
+  "answerIndex": 2,
+  "explanation": "UML based object oriented methods dominate."
+ },
+ {
+  "text": "Logical design is:",
+  "options": [
+   "The layout of the motherboard",
+   "The choice of database vendor",
+   "An abstract representation of data flows, inputs and outputs",
+   "The physical server room"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is usually produced through modelling."
+ },
+ {
+  "text": "Which tools belong to logical design?",
+  "options": [
+   "Server racks and cables",
+   "Compilers and linkers",
+   "Printers and scanners",
+   "Data flow diagrams, entity life histories and entity relationship diagrams"
+  ],
+  "answerIndex": 3,
+  "explanation": "These are modelling tools."
+ },
+ {
+  "text": "Physical design in this chapter refers to:",
+  "options": [
+   "The tangible hardware components",
+   "The colour of the building",
+   "How data is entered, verified, processed and displayed",
+   "The project budget"
+  ],
+  "answerIndex": 2,
+  "explanation": "It does not mean the hardware itself."
+ },
+ {
+  "text": "In the PC analogy, physical design concerns:",
+  "options": [
+   "The layout of the motherboard",
+   "The brand of the hard drive",
+   "The graphics card circuitry",
+   "Input via keyboard, processing in the processor, output to monitor or printer"
+  ],
+  "answerIndex": 3,
+  "explanation": "It concerns input, processing and output processes."
+ },
+ {
+  "text": "A baseline is:",
+  "options": [
+   "The first line of code",
+   "A server",
+   "A test case",
+   "A formally approved version of the design used as a reference point for later changes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Once agreed, changes must be requested and approved."
+ },
+ {
+  "text": "How many baselines are described in the SDLC?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "answerIndex": 2,
+  "explanation": "Functional, allocated, product and updated product."
+ },
+ {
+  "text": "The functional baseline is established after:",
+  "options": [
+   "The preliminary design phase",
+   "The detailed design phase",
+   "The conceptual design phase",
+   "The production phase"
+  ],
+  "answerIndex": 2,
+  "explanation": "It fixes what the system must do functionally."
+ },
+ {
+  "text": "The allocated baseline fixes:",
+  "options": [
+   "What the system must do",
+   "The product as built",
+   "How functions are allocated to modules and components",
+   "The product after construction changes"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is set after preliminary design."
+ },
+ {
+  "text": "The product baseline is established after:",
+  "options": [
+   "Conceptual design",
+   "Preliminary design",
+   "Detailed design and development",
+   "Retirement"
+  ],
+  "answerIndex": 2,
+  "explanation": "It fixes the design of the actual product as built."
+ },
+ {
+  "text": "The updated product baseline reflects:",
+  "options": [
+   "The original idea",
+   "The first prototype",
+   "The product as it exists after construction changes",
+   "The budget plan"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is set after production and construction."
+ },
+ {
+  "text": "Without baselines, what happens to a design?",
+  "options": [
+   "It becomes perfect",
+   "It drifts continuously and nobody knows which version is being built",
+   "It is deployed faster",
+   "Testing becomes unnecessary"
+  ],
+  "answerIndex": 1,
+  "explanation": "Baselines control change."
+ },
+ {
+  "text": "Each baseline is treated as:",
+  "options": [
+   "A risk",
+   "A defect",
+   "A milestone",
+   "A persona"
+  ],
+  "answerIndex": 2,
+  "explanation": "They mark formal approval points."
+ },
+ {
+  "text": "The UCD principle \"usability\" requires that the system is:",
+  "options": [
+   "Built with the newest technology",
+   "Easy to learn, navigate and operate efficiently",
+   "As feature rich as possible",
+   "Only used by experts"
+  ],
+  "answerIndex": 1,
+  "explanation": "Usability is about ease and efficiency."
+ },
+ {
+  "text": "The UCD principle \"accessibility\" means:",
+  "options": [
+   "Accommodating users with diverse abilities from the start",
+   "Making the system free of charge",
+   "Allowing admins full access",
+   "Hosting on the internet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Inclusivity is built in, not added later."
+ },
+ {
+  "text": "The UCD principle \"user feedback\" means:",
+  "options": [
+   "Users only see the final product",
+   "Developers decide everything",
+   "Feedback is collected after retirement",
+   "Users are involved during design iterations and testing"
+  ],
+  "answerIndex": 3,
+  "explanation": "The design is refined continuously."
+ },
+ {
+  "text": "The UCD principle \"focus on users\" requires:",
+  "options": [
+   "Focusing on the newest hardware",
+   "Thorough understanding of user goals, tasks and behaviours",
+   "Focusing on management reports only",
+   "Ignoring user limitations"
+  ],
+  "answerIndex": 1,
+  "explanation": "Design starts from the user."
+ },
+ {
+  "text": "What is the first step of the UCD process?",
+  "options": [
+   "Write the code",
+   "Deploy the system",
+   "Conduct user research through interviews, surveys and focus groups",
+   "Create the data dictionary"
+  ],
+  "answerIndex": 2,
+  "explanation": "Research identifies user needs."
+ },
+ {
+  "text": "In UCD, personas are used to:",
+  "options": [
+   "Replace real users entirely",
+   "Store passwords",
+   "Schedule tasks",
+   "Represent different types of user and keep design grounded"
+  ],
+  "answerIndex": 3,
+  "explanation": "A persona is a described character for one user type."
+ },
+ {
+  "text": "Low fidelity and high fidelity prototypes are produced in which UCD step?",
+  "options": [
+   "The first step",
+   "After deployment",
+   "The third step, after research and personas",
+   "They are never produced"
+  ],
+  "answerIndex": 2,
+  "explanation": "Prototypes and wireframes are built from user input."
+ },
+ {
+  "text": "The final UCD step is to:",
+  "options": [
+   "Iterate and refine the design in line with feedback",
+   "Freeze the design forever",
+   "Delete the prototypes",
+   "Stop involving users"
+  ],
+  "answerIndex": 0,
+  "explanation": "The UCD cycle repeats."
+ },
+ {
+  "text": "A wireframe is:",
+  "options": [
+   "A low detail layout of a screen used to agree structure before visual design",
+   "A network cable",
+   "A database table",
+   "A test report"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wireframes focus on structure, not polish."
+ },
+ {
+  "text": "For a mobile banking app, UCD requires:",
+  "options": [
+   "Quick, secure access through a friendly interface with biometric authentication",
+   "Long forms with many fields",
+   "Desktop only access",
+   "No security"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users need fast secure access to balances and payments."
+ },
+ {
+  "text": "For a healthcare patient portal, UCD matters because:",
+  "options": [
+   "Delay in a clinic has direct consequences",
+   "Patients never use computers",
+   "Records are rarely retrieved",
+   "Speed is unimportant"
+  ],
+  "answerIndex": 0,
+  "explanation": "Providers must retrieve records efficiently."
+ },
+ {
+  "text": "Modular design means:",
+  "options": [
+   "Writing the whole system in one file",
+   "Breaking a system into smaller, self contained units each handling one area of function",
+   "Removing all interfaces",
+   "Using only one programmer"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each module handles one specific area."
+ },
+ {
+  "text": "Which is one of the four benefits of modular design?",
+  "options": [
+   "Increased coupling",
+   "Higher redundancy",
+   "Reusability",
+   "Longer schedules"
+  ],
+  "answerIndex": 2,
+  "explanation": "Modules can be reused in other projects."
+ },
+ {
+  "text": "\"Maintainability\" in modular design means:",
+  "options": [
+   "Modules must never change",
+   "Errors and updates can be confined to one module",
+   "All modules change together",
+   "The system needs no maintenance"
+  ],
+  "answerIndex": 1,
+  "explanation": "Changes don't risk breaking the whole system."
+ },
+ {
+  "text": "How does modular design shorten the schedule?",
+  "options": [
+   "Different teams can work on different modules at the same time",
+   "By removing testing",
+   "By using fewer modules",
+   "By skipping design"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is parallel development."
+ },
+ {
+  "text": "\"Scalability\" in modular design means:",
+  "options": [
+   "The system can only shrink",
+   "The system runs on one machine only",
+   "New features can be added as independent modules without disturbing existing ones",
+   "Modules are merged together"
+  ],
+  "answerIndex": 2,
+  "explanation": "Growth is achieved by adding modules."
+ },
+ {
+  "text": "Coupling describes:",
+  "options": [
+   "How dependent modules are on one another",
+   "How focused a module is",
+   "How many users a system has",
+   "How data is normalised"
+  ],
+  "answerIndex": 0,
+  "explanation": "Low coupling is the goal."
+ },
+ {
+  "text": "The modular design rule to remember is:",
+  "options": [
+   "High cohesion within modules and low coupling between modules",
+   "Low cohesion and high coupling",
+   "High cohesion and high coupling",
+   "Low cohesion and low coupling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Focused modules that depend little on each other."
+ },
+ {
+  "text": "A module that handles fee payments and also prints exam timetables has:",
+  "options": [
+   "High cohesion",
+   "Low cohesion",
+   "Low coupling",
+   "Perfect normalisation"
+  ],
+  "answerIndex": 1,
+  "explanation": "It does two unrelated jobs."
+ },
+ {
+  "text": "Which is a best practice for modular design?",
+  "options": [
+   "Let boundaries emerge during testing",
+   "Define module boundaries and interfaces clearly before coding starts",
+   "Share all data between all modules freely",
+   "Avoid documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Clear interfaces keep coupling low."
+ },
+ {
+  "text": "Which design pattern is mentioned for modular architectures?",
+  "options": [
+   "Microservices",
+   "Spaghetti code",
+   "Monolithic macros",
+   "Punch cards"
+  ],
+  "answerIndex": 0,
+  "explanation": "Microservices suit some modular architectures."
+ },
+ {
+  "text": "A smart home with separate lighting, heating and security modules that communicate illustrates:",
+  "options": [
+   "Denormalisation",
+   "A data dictionary",
+   "A baseline",
+   "Modular design"
+  ],
+  "answerIndex": 3,
+  "explanation": "Modules function separately but give one coherent experience."
+ },
+ {
+  "text": "A structure chart works in a similar way to:",
+  "options": [
+   "An organisation chart",
+   "A Gantt chart",
+   "A pie chart",
+   "A bar code"
+  ],
+  "answerIndex": 0,
+  "explanation": "Boxes are modules and lines show connection or ownership."
+ },
+ {
+  "text": "Recursively breaking a large problem into parts small enough to understand is called:",
+  "options": [
+   "Normalisation",
+   "Denormalisation",
+   "Triangulation",
+   "Top down design or functional decomposition"
+  ],
+  "answerIndex": 3,
+  "explanation": "Structure charts support this divide and conquer approach."
+ },
+ {
+  "text": "A programmer uses a structure chart the way an architect uses:",
+  "options": [
+   "A hammer",
+   "A calculator",
+   "A budget",
+   "A blueprint"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is the master plan during construction."
+ },
+ {
+  "text": "What does a structure chart NOT show?",
+  "options": [
+   "What is inside a module",
+   "The modules of a system",
+   "Which module calls which",
+   "Information transfers between modules"
+  ],
+  "answerIndex": 0,
+  "explanation": "Internal detail is shown with pseudocode or structured English."
+ },
+ {
+  "text": "For the internal detail of a module you would use:",
+  "options": [
+   "Pseudocode or structured English",
+   "A structure chart",
+   "A Gantt chart",
+   "A risk register"
+  ],
+  "answerIndex": 0,
+  "explanation": "Structure charts stay at the high level."
+ },
+ {
+  "text": "A system flowchart uses directed lines to show:",
+  "options": [
+   "The project budget",
+   "The direction in which data moves",
+   "Module ownership",
+   "The critical path"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arrows show the flow of data."
+ },
+ {
+  "text": "In the system flowchart example, the dotted line shows that:",
+  "options": [
+   "The process has failed",
+   "A module is optional",
+   "The updated master file becomes the input for the next update",
+   "Data is deleted"
+  ],
+  "answerIndex": 2,
+  "explanation": "The cycle repeats with the new master file."
+ },
+ {
+  "text": "Flowcharts in general are used for:",
+  "options": [
+   "Calculating expected time",
+   "Recording risks",
+   "Storing data",
+   "Analysing, designing, documenting and managing a process or program"
+  ],
+  "answerIndex": 3,
+  "explanation": "They represent an algorithm or process."
+ },
+ {
+  "text": "What are the four steps of database design in order?",
+  "options": [
+   "Physical, logical, conceptual, requirement",
+   "Requirement analysis, conceptual design, logical design, physical design",
+   "Coding, testing, deploying, maintaining",
+   "Planning, risk, engineering, evaluation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each step builds on the previous."
+ },
+ {
+  "text": "In which database design step is the entity relationship diagram created?",
+  "options": [
+   "Requirement analysis",
+   "Logical design",
+   "Conceptual design",
+   "Physical design"
+  ],
+  "answerIndex": 2,
+  "explanation": "Conceptual design defines entities, attributes and relationships."
+ },
+ {
+  "text": "In which database design step is normalisation applied?",
+  "options": [
+   "Conceptual design",
+   "Physical design",
+   "Logical design",
+   "Requirement analysis"
+  ],
+  "answerIndex": 2,
+  "explanation": "Logical design optimises the structure."
+ },
+ {
+  "text": "Specifying tables, indexes and constraints in the DBMS happens in:",
+  "options": [
+   "Conceptual design",
+   "Physical design",
+   "Requirement analysis",
+   "Logical design"
+  ],
+  "answerIndex": 1,
+  "explanation": "Physical design implements the schema."
+ },
+ {
+  "text": "First normal form requires that:",
+  "options": [
+   "Every field contains an atomic value and duplicate columns are removed",
+   "Every attribute depends on the whole key",
+   "Transitive dependencies are removed",
+   "Redundancy is added for speed"
+  ],
+  "answerIndex": 0,
+  "explanation": "Atomic means one value and one value only."
+ },
+ {
+  "text": "A student record holding \"Maths, Physics, Chemistry\" in a single field violates:",
+  "options": [
+   "First normal form",
+   "Second normal form",
+   "Third normal form",
+   "No normal form"
+  ],
+  "answerIndex": 0,
+  "explanation": "The field is not atomic."
+ },
+ {
+  "text": "Second normal form requires that:",
+  "options": [
+   "Every non key attribute is fully dependent on the primary key",
+   "Every value is atomic",
+   "No table has a key",
+   "Data is duplicated"
+  ],
+  "answerIndex": 0,
+  "explanation": "It removes partial dependencies."
+ },
+ {
+  "text": "Third normal form requires that:",
+  "options": [
+   "Values are made non atomic",
+   "Primary keys are removed",
+   "Transitive dependencies are removed",
+   "Tables are merged"
+  ],
+  "answerIndex": 2,
+  "explanation": "Every non key attribute relates only to the primary key."
+ },
+ {
+  "text": "In the university normalisation example, adding separate tables for instructors and departments achieves:",
+  "options": [
+   "First normal form",
+   "Second normal form",
+   "Denormalisation",
+   "Third normal form"
+  ],
+  "answerIndex": 3,
+  "explanation": "The department name is no longer repeated in every course row."
+ },
+ {
+  "text": "In the university example, creating separate Students and Courses tables instead of a list of courses in a student record achieves:",
+  "options": [
+   "Second normal form",
+   "Third normal form",
+   "Denormalisation",
+   "First normal form"
+  ],
+  "answerIndex": 3,
+  "explanation": "It removes repeating groups."
+ },
+ {
+  "text": "A transitive dependency exists when:",
+  "options": [
+   "A non key attribute depends on another non key attribute",
+   "A key depends on itself",
+   "Values are atomic",
+   "Two tables share a foreign key"
+  ],
+  "answerIndex": 0,
+  "explanation": "3NF removes such dependencies."
+ },
+ {
+  "text": "Indexing is used to:",
+  "options": [
+   "Remove redundancy",
+   "Encrypt data",
+   "Speed up queries on frequently searched columns",
+   "Replace primary keys"
+  ],
+  "answerIndex": 2,
+  "explanation": "Indexes make lookups faster."
+ },
+ {
+  "text": "Denormalisation is:",
+  "options": [
+   "A mistake that should never be made",
+   "The same as first normal form",
+   "Removing indexes",
+   "Deliberately reintroducing redundancy to improve read performance"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is sometimes chosen for read heavy systems."
+ },
+ {
+  "text": "For very large applications that must scale beyond one machine, designers use:",
+  "options": [
+   "A single spreadsheet",
+   "Paper records",
+   "Distributed database solutions",
+   "Denormalised flat files only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Distributed databases scale horizontally."
+ },
+ {
+  "text": "A data dictionary is:",
+  "options": [
+   "A list of English words",
+   "A backup of the database",
+   "A central repository of metadata defining the structure of data",
+   "A user manual"
+  ],
+  "answerIndex": 2,
+  "explanation": "It ensures everyone describes fields the same way."
+ },
+ {
+  "text": "How many components does the data dictionary have in the chapter?",
+  "options": [
+   "Six",
+   "Three",
+   "Four",
+   "Eight"
+  ],
+  "answerIndex": 0,
+  "explanation": "Table names, field names, data types, constraints, descriptions and relationships."
+ },
+ {
+  "text": "In the healthcare data dictionary, Patient_ID is:",
+  "options": [
+   "A foreign key to Appointments",
+   "A string of 200 characters",
+   "The primary key, not null",
+   "Allowed to be null"
+  ],
+  "answerIndex": 2,
+  "explanation": "It uniquely identifies each patient."
+ },
+ {
+  "text": "In the healthcare data dictionary, Appointment_ID is:",
+  "options": [
+   "A foreign key linking to the Appointments table",
+   "The primary key of Patient_Records",
+   "A date field",
+   "A free text field"
+  ],
+  "answerIndex": 0,
+  "explanation": "It links patients to appointments."
+ },
+ {
+  "text": "Why must the DOB field be \"in the past\"?",
+  "options": [
+   "It is a performance index",
+   "It is a foreign key rule",
+   "It is a constraint protecting data validity",
+   "It is a display preference"
+  ],
+  "answerIndex": 2,
+  "explanation": "Constraints prevent invalid values."
+ },
+ {
+  "text": "The Diagnosis field \"may be null on first visit\" because:",
+  "options": [
+   "It is the primary key",
+   "No diagnosis may have been recorded yet",
+   "It is never used",
+   "It is a foreign key"
+  ],
+  "answerIndex": 1,
+  "explanation": "Constraints reflect real situations."
+ },
+ {
+  "text": "A good data dictionary description should:",
+  "options": [
+   "Be left empty",
+   "Copy the field name exactly",
+   "Contain only the data type",
+   "Explain the purpose of the field, not just repeat its name"
+  ],
+  "answerIndex": 3,
+  "explanation": "Descriptions must add meaning."
+ },
+ {
+  "text": "Validating phone numbers and emails as the user types is an example of:",
+  "options": [
+   "Output customisation",
+   "Denormalisation",
+   "Real time input validation",
+   "A baseline"
+  ],
+  "answerIndex": 2,
+  "explanation": "Errors are caught as they are made."
+ },
+ {
+  "text": "Auto fill and predictive text in forms help by:",
+  "options": [
+   "Slowing data entry",
+   "Preventing users retyping what the system already knows",
+   "Removing validation",
+   "Increasing errors"
+  ],
+  "answerIndex": 1,
+  "explanation": "It reduces effort and mistakes."
+ },
+ {
+  "text": "Highlighting an incorrect field and offering contextual help is an input design practice called:",
+  "options": [
+   "Feedback mechanisms",
+   "Denormalisation",
+   "Coupling",
+   "Version control"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users see exactly what to fix."
+ },
+ {
+  "text": "Designing a form to work on desktop, tablet and smartphone follows the input practice of:",
+  "options": [
+   "Designing layouts for varying devices",
+   "Using free text everywhere",
+   "Hiding labels",
+   "Removing validation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Forms must work across devices."
+ },
+ {
+  "text": "Dashboards with charts and progress indicators are an output design practice that:",
+  "options": [
+   "Hides key measures",
+   "Removes interactivity",
+   "Simplifies complex data visually",
+   "Prevents sharing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Visual displays aid understanding."
+ },
+ {
+  "text": "Allowing users to filter, sort and format reports is an output practice called:",
+  "options": [
+   "Normalisation",
+   "Customisation",
+   "Coupling",
+   "Baselining"
+  ],
+  "answerIndex": 1,
+  "explanation": "Users get the data they need."
+ },
+ {
+  "text": "Presenting outputs as PDF or spreadsheet files supports:",
+  "options": [
+   "Data redundancy",
+   "Lower security",
+   "Portable, shareable formats",
+   "Screen responsiveness"
+  ],
+  "answerIndex": 2,
+  "explanation": "Portable formats can be shared."
+ },
+ {
+  "text": "Outputs that give recommendations, corrections or next steps are described as:",
+  "options": [
+   "Actionable outputs",
+   "Static outputs",
+   "Raw outputs",
+   "Hidden outputs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Output should present meaning, not raw numbers."
+ },
+ {
+  "text": "In the online banking example, which is an output design element?",
+  "options": [
+   "Instant notifications confirming a successful transaction",
+   "Dropdowns to select accounts",
+   "Free text recipient names",
+   "Autofill of billing details"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dropdowns are input design."
+ },
+ {
+  "text": "In the transport booking example, which is an input design element?",
+  "options": [
+   "Printable boarding passes",
+   "SMS confirmations",
+   "Destinations, dates and seating offered as selectable options",
+   "Live route updates"
+  ],
+  "answerIndex": 2,
+  "explanation": "The others are outputs."
+ },
+ {
+  "text": "The UI principle requiring uniform styles, layouts and fonts is:",
+  "options": [
+   "Simplicity",
+   "Engagement",
+   "Consistency",
+   "Feedback"
+  ],
+  "answerIndex": 2,
+  "explanation": "Users don't need to relearn each screen."
+ },
+ {
+  "text": "The UI principle of reducing clutter and using whitespace is:",
+  "options": [
+   "Simplicity",
+   "Consistency",
+   "Responsiveness",
+   "Error recovery"
+  ],
+  "answerIndex": 0,
+  "explanation": "Essential elements are prioritised."
+ },
+ {
+  "text": "A loading indicator after clicking Submit applies which UI principle?",
+  "options": [
+   "Simplicity",
+   "Accessibility",
+   "Consistency",
+   "Feedback"
+  ],
+  "answerIndex": 3,
+  "explanation": "Every action gets an immediate response."
+ },
+ {
+  "text": "Screen reader support, colour contrast and keyboard navigation belong to:",
+  "options": [
+   "Engagement",
+   "Accessibility",
+   "Simplicity",
+   "Responsiveness"
+  ],
+  "answerIndex": 1,
+  "explanation": "These follow accessibility guidelines."
+ },
+ {
+  "text": "Animations and transitions that keep an interface lively without overwhelming users apply:",
+  "options": [
+   "Consistency",
+   "Engagement",
+   "Error recovery",
+   "Simplicity"
+  ],
+  "answerIndex": 1,
+  "explanation": "Engagement keeps the interface alive."
+ },
+ {
+  "text": "Comparing two versions of a design to see which users prefer is:",
+  "options": [
+   "Normalisation",
+   "A structure chart",
+   "A/B testing",
+   "Baselining"
+  ],
+  "answerIndex": 2,
+  "explanation": "It tests designs in practice."
+ },
+ {
+  "text": "Material Design and Bootstrap are examples of:",
+  "options": [
+   "Databases",
+   "Design systems",
+   "Programming languages",
+   "Risk registers"
+  ],
+  "answerIndex": 1,
+  "explanation": "They supply consistent components and layouts."
+ },
+ {
+  "text": "Joint application development evolved out of:",
+  "options": [
+   "Rapid application development",
+   "Waterfall",
+   "The Spiral model",
+   "Extreme programming"
+  ],
+  "answerIndex": 0,
+  "explanation": "JAD consults a group so decisions are made together."
+ },
+ {
+  "text": "In the JAD approach described in this chapter, the designer consults:",
+  "options": [
+   "Only the programmers",
+   "The executive sponsor, the systems designer and the managers of the system",
+   "Only end users",
+   "Nobody"
+  ],
+  "answerIndex": 1,
+  "explanation": "Decisions are made together rather than passed back and forth."
+ }
+]

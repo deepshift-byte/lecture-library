@@ -1,0 +1,1124 @@
+[
+ {
+  "text": "A client insists on a fixed price, fixed scope and fixed date contract, and will not meet the team again until delivery. Which methodology fits best?",
+  "options": [
+   "Agile",
+   "Waterfall",
+   "RAD",
+   "Extreme programming"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fixed scope, price and date with little user contact describes Waterfall exactly."
+ },
+ {
+  "text": "Which is a key characteristic of the Waterfall model?",
+  "options": [
+   "Sequential phases",
+   "Iterative development",
+   "Overlapping phases",
+   "High flexibility"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each Waterfall phase must finish before the next begins."
+ },
+ {
+  "text": "In Agile, what is the primary focus?",
+  "options": [
+   "Customer collaboration",
+   "Risk management",
+   "Rigidity",
+   "Documentation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Agile emphasises continuous collaboration with the client and stakeholders."
+ },
+ {
+  "text": "A team discovers a serious architectural risk in month one of a three year, high budget system. Which methodology is designed for this?",
+  "options": [
+   "Waterfall",
+   "RAD",
+   "Spiral",
+   "Prototyping"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Spiral model puts risk analysis at the centre of every loop."
+ },
+ {
+  "text": "Which methodology is best suited to projects with unclear requirements?",
+  "options": [
+   "Waterfall",
+   "SDLC",
+   "Phase gate review",
+   "Agile"
+  ],
+  "answerIndex": 3,
+  "explanation": "Agile lets requirements evolve through short cycles and feedback."
+ },
+ {
+  "text": "What is the main advantage of RAD?",
+  "options": [
+   "Rapid prototyping",
+   "Risk management",
+   "Heavy documentation",
+   "Sequential phases"
+  ],
+  "answerIndex": 0,
+  "explanation": "RAD prioritises quickly building working models for users to react to."
+ },
+ {
+  "text": "In Agile, sprints are best described as:",
+  "options": [
+   "Fixed length development cycles",
+   "User feedback sessions",
+   "Risk evaluation phases",
+   "Testing iterations"
+  ],
+  "answerIndex": 0,
+  "explanation": "A sprint is a fixed length cycle, usually two to four weeks, ending in a working increment."
+ },
+ {
+  "text": "The Unified Process divides development into which phases?",
+  "options": [
+   "Planning, design, testing, deployment",
+   "Inception, elaboration, construction, transition",
+   "Analysis, coding, testing, maintenance",
+   "Initiation, execution, closure, review"
+  ],
+  "answerIndex": 1,
+  "explanation": "These are the four named phases of the Unified Process."
+ },
+ {
+  "text": "What is the purpose of the elaboration phase in the Unified Process?",
+  "options": [
+   "Final deployment",
+   "Gathering detailed user requirements only",
+   "Testing performance",
+   "Addressing risks and stabilising the architecture"
+  ],
+  "answerIndex": 3,
+  "explanation": "Elaboration delivers a working architecture that mitigates the biggest risks."
+ },
+ {
+  "text": "A prototype built to answer one question and then deleted is called:",
+  "options": [
+   "An evolutionary prototype",
+   "An increment",
+   "A baseline",
+   "A throwaway prototype"
+  ],
+  "answerIndex": 3,
+  "explanation": "A throwaway prototype exists only to answer a question and is then discarded."
+ },
+ {
+  "text": "Which of these is the clearest warning sign of scope creep?",
+  "options": [
+   "The sprint length is fixed",
+   "The test plan is complete",
+   "New features are added weekly without anything being removed",
+   "Documentation is heavy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Scope creep is uncontrolled growth caused by accepting change without removing anything."
+ },
+ {
+  "text": "Which model allows analysis, design, coding and testing to run at the same time?",
+  "options": [
+   "Waterfall",
+   "SDLC",
+   "Concurrent development",
+   "Phase gate"
+  ],
+  "answerIndex": 2,
+  "explanation": "The concurrent model runs activities from different phases in parallel."
+ },
+ {
+  "text": "In incremental development, the first increment is usually:",
+  "options": [
+   "The core product",
+   "The documentation",
+   "The test plan",
+   "The user manual"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first increment is the minimum useful thing users can actually operate."
+ },
+ {
+  "text": "Extreme programming reduces the cost of change mainly by:",
+  "options": [
+   "Fixing requirements early",
+   "Using many short development cycles instead of one long one",
+   "Removing testing",
+   "Increasing documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Short cycles mean change can be absorbed at frequent checkpoints."
+ },
+ {
+  "text": "A methodology that is use case driven, architecture centric and risk aware is:",
+  "options": [
+   "Waterfall",
+   "RAD",
+   "Prototyping",
+   "The Unified Process"
+  ],
+  "answerIndex": 3,
+  "explanation": "These three properties define the Unified Process."
+ },
+ {
+  "text": "A university wants a system in six weeks to handle a one off graduation registration. Users are available daily. The right approach is:",
+  "options": [
+   "Spiral",
+   "RAD or prototyping",
+   "Waterfall",
+   "SDLC with full documentation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Urgency, a small system and highly available users favour RAD or prototyping."
+ },
+ {
+  "text": "Which is a genuine limitation of Agile?",
+  "options": [
+   "It cannot deliver working software",
+   "It requires consistent client involvement, which is resource heavy",
+   "It ignores testing",
+   "It cannot handle change"
+  ],
+  "answerIndex": 1,
+  "explanation": "Agile needs continuous developer and client involvement."
+ },
+ {
+  "text": "In the Spiral model, which quadrant comes immediately after planning?",
+  "options": [
+   "Engineering",
+   "Risk analysis",
+   "Evaluation",
+   "Deployment"
+  ],
+  "answerIndex": 1,
+  "explanation": "The order is planning, risk analysis, engineering, evaluation."
+ },
+ {
+  "text": "Which methodology is least appropriate for a background batch processing system with almost no user interaction?",
+  "options": [
+   "Waterfall",
+   "Use case driven model",
+   "SDLC",
+   "Concurrent development"
+  ],
+  "answerIndex": 1,
+  "explanation": "The use case driven model fits non interactive systems badly."
+ },
+ {
+  "text": "A team using Waterfall discovers a major usability problem during final testing. The main cost of this is that:",
+  "options": [
+   "Testing must be repeated only",
+   "Design, code, documentation and training must all be reworked",
+   "The server must be replaced",
+   "The contract is void"
+  ],
+  "answerIndex": 1,
+  "explanation": "Late discovery in Waterfall means earlier completed phases must be revisited."
+ },
+ {
+  "text": "Which pairing correctly matches a project to a methodology?",
+  "options": [
+   "Spacecraft control software and RAD",
+   "National identity database and Spiral or Waterfall",
+   "Start up mobile app and Waterfall",
+   "Regulated payroll and extreme programming"
+  ],
+  "answerIndex": 1,
+  "explanation": "A high stakes, regulated national database fits risk driven or fixed specification methods."
+ },
+ {
+  "text": "In the concurrent development model, the biggest management danger is:",
+  "options": [
+   "Too much documentation",
+   "Users being unavailable",
+   "Errors in one activity propagating into others before they are noticed",
+   "Slow first delivery"
+  ],
+  "answerIndex": 2,
+  "explanation": "Overlapping activities let one error spread into several others."
+ },
+ {
+  "text": "Time boxing means:",
+  "options": [
+   "Extending the deadline until the scope is finished",
+   "Testing only at the end",
+   "Removing the planning phase",
+   "Fixing the cycle length and adjusting the scope to fit"
+  ],
+  "answerIndex": 3,
+  "explanation": "In time boxing the time is fixed and scope flexes."
+ },
+ {
+  "text": "A signed off deliverable that must exist before the next phase begins is called a:",
+  "options": [
+   "Sprint",
+   "Backlog",
+   "Use case",
+   "Phase gate"
+  ],
+  "answerIndex": 3,
+  "explanation": "A phase gate is a checkpoint where a deliverable is signed off."
+ },
+ {
+  "text": "Which methodology gives the strongest audit trail for a regulator?",
+  "options": [
+   "Extreme programming",
+   "RAD",
+   "Prototyping",
+   "Waterfall or SDLC"
+  ],
+  "answerIndex": 3,
+  "explanation": "Phase gates with signed deliverables provide clear evidence for auditors."
+ },
+ {
+  "text": "A client can only meet the team once a quarter. Which methodology will most likely fail?",
+  "options": [
+   "Waterfall",
+   "SDLC",
+   "Agile",
+   "Phase gated design"
+  ],
+  "answerIndex": 2,
+  "explanation": "Agile depends on frequent user collaboration and stalls without it."
+ },
+ {
+  "text": "The main purpose of the inception phase in the Unified Process is to establish:",
+  "options": [
+   "Detailed code structure",
+   "The final user manual",
+   "Whether the project is worth doing and roughly what it will cost",
+   "The deployment schedule"
+  ],
+  "answerIndex": 2,
+  "explanation": "Inception answers whether the project is worth doing at all."
+ },
+ {
+  "text": "Which statement about methodology selection is correct?",
+  "options": [
+   "Agile is always superior",
+   "Waterfall is obsolete",
+   "The correct methodology depends on requirement stability, risk, size, user availability and compliance",
+   "The methodology does not affect the outcome"
+  ],
+  "answerIndex": 2,
+  "explanation": "There is no best methodology in the abstract, only the one that fits the project."
+ },
+ {
+  "text": "A project delivers a working login and results screen in month two, then adds registration in month four and payments in month six. This is:",
+  "options": [
+   "Waterfall",
+   "Concurrent development",
+   "Incremental delivery",
+   "A phase gate"
+  ],
+  "answerIndex": 2,
+  "explanation": "Functionality is delivered in slices, a core first and then additions."
+ },
+ {
+  "text": "The greatest risk created by choosing Agile for a government project is:",
+  "options": [
+   "Slow delivery",
+   "Lack of user feedback",
+   "Insufficient documentation for audit and compliance",
+   "High testing costs only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Agile's light documentation can be a problem where audit evidence is required."
+ },
+ {
+  "text": "According to the chapter, what is a methodology?",
+  "options": [
+   "A programming language used to build systems",
+   "A list of hardware required for a project",
+   "A single document describing the final system",
+   "An agreed way of organising the work, defining activities, order, responsibility, evidence and how change is handled"
+  ],
+  "answerIndex": 3,
+  "explanation": "A methodology organises who does what, when, and what evidence is produced."
+ },
+ {
+  "text": "A team of eight starts building with no methodology. Which problem is most likely?",
+  "options": [
+   "The system is delivered early",
+   "Documentation becomes too heavy",
+   "Users are over involved",
+   "Progress cannot be measured because it was never defined"
+  ],
+  "answerIndex": 3,
+  "explanation": "Without a methodology money is spent but nobody can say how much progress was made."
+ },
+ {
+  "text": "When the person who made an undocumented decision leaves the project, what happens without a methodology?",
+  "options": [
+   "The decision is automatically reversed",
+   "The project must restart from the beginning",
+   "The client is refunded",
+   "The reasoning behind the decision leaves with them"
+  ],
+  "answerIndex": 3,
+  "explanation": "Without recorded evidence, the reasoning is lost with the person."
+ },
+ {
+  "text": "The central trade off in every methodology is:",
+  "options": [
+   "How many programmers are hired versus how many testers",
+   "Which database is chosen versus which language",
+   "Whether to use cloud or local servers",
+   "How much is decided up front versus how much is left until later"
+  ],
+  "answerIndex": 3,
+  "explanation": "Every methodology answers this one question."
+ },
+ {
+  "text": "Deciding everything up front mainly buys you:",
+  "options": [
+   "The ability to respond quickly to change",
+   "Predictability, clear contracts and easy budgeting",
+   "Less documentation",
+   "More user time during development"
+  ],
+  "answerIndex": 1,
+  "explanation": "Up front decisions give predictability at the cost of adaptability."
+ },
+ {
+  "text": "Deciding as you go mainly costs you:",
+  "options": [
+   "The ability to respond to feedback",
+   "Predictability, and demands more discipline, user time and testing",
+   "Working software",
+   "Customer collaboration"
+  ],
+  "answerIndex": 1,
+  "explanation": "Adaptability is bought with predictability and extra effort."
+ },
+ {
+  "text": "How many core phases does the SDLC described in the chapter have?",
+  "options": [
+   "Four",
+   "Five",
+   "Eight",
+   "Six"
+  ],
+  "answerIndex": 3,
+  "explanation": "Planning and requirements, design, implementation, testing, deployment and maintenance."
+ },
+ {
+  "text": "Which deliverable is signed off at the end of the SDLC system design phase?",
+  "options": [
+   "Working code and unit test results",
+   "Test report and defect log",
+   "Design document, data model and interface specifications",
+   "Change log and maintenance schedule"
+  ],
+  "answerIndex": 2,
+  "explanation": "Design translates requirements into technical specifications."
+ },
+ {
+  "text": "Which deliverable belongs to the SDLC testing phase?",
+  "options": [
+   "Project charter",
+   "Design document",
+   "Test report and defect log",
+   "Deployment record"
+  ],
+  "answerIndex": 2,
+  "explanation": "Testing produces evidence of what was tested and what defects were found."
+ },
+ {
+  "text": "The project charter and requirements specification are produced in which SDLC phase?",
+  "options": [
+   "System design",
+   "Implementation",
+   "Maintenance",
+   "Planning and requirements gathering"
+  ],
+  "answerIndex": 3,
+  "explanation": "Planning defines scope, objectives, deliverables and risks."
+ },
+ {
+  "text": "A change log and maintenance schedule are deliverables of which SDLC phase?",
+  "options": [
+   "Deployment",
+   "Maintenance",
+   "Testing",
+   "Design"
+  ],
+  "answerIndex": 1,
+  "explanation": "Maintenance supports and updates the live system."
+ },
+ {
+  "text": "Live system, trained users and a deployment record are signed off in which phase?",
+  "options": [
+   "Testing",
+   "Implementation",
+   "Planning",
+   "Deployment"
+  ],
+  "answerIndex": 3,
+  "explanation": "Deployment releases the system to end users."
+ },
+ {
+  "text": "Which sector is cited as a good fit for the SDLC?",
+  "options": [
+   "Banking, government and healthcare",
+   "Start ups with uncertain products",
+   "Mobile games with weekly updates",
+   "Hackathon projects"
+  ],
+  "answerIndex": 0,
+  "explanation": "These sectors value compliance, regulation and stability."
+ },
+ {
+  "text": "Why is the SDLC less suitable for start ups?",
+  "options": [
+   "It does not include testing",
+   "It has no planning phase",
+   "Its rigid, linear nature makes it hard to change once a phase is complete",
+   "It cannot be documented"
+  ],
+  "answerIndex": 2,
+  "explanation": "Start ups face much uncertainty, which a rigid linear model handles badly."
+ },
+ {
+  "text": "Why is it called the Waterfall model?",
+  "options": [
+   "Because it was invented near a waterfall",
+   "Phases cascade in a fixed sequence and water does not flow uphill",
+   "Because work flows back and forth freely",
+   "Because requirements change constantly"
+  ],
+  "answerIndex": 1,
+  "explanation": "The name reflects one way flow between phases."
+ },
+ {
+  "text": "In the Waterfall model, which phase is often the longest?",
+  "options": [
+   "Requirements gathering",
+   "Deployment",
+   "Maintenance",
+   "Implementation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Teams writing the code usually take the most time."
+ },
+ {
+  "text": "The main disadvantage of Waterfall is:",
+  "options": [
+   "It is too fast",
+   "Inflexibility, because going back to change a completed phase is difficult and costly",
+   "It produces too little documentation",
+   "It requires constant user involvement"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rigidity is Waterfall's key weakness."
+ },
+ {
+  "text": "In Waterfall, testing is typically:",
+  "options": [
+   "Delayed until near the end of the process",
+   "Done before requirements are gathered",
+   "Done continuously every day",
+   "Skipped entirely"
+  ],
+  "answerIndex": 0,
+  "explanation": "Late testing means serious problems are discovered late."
+ },
+ {
+  "text": "Why does public procurement often suit Waterfall?",
+  "options": [
+   "It requires weekly demonstrations",
+   "It prohibits documentation",
+   "It forbids testing",
+   "It requires fixed scope, fixed price and fixed date"
+  ],
+  "answerIndex": 3,
+  "explanation": "Those three fixed things describe Waterfall exactly."
+ },
+ {
+  "text": "Why do even Agile teams still perform every Waterfall phase?",
+  "options": [
+   "They perform the phases in small repeated batches instead of once in a long line",
+   "They are required to by law",
+   "They skip testing and design",
+   "They only perform requirements gathering"
+  ],
+  "answerIndex": 0,
+  "explanation": "Agile repeats analysis, design, build and test in small cycles."
+ },
+ {
+  "text": "How do phase gates help when an auditor asks for evidence?",
+  "options": [
+   "They remove the need for testing",
+   "They hide project decisions",
+   "They shorten the project",
+   "Signed deliverables show the control was specified, designed, built and tested"
+  ],
+  "answerIndex": 3,
+  "explanation": "Signed off deliverables answer audit questions immediately."
+ },
+ {
+  "text": "Modern methods are especially suited to which sectors?",
+  "options": [
+   "Electronic commerce, mobile apps and start ups",
+   "National payroll with fixed regulation",
+   "Spacecraft hardware manufacturing only",
+   "Systems that never change"
+  ],
+  "answerIndex": 0,
+  "explanation": "Constant change and time to market pressure favour modern methods."
+ },
+ {
+  "text": "Which three principles define Agile in the chapter?",
+  "options": [
+   "Fixed requirements, heavy documentation and late testing",
+   "Iterative sprints, continuous improvement and stakeholder collaboration",
+   "Risk analysis, engineering and evaluation",
+   "Inception, elaboration and construction"
+  ],
+  "answerIndex": 1,
+  "explanation": "These are the three core Agile principles listed."
+ },
+ {
+  "text": "Agile teams are described as:",
+  "options": [
+   "Hierarchical and single skill",
+   "External contractors only",
+   "Self organising and cross functional",
+   "Testing specialists only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Requirements and solutions evolve through collaboration in such teams."
+ },
+ {
+  "text": "Agile struggles most with which kind of project?",
+  "options": [
+   "Small user facing apps",
+   "Start ups with shifting needs",
+   "Large projects with fixed non negotiable requirements",
+   "Products needing customer feedback"
+  ],
+  "answerIndex": 2,
+  "explanation": "Constant iteration can struggle on large, fixed projects."
+ },
+ {
+  "text": "Why can lack of detailed upfront planning be a drawback in Agile?",
+  "options": [
+   "Some projects need careful documentation or strict compliance",
+   "It makes software too slow",
+   "It prevents users from giving feedback",
+   "It forbids prototypes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Light planning is weak where compliance requires documentation."
+ },
+ {
+  "text": "The Spiral model combines aspects of which two approaches?",
+  "options": [
+   "Waterfall and Agile",
+   "RAD and XP",
+   "Prototyping and concurrent development",
+   "SDLC and use case driven"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spiral is iterative like Agile but structured like Waterfall, with risk focus."
+ },
+ {
+  "text": "In the Spiral model, the distance from the centre represents:",
+  "options": [
+   "The number of developers",
+   "The number of users",
+   "The size of the database",
+   "The money committed so far"
+  ],
+  "answerIndex": 3,
+  "explanation": "Further out means more money spent and more costly unexamined risks."
+ },
+ {
+  "text": "Which quadrant of the Spiral model evaluates progress with the customer?",
+  "options": [
+   "Planning",
+   "Evaluation",
+   "Risk analysis",
+   "Engineering"
+  ],
+  "answerIndex": 1,
+  "explanation": "Evaluation reviews progress before the next loop begins."
+ },
+ {
+  "text": "In the Spiral engineering quadrant the team:",
+  "options": [
+   "Signs the contract",
+   "Analyses risks only",
+   "Develops the system or the next prototype according to the plan",
+   "Retires the system"
+  ],
+  "answerIndex": 2,
+  "explanation": "Engineering is where building happens in each loop."
+ },
+ {
+  "text": "The classic example of a Spiral model project is:",
+  "options": [
+   "A one week student blog",
+   "A simple calculator app",
+   "Spacecraft control software",
+   "A paper notice board"
+  ],
+  "answerIndex": 2,
+  "explanation": "Aerospace systems need risk evaluation at every step."
+ },
+ {
+  "text": "Which is a limitation of the Spiral model?",
+  "options": [
+   "It ignores risk",
+   "It cannot iterate",
+   "It is too simple for large projects",
+   "It is expensive and needs highly skilled project managers"
+  ],
+  "answerIndex": 3,
+  "explanation": "Frequent reviews make it costly and complex."
+ },
+ {
+  "text": "Why is the Spiral model a poor fit for small projects?",
+  "options": [
+   "It cannot handle small databases",
+   "It requires no planning",
+   "It removes testing",
+   "Its elaborate structure is too costly for small budgets and deadlines"
+  ],
+  "answerIndex": 3,
+  "explanation": "The overhead outweighs the benefit on small work."
+ },
+ {
+  "text": "The three intertwined RAD activities are:",
+  "options": [
+   "Planning, risk analysis and evaluation",
+   "Prototyping, user involvement and iterative development",
+   "Inception, construction and transition",
+   "Coding, compiling and deploying"
+  ],
+  "answerIndex": 1,
+  "explanation": "These activities drive RAD."
+ },
+ {
+  "text": "Which is a limitation of RAD?",
+  "options": [
+   "Too much documentation",
+   "No user feedback",
+   "Limited scalability for large, complex, high reliability systems",
+   "Very slow delivery"
+  ],
+  "answerIndex": 2,
+  "explanation": "RAD may not suit systems needing detailed architecture."
+ },
+ {
+  "text": "Why might RAD produce quality issues?",
+  "options": [
+   "The rapid pace may result in incomplete systems or lower quality code",
+   "It tests too much",
+   "It spends too long in design",
+   "Users are excluded"
+  ],
+  "answerIndex": 0,
+  "explanation": "Speed can come at the cost of quality."
+ },
+ {
+  "text": "Prototyping is especially useful for:",
+  "options": [
+   "Background batch processing with no users",
+   "Fully specified regulated payroll",
+   "Interface heavy projects where users comment while change is still cheap",
+   "Hardware procurement"
+  ],
+  "answerIndex": 2,
+  "explanation": "Prototypes let users react to designs early."
+ },
+ {
+  "text": "Which is a limitation of prototyping?",
+  "options": [
+   "No user involvement",
+   "Too much upfront design",
+   "Very slow feedback",
+   "Scope creep from continuous feedback"
+  ],
+  "answerIndex": 3,
+  "explanation": "Continuous feedback can keep expanding the project."
+ },
+ {
+  "text": "An evolutionary prototype is:",
+  "options": [
+   "The first version of the real system that is refined into the finished product",
+   "A model deleted after answering a question",
+   "A paper drawing only",
+   "A test report"
+  ],
+  "answerIndex": 0,
+  "explanation": "Because it becomes the product, it must be built properly from the start."
+ },
+ {
+  "text": "The most expensive mistake in prototyping is:",
+  "options": [
+   "Building too many diagrams",
+   "Interviewing too many users",
+   "Building a throwaway and then being ordered to deploy it because it looked finished",
+   "Using paper prototypes"
+  ],
+  "answerIndex": 2,
+  "explanation": "A throwaway built with shortcuts is not fit for production."
+ },
+ {
+  "text": "When should you decide whether a prototype is throwaway or evolutionary?",
+  "options": [
+   "Before building a single prototype screen",
+   "After deployment",
+   "During maintenance",
+   "Only if the client complains"
+  ],
+  "answerIndex": 0,
+  "explanation": "The chapter says decide and write it down first."
+ },
+ {
+  "text": "The concurrent development model is also called:",
+  "options": [
+   "The waterfall cascade",
+   "The concurrent engineering model",
+   "The spiral loop",
+   "The phase gate model"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is sometimes called concurrent engineering."
+ },
+ {
+  "text": "Which project best suits concurrent development?",
+  "options": [
+   "A tiny single screen app",
+   "A one person hobby project",
+   "A system with one simple function",
+   "A university ERP where modules can be built and tested in parallel"
+  ],
+  "answerIndex": 3,
+  "explanation": "Large modular systems benefit from parallel work."
+ },
+ {
+  "text": "A key limitation of the concurrent model is:",
+  "options": [
+   "Coordination challenges requiring robust communication between teams",
+   "No parallelism",
+   "Very slow delivery",
+   "No feedback"
+  ],
+  "answerIndex": 0,
+  "explanation": "Poor coordination causes delays and integration problems."
+ },
+ {
+  "text": "Which Unified Process phase asks \"Can this actually be built, and how?\"",
+  "options": [
+   "Inception",
+   "Elaboration",
+   "Construction",
+   "Transition"
+  ],
+  "answerIndex": 1,
+  "explanation": "Elaboration proves the architecture."
+ },
+ {
+  "text": "Which Unified Process phase asks \"Are we building it correctly?\"",
+  "options": [
+   "Inception",
+   "Elaboration",
+   "Construction",
+   "Transition"
+  ],
+  "answerIndex": 2,
+  "explanation": "Construction fills in the architecture with production ready code."
+ },
+ {
+  "text": "Training, data migration and handover happen in which Unified Process phase?",
+  "options": [
+   "Inception",
+   "Elaboration",
+   "Transition",
+   "Construction"
+  ],
+  "answerIndex": 2,
+  "explanation": "Transition delivers the system into live operation."
+ },
+ {
+  "text": "Which Unified Process phase asks \"Is this project worth doing at all?\"",
+  "options": [
+   "Elaboration",
+   "Construction",
+   "Inception",
+   "Transition"
+  ],
+  "answerIndex": 2,
+  "explanation": "Inception identifies scope, risks and high level requirements."
+ },
+ {
+  "text": "A limitation of the Unified Process is:",
+  "options": [
+   "It has no architecture focus",
+   "It ignores use cases",
+   "It cannot handle large teams",
+   "Overhead from extensive documentation, planning and skilled personnel"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its rigour carries overhead."
+ },
+ {
+  "text": "Iterative and incremental development was created in response to the weaknesses of:",
+  "options": [
+   "The Waterfall model",
+   "Extreme programming",
+   "The Spiral model",
+   "RAD"
+  ],
+  "answerIndex": 0,
+  "explanation": "It replaced the single long line of Waterfall with cycles."
+ },
+ {
+  "text": "What is the great practical advantage of incremental development?",
+  "options": [
+   "No testing is needed",
+   "All features are delivered at once",
+   "Documentation is eliminated",
+   "Users receive working software early and later increments learn from earlier ones"
+  ],
+  "answerIndex": 3,
+  "explanation": "Early working software shapes the following increments."
+ },
+ {
+  "text": "Extreme programming organises its practices under which five headings?",
+  "options": [
+   "Inception, elaboration, construction, transition, retirement",
+   "Planning, risk analysis, engineering, evaluation, deployment",
+   "Planning, managing, coding, designing and testing",
+   "Analysis, design, coding, compiling, shipping"
+  ],
+  "answerIndex": 2,
+  "explanation": "These are XP's five practice areas."
+ },
+ {
+  "text": "In extreme programming, change is viewed as:",
+  "options": [
+   "Natural, unavoidable and even desirable, to be planned for",
+   "Something to be prevented at all costs",
+   "A sign the project failed",
+   "Only allowed in maintenance"
+  ],
+  "answerIndex": 0,
+  "explanation": "XP plans for change rather than resisting it."
+ },
+ {
+  "text": "Frequent releases in short development cycles in XP are a practice known as:",
+  "options": [
+   "Phase gating",
+   "Time boxing",
+   "Risk analysis",
+   "Concurrent engineering"
+  ],
+  "answerIndex": 1,
+  "explanation": "Time boxing introduces checkpoints for new requirements."
+ },
+ {
+  "text": "In the use case driven model, a use case is:",
+  "options": [
+   "A database table",
+   "A hardware specification",
+   "A budget line",
+   "A scenario describing how users interact with a system"
+  ],
+  "answerIndex": 3,
+  "explanation": "Use cases guide development from requirements to testing."
+ },
+ {
+  "text": "How does the use case driven model support traceability?",
+  "options": [
+   "By removing requirements",
+   "Use cases provide a clear line from requirement through implementation to testing",
+   "By skipping testing",
+   "By using only code comments"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each use case can be traced and later becomes a test case."
+ },
+ {
+  "text": "Why does the use case driven model help when requirements are vague?",
+  "options": [
+   "It avoids talking to users",
+   "It fixes requirements without discussion",
+   "It replaces users with developers",
+   "Writing use cases forces users to clarify what they expect"
+  ],
+  "answerIndex": 3,
+  "explanation": "Scenarios make users state expectations."
+ },
+ {
+  "text": "A limitation of the use case driven model is:",
+  "options": [
+   "It ignores users",
+   "Underlying technical complexity may be left unexamined",
+   "It has no iterations",
+   "It cannot be traced"
+  ],
+  "answerIndex": 1,
+  "explanation": "Overemphasis on user scenarios can neglect technical issues."
+ },
+ {
+  "text": "In the comparison matrix, which methodology has the strongest risk handling?",
+  "options": [
+   "Waterfall",
+   "RAD",
+   "Extreme programming",
+   "Spiral"
+  ],
+  "answerIndex": 3,
+  "explanation": "Spiral has an explicit risk quadrant in every loop."
+ },
+ {
+  "text": "In the comparison matrix, which methodology has very light documentation and very fast first delivery for small skilled teams?",
+  "options": [
+   "Waterfall",
+   "SDLC",
+   "Extreme programming",
+   "Spiral"
+  ],
+  "answerIndex": 2,
+  "explanation": "XP suits small skilled teams facing constant change."
+ },
+ {
+  "text": "In the comparison matrix, Waterfall's user involvement is described as:",
+  "options": [
+   "Low, mainly at the start",
+   "Continuous and heavy",
+   "Very heavy",
+   "High throughout"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users mostly contribute requirements at the beginning."
+ },
+ {
+  "text": "A student portal with clear requirements and few expected changes could sensibly be built with:",
+  "options": [
+   "Waterfall",
+   "Extreme programming",
+   "RAD",
+   "Throwaway prototyping"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stable, predictable requirements suit Waterfall."
+ },
+ {
+  "text": "If users are available only occasionally, which kind of method will stall?",
+  "options": [
+   "Waterfall with fixed specifications",
+   "SDLC with signed phase gates",
+   "Any documented method",
+   "Methods requiring heavy user involvement"
+  ],
+  "answerIndex": 3,
+  "explanation": "Iterative methods need regular user feedback."
+ },
+ {
+  "text": "For a large distributed team on a large project, Table 2.5 suggests leaning towards:",
+  "options": [
+   "Extreme programming",
+   "The Unified Process or concurrent development",
+   "A throwaway prototype",
+   "No methodology"
+  ],
+  "answerIndex": 1,
+  "explanation": "Large distributed work needs structure and parallelism."
+ },
+ {
+  "text": "In the worked example, why was Waterfall or SDLC chosen for the district payroll system?",
+  "options": [
+   "Requirements unknown and users on campus daily",
+   "Two developers and urgent delivery",
+   "No auditor involvement",
+   "Requirements fixed by regulation, strict audit and users not available weekly"
+  ],
+  "answerIndex": 3,
+  "explanation": "The project's stability and compliance pointed to a traditional method."
+ },
+ {
+  "text": "In the payroll worked example, what control handles the risk of a late regulatory change?",
+  "options": [
+   "Ignoring the change",
+   "Restarting the project",
+   "Removing documentation",
+   "A defined change control procedure with a price attached"
+  ],
+  "answerIndex": 3,
+  "explanation": "Change control makes late change manageable and priced."
+ },
+ {
+  "text": "In the campus transport app example, what controls scope creep?",
+  "options": [
+   "Add every requested feature immediately",
+   "Switch to Waterfall midway",
+   "Stop talking to students",
+   "Fix the sprint length, cap the backlog and remove one item before adding another"
+  ],
+  "answerIndex": 3,
+  "explanation": "These controls keep growth in check."
+ },
+ {
+  "text": "Why was Agile with an early prototype chosen for the campus transport app?",
+  "options": [
+   "Strict regulation and an auditor",
+   "A very large distributed team",
+   "Fixed scope contract",
+   "Requirements unknown, small team, highly available users and need for quick visible results"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four factors favour Agile."
+ },
+ {
+  "text": "Which statement about modern methods is honest according to the chapter?",
+  "options": [
+   "They solve traditional problems but demand more user time, testing and discipline",
+   "They are free of any trade off",
+   "They require no users",
+   "They remove the need for planning entirely"
+  ],
+  "answerIndex": 0,
+  "explanation": "\"Nothing is obtained for nothing.\""
+ },
+ {
+  "text": "Iteration differs from increment because an iteration:",
+  "options": [
+   "Is always longer than a year",
+   "Has no testing",
+   "Refines the product, while an increment adds a slice of functionality",
+   "Is only done in Waterfall"
+  ],
+  "answerIndex": 2,
+  "explanation": "Iteration repeats a cycle to improve; increment extends functionality."
+ },
+ {
+  "text": "A Unified Process project at a bank would be justified mainly by:",
+  "options": [
+   "The absence of any risk",
+   "A one week deadline",
+   "The need for rigorous risk management and frequent validation",
+   "No stakeholders"
+  ],
+  "answerIndex": 2,
+  "explanation": "Complex, risky projects like banking suit the Unified Process."
+ },
+ {
+  "text": "The chapter's competency is demonstrated by:",
+  "options": [
+   "Defending a methodology choice against challenge",
+   "Listing the Waterfall phases from memory",
+   "Drawing a logo",
+   "Writing code"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a selection and justification competency."
+ }
+]

@@ -1,0 +1,1201 @@
+[
+ {
+  "text": "A hostel warden says: \"Our booking arrangement never changes no matter what happens outside, it just follows the same list every semester.\" Which classification best fits it?",
+  "options": [
+   "Adaptive",
+   "Non adaptive",
+   "Probabilistic",
+   "Abstract"
+  ],
+  "answerIndex": 1,
+  "explanation": "It follows fixed rules and does not change in response to its environment or feedback."
+ },
+ {
+  "text": "A student portal crashes only during the first week of every semester. Which characteristic of systems best explains why this was missed during design?",
+  "options": [
+   "Environment",
+   "Objectives",
+   "Boundaries",
+   "Abstraction"
+  ],
+  "answerIndex": 0,
+  "explanation": "The peak load at the start of semester comes from the environment (the academic calendar), which the design ignored."
+ },
+ {
+  "text": "The bursar wants a report every Friday showing fees collected per faculty. Which category of information system is she describing?",
+  "options": [
+   "TPS",
+   "MIS",
+   "DSS",
+   "Expert system"
+  ],
+  "answerIndex": 1,
+  "explanation": "Scheduled, routine summary reports for managers are the job of a Management Information System."
+ },
+ {
+  "text": "The Vice Chancellor asks for one screen showing enrolment, collections and completion rates at a glance. This is a request for a:",
+  "options": [
+   "TPS",
+   "MIS",
+   "DSS",
+   "EIS"
+  ],
+  "answerIndex": 3,
+  "explanation": "An Executive Information System gives top executives a dashboard of key indicators."
+ },
+ {
+  "text": "A cashier posts a single fee payment and prints a receipt. The software doing this is a:",
+  "options": [
+   "DSS",
+   "KMS",
+   "TPS",
+   "CRM"
+  ],
+  "answerIndex": 2,
+  "explanation": "Recording routine day-to-day transactions is the job of a Transaction Processing System."
+ },
+ {
+  "text": "An analyst is asked to model \"what happens to our cash flow if we allow three instalments\". The right tool is a:",
+  "options": [
+   "TPS",
+   "DSS",
+   "MIS",
+   "ERP"
+  ],
+  "answerIndex": 1,
+  "explanation": "\"What if\" scenario analysis for unstructured decisions is done with a Decision Support System."
+ },
+ {
+  "text": "A clinic system is designed assuming permanent internet. Rural clinics stop using it. Which part of the analysis failed?",
+  "options": [
+   "Environment analysis",
+   "Boundary definition",
+   "Feedback design",
+   "Data modelling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Unreliable connectivity is a constraint in the environment that should have been identified."
+ },
+ {
+  "text": "Which of the following is NOT a characteristic of a system?",
+  "options": [
+   "Interdependence",
+   "Static nature",
+   "Boundaries",
+   "Objectives"
+  ],
+  "answerIndex": 1,
+  "explanation": "The characteristics are interdependence, boundaries, objectives, environment and feedback."
+ },
+ {
+  "text": "A transport arrangement in Kampala that includes buses, taxis, boda bodas and pedestrians is best described as:",
+  "options": [
+   "A closed system",
+   "A deterministic system",
+   "A simple system",
+   "An open system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It constantly interacts with and is influenced by its environment."
+ },
+ {
+  "text": "A bus scheduling system that changes its departures when it rains heavily is:",
+  "options": [
+   "Non adaptive",
+   "Deterministic",
+   "Adaptive",
+   "Closed"
+  ],
+  "answerIndex": 2,
+  "explanation": "It changes its behaviour in response to its environment."
+ },
+ {
+  "text": "Which is the strongest statement of a system objective?",
+  "options": [
+   "To cut average registration time from 40 to 10 minutes",
+   "To improve registration",
+   "To make students happy",
+   "To use modern technology"
+  ],
+  "answerIndex": 0,
+  "explanation": "A strong objective is measurable: it contains a number and a unit of time."
+ },
+ {
+  "text": "The reason a student was absent lies outside the attendance system. This is a matter of:",
+  "options": [
+   "Feedback",
+   "Interdependence",
+   "Boundary",
+   "Adaptiveness"
+  ],
+  "answerIndex": 2,
+  "explanation": "The boundary defines what is inside the system and what is outside it."
+ },
+ {
+  "text": "A payroll formula that calculates net pay from gross pay is an example of a:",
+  "options": [
+   "Physical system",
+   "Closed physical system",
+   "Probabilistic system",
+   "Abstract system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is logical and conceptual, focusing on processes and information rather than tangible parts."
+ },
+ {
+  "text": "A traffic jam is behaviour that belongs to the whole road network but to no single vehicle. This is called:",
+  "options": [
+   "Feedback",
+   "Interdependence",
+   "Emergent behaviour",
+   "Determinism"
+  ],
+  "answerIndex": 2,
+  "explanation": "Emergent behaviour belongs to the whole system but to none of its individual parts."
+ },
+ {
+  "text": "In a registration system, which of these is an input?",
+  "options": [
+   "The number of students registered",
+   "The printed timetable",
+   "The user interface",
+   "The student's personal and course selection data"
+  ],
+  "answerIndex": 3,
+  "explanation": "Inputs are the data that enter the system to be processed."
+ },
+ {
+  "text": "An analyst discovers that a receipt shows a wrong balance. Interdependence suggests she should:",
+  "options": [
+   "Rewrite the printing module immediately",
+   "Tell the user to try again",
+   "Trace back through every component that supplies the balance",
+   "Replace the printer"
+  ],
+  "answerIndex": 2,
+  "explanation": "Because components depend on each other, the symptom and the cause are usually in different places."
+ },
+ {
+  "text": "Which pairing of user and system is correct?",
+  "options": [
+   "Head of department and MIS",
+   "Cashier and EIS",
+   "Vice Chancellor and TPS",
+   "Clerk and DSS"
+  ],
+  "answerIndex": 0,
+  "explanation": "Middle managers such as heads of department are the main users of an MIS."
+ },
+ {
+  "text": "A system that stores past consultancy reports so staff can search them is a:",
+  "options": [
+   "CRM",
+   "TPS",
+   "KMS",
+   "EIS"
+  ],
+  "answerIndex": 2,
+  "explanation": "A Knowledge Management System captures and shares the organisation's knowledge and lessons learned."
+ },
+ {
+  "text": "An integrated suite that lets finance, stores and human resources share one database is a:",
+  "options": [
+   "DSS",
+   "ERP",
+   "Expert system",
+   "TPS"
+  ],
+  "answerIndex": 1,
+  "explanation": "Enterprise Resource Planning integrates core business modules around a central database."
+ },
+ {
+  "text": "Weather forecasting produces different results from apparently identical starting data. It is therefore:",
+  "options": [
+   "Deterministic",
+   "Closed",
+   "Probabilistic",
+   "Non adaptive"
+  ],
+  "answerIndex": 2,
+  "explanation": "Probabilistic systems involve chance and can give different outcomes under identical conditions."
+ },
+ {
+  "text": "Which of these is the clearest sign that a project boundary has been drawn too widely?",
+  "options": [
+   "The objective is measurable",
+   "The user list keeps growing every week",
+   "Feedback reports are produced weekly",
+   "The system is abstract"
+  ],
+  "answerIndex": 1,
+  "explanation": "Scope that keeps growing without control is a sign of a weak boundary."
+ },
+ {
+  "text": "The main output of the analysis stage is:",
+  "options": [
+   "A signed requirements specification",
+   "Working code",
+   "A trained user",
+   "A purchased server"
+  ],
+  "answerIndex": 0,
+  "explanation": "Analysis establishes what the system must do and records it in a requirements specification."
+ },
+ {
+  "text": "An analyst who never writes anything down is failing mainly at which responsibility?",
+  "options": [
+   "Feasibility study",
+   "Coding",
+   "Documentation",
+   "Data migration"
+  ],
+  "answerIndex": 2,
+  "explanation": "Communication and documentation is one of the analyst's core responsibilities."
+ },
+ {
+  "text": "Which attribute is being tested when an analyst notices that \"student number\" is stored as text in one table and as a number in another?",
+  "options": [
+   "Attention to detail",
+   "Creativity",
+   "Time management",
+   "Adaptability"
+  ],
+  "answerIndex": 0,
+  "explanation": "Small overlooked details become malfunctions later."
+ },
+ {
+  "text": "Which feasibility question does an analyst answer by asking \"will the staff actually use it?\"",
+  "options": [
+   "Technical",
+   "Economic",
+   "Legal",
+   "Operational"
+  ],
+  "answerIndex": 3,
+  "explanation": "Operational feasibility asks whether the system will actually work in practice in the organisation."
+ },
+ {
+  "text": "A recommendation engine that improves as more users watch content is:",
+  "options": [
+   "Non adaptive",
+   "Closed",
+   "Simple",
+   "Adaptive"
+  ],
+  "answerIndex": 3,
+  "explanation": "It learns and changes its behaviour from new data."
+ },
+ {
+  "text": "Which of the following is the best example of feedback in a fees system?",
+  "options": [
+   "The receipt printed for the student",
+   "The daily collections report used to add a counter",
+   "The student number entered by the clerk",
+   "The database server"
+  ],
+  "answerIndex": 1,
+  "explanation": "Feedback measures output and uses it to correct future behaviour."
+ },
+ {
+  "text": "A new system is technically excellent but staff refuse to use it because it conflicts with how they have always worked. The analysis failed on:",
+  "options": [
+   "Technical feasibility",
+   "Data modelling",
+   "Cultural and operational feasibility",
+   "Scalability"
+  ],
+  "answerIndex": 2,
+  "explanation": "Whether people will accept and use the system is an operational question."
+ },
+ {
+  "text": "Analysts are described as bridges. The main risk of a weak bridge is:",
+  "options": [
+   "Slower servers",
+   "Higher electricity costs",
+   "Requirements lost or distorted in translation",
+   "Fewer test cases"
+  ],
+  "answerIndex": 2,
+  "explanation": "The analyst translates business needs into technical specifications."
+ },
+ {
+  "text": "Which statement about system classification is correct?",
+  "options": [
+   "A system may be open, abstract and complex at the same time",
+   "A system belongs to exactly one category",
+   "Closed systems are more common than open ones",
+   "Abstract systems have no data"
+  ],
+  "answerIndex": 0,
+  "explanation": "The categories are not mutually exclusive."
+ },
+ {
+  "text": "Which definition of a system is the best?",
+  "options": [
+   "A computer and the software installed on it",
+   "A group of interconnected components that work together to achieve a specific goal",
+   "Any collection of data stored in a database",
+   "A set of unrelated parts kept in one place"
+  ],
+  "answerIndex": 1,
+  "explanation": "The key ideas are interconnection and a shared purpose."
+ },
+ {
+  "text": "What are the four building blocks found in every information system?",
+  "options": [
+   "Hardware, software, network and power",
+   "Input, output, storage and printing",
+   "Users, managers, clerks and developers",
+   "People, processes, data and technology"
+  ],
+  "answerIndex": 3,
+  "explanation": "If you can name these four for any system, you have begun to analyse it."
+ },
+ {
+  "text": "Why are people listed first among the building blocks of an information system?",
+  "options": [
+   "People are the cheapest component",
+   "A system that is technically perfect but socially rejected has failed",
+   "People are easier to change than software",
+   "Technology does not matter in information systems"
+  ],
+  "answerIndex": 1,
+  "explanation": "Acceptance by people decides whether a system succeeds."
+ },
+ {
+  "text": "Data become information when they:",
+  "options": [
+   "Are typed into a computer",
+   "Are stored in a database table",
+   "Are printed on paper",
+   "Have been processed into a form that helps somebody make a decision"
+  ],
+  "answerIndex": 3,
+  "explanation": "Raw facts become information only after processing makes them useful for decisions."
+ },
+ {
+  "text": "In an information system, the rules and ordered steps by which work gets done are called:",
+  "options": [
+   "Processes",
+   "Data",
+   "Technology",
+   "Boundaries"
+  ],
+  "answerIndex": 0,
+  "explanation": "A process states who does what, in what order and using what evidence."
+ },
+ {
+  "text": "A student number, a date of birth and an amount paid are examples of:",
+  "options": [
+   "Processes",
+   "Technology",
+   "Data",
+   "Feedback"
+  ],
+  "answerIndex": 2,
+  "explanation": "Data are the raw facts that a system records, stores and moves."
+ },
+ {
+  "text": "Which list gives the five characteristics of systems used as a checklist in the notes?",
+  "options": [
+   "Input, process, output, storage and control",
+   "Open, closed, simple, complex and adaptive",
+   "People, processes, data, technology and money",
+   "Interdependence, boundaries, objectives, environment and feedback"
+  ],
+  "answerIndex": 3,
+  "explanation": "These five characteristics can be applied to any system you study."
+ },
+ {
+  "text": "When a university database crashes, students cannot register even though the web portal is untouched. This illustrates:",
+  "options": [
+   "Interdependence",
+   "Boundary",
+   "Emergent behaviour",
+   "Determinism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Components rely on one another, so a failure in one part affects the whole."
+ },
+ {
+  "text": "Interdependence makes a system efficient but also:",
+  "options": [
+   "Vulnerable, because a small failure can travel a long way",
+   "Closed to its environment",
+   "Impossible to test",
+   "Completely predictable"
+  ],
+  "answerIndex": 0,
+  "explanation": "Interconnectedness lets failures spread from one component to others."
+ },
+ {
+  "text": "A library project is quietly expanded to include grading, hostel allocation and discipline records. The most likely result is:",
+  "options": [
+   "The system becomes simpler to build",
+   "The boundary becomes clearer",
+   "Users adopt the system faster",
+   "The project is delivered late, over budget or not at all"
+  ],
+  "answerIndex": 3,
+  "explanation": "Uncontrolled scope growth is one of the commonest causes of project failure."
+ },
+ {
+  "text": "What is the first defence against scope that grows without control?",
+  "options": [
+   "Faster servers",
+   "More programmers",
+   "A firmly drawn boundary",
+   "A larger budget"
+  ],
+  "answerIndex": 2,
+  "explanation": "A clear boundary states what the system will and will not do."
+ },
+ {
+  "text": "Objectives are important because they:",
+  "options": [
+   "Replace the need for requirements",
+   "Guide design, daily operation and evaluation of the system",
+   "Decide which programming language to use",
+   "Remove the need for testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Precise objectives let designers measure success."
+ },
+ {
+  "text": "Which of the following is a weak system objective?",
+  "options": [
+   "To reduce queuing time at the fees counter from 40 to under 10 minutes",
+   "To improve the fees process",
+   "To cut overdue books by half within one semester",
+   "To allow a borrower to reserve a title in under two minutes"
+  ],
+  "answerIndex": 1,
+  "explanation": "A weak objective cannot be measured."
+ },
+ {
+  "text": "A strong objective can be measured and therefore can be:",
+  "options": [
+   "Ignored by managers",
+   "Skipped during design",
+   "Changed every week",
+   "Defended, funded and tested"
+  ],
+  "answerIndex": 3,
+  "explanation": "Measurability makes an objective useful for decisions and testing."
+ },
+ {
+  "text": "Government regulation, power reliability and the price of internet bandwidth are part of a system's:",
+  "options": [
+   "Boundary",
+   "Environment",
+   "Processes",
+   "Objectives"
+  ],
+  "answerIndex": 1,
+  "explanation": "The environment is everything outside the boundary that affects the system or is affected by it."
+ },
+ {
+  "text": "An analyst who ignores the environment is likely to produce designs that:",
+  "options": [
+   "Work beautifully in the laboratory but fail in the field",
+   "Are always cheaper",
+   "Never need testing",
+   "Are automatically adaptive"
+  ],
+  "answerIndex": 0,
+  "explanation": "Real-world constraints such as connectivity must be designed for."
+ },
+ {
+  "text": "For rural clinics with unreliable internet, a good design would include:",
+  "options": [
+   "A larger central server",
+   "Offline data entry that synchronises when connectivity returns",
+   "A requirement that clinics buy satellite links",
+   "Removing the clinics from the system"
+  ],
+  "answerIndex": 1,
+  "explanation": "Designing for the environment keeps the system usable in the field."
+ },
+ {
+  "text": "Feedback is the process by which a system:",
+  "options": [
+   "Accepts data from users",
+   "Measures its output, compares it with its objective and corrects its future behaviour",
+   "Stores data in a database",
+   "Prints reports for customers"
+  ],
+  "answerIndex": 1,
+  "explanation": "Feedback turns a sequence of steps into a system that can improve."
+ },
+ {
+  "text": "In the fees example, the bursar opens an extra counter after reading the daily collections report. The extra counter is the:",
+  "options": [
+   "Input",
+   "Correction",
+   "Boundary",
+   "Environment"
+  ],
+  "answerIndex": 1,
+  "explanation": "The report is the feedback signal; the extra counter is the correction."
+ },
+ {
+  "text": "Without feedback, a recurring problem such as an afternoon queue would:",
+  "options": [
+   "Solve itself",
+   "Move outside the boundary",
+   "Simply repeat every day",
+   "Become an objective"
+  ],
+  "answerIndex": 2,
+  "explanation": "Without a signal, nobody knows to correct the behaviour."
+ },
+ {
+  "text": "For a university library, \"examination marks and hostel allocation\" belong:",
+  "options": [
+   "Outside the boundary",
+   "Inside the boundary",
+   "In the feedback loop",
+   "In the objectives"
+  ],
+  "answerIndex": 0,
+  "explanation": "The library system manages books, borrowers, loans, fines and reservations only."
+ },
+ {
+  "text": "A weekly overdue report that tells the librarian where the system is failing is an example of:",
+  "options": [
+   "Boundary",
+   "Environment",
+   "Feedback",
+   "Interdependence"
+  ],
+  "answerIndex": 2,
+  "explanation": "It tells the system it is off target so it can be corrected."
+ },
+ {
+  "text": "Open systems are best described as systems that:",
+  "options": [
+   "Never change over time",
+   "Have no inputs or outputs",
+   "Operate only on fixed internal rules",
+   "Continuously interact with and exchange with their environment"
+  ],
+  "answerIndex": 3,
+  "explanation": "Open systems exchange information, energy or materials with their environment."
+ },
+ {
+  "text": "Which of the following is an example of an open system?",
+  "options": [
+   "A mechanical clock",
+   "A sealed factory production line",
+   "A photocopier counting copies",
+   "A mobile money system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It constantly processes external inputs such as transaction requests."
+ },
+ {
+  "text": "Which of the following is the textbook example of a closed system?",
+  "options": [
+   "A business organisation",
+   "An online banking system",
+   "A mechanical clock",
+   "A weather system"
+  ],
+  "answerIndex": 2,
+  "explanation": "It keeps time from its internal mechanism alone."
+ },
+ {
+  "text": "How should an analyst treat a truly closed system?",
+  "options": [
+   "As the most common kind of business system",
+   "As a system that needs no boundary",
+   "As a probabilistic system",
+   "As a theoretical ideal rarely met in organisations"
+  ],
+  "answerIndex": 3,
+  "explanation": "Almost every organisational system is open to some degree."
+ },
+ {
+  "text": "Closed systems tend to be:",
+  "options": [
+   "Highly adaptive",
+   "Dependent on environmental feedback",
+   "Stable and predictable",
+   "Emergent and unpredictable"
+  ],
+  "answerIndex": 2,
+  "explanation": "Their operations are predefined and not influenced by external factors."
+ },
+ {
+  "text": "A power grid made of generators, transformers and distribution lines is a:",
+  "options": [
+   "Abstract system",
+   "Probabilistic system",
+   "Knowledge system",
+   "Physical system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It consists of tangible components."
+ },
+ {
+  "text": "Economic models used to predict market behaviour are examples of:",
+  "options": [
+   "Abstract systems",
+   "Physical systems",
+   "Closed physical systems",
+   "Transaction processing systems"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are conceptual models rather than tangible components."
+ },
+ {
+  "text": "Most information systems you will build are best described as:",
+  "options": [
+   "Purely physical systems",
+   "Abstract systems running on top of physical ones",
+   "Closed deterministic systems",
+   "Systems with no environment"
+  ],
+  "answerIndex": 1,
+  "explanation": "The logic is abstract; the servers, cables and printers are physical."
+ },
+ {
+  "text": "A thermostat that switches a heater on and off to keep a room temperature is a:",
+  "options": [
+   "Complex system",
+   "Probabilistic system",
+   "Knowledge management system",
+   "Simple system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It has few components that interact predictably."
+ },
+ {
+  "text": "Social networking platforms, where millions of users create trends nobody designed, are:",
+  "options": [
+   "Complex systems",
+   "Simple systems",
+   "Closed systems",
+   "Non adaptive systems"
+  ],
+  "answerIndex": 0,
+  "explanation": "Complex systems have many interconnected parts and emergent behaviour."
+ },
+ {
+  "text": "Why must complex systems be tested as a whole and not only component by component?",
+  "options": [
+   "Because individual components cannot be tested",
+   "Because of emergent behaviour that belongs to the whole system",
+   "Because complex systems are always closed",
+   "Because testing components is too expensive"
+  ],
+  "answerIndex": 1,
+  "explanation": "Some behaviour only appears when all parts interact."
+ },
+ {
+  "text": "Which is an example of an adaptive system?",
+  "options": [
+   "A traditional car engine",
+   "A mechanical assembly line",
+   "A basic traffic light on a fixed timer",
+   "An automated trading system that adjusts strategy as markets shift"
+  ],
+  "answerIndex": 3,
+  "explanation": "Adaptive systems change in response to their environment or feedback."
+ },
+ {
+  "text": "Before proposing an adaptive design, an analyst should ask whether the organisation can supply:",
+  "options": [
+   "The data and discipline that adaptiveness demands",
+   "A larger office",
+   "More printers",
+   "A closed environment"
+  ],
+  "answerIndex": 0,
+  "explanation": "Adaptive systems need data, monitoring and rules for deciding when change is genuine."
+ },
+ {
+  "text": "A vending machine that always dispenses the selected product when correct payment is made is:",
+  "options": [
+   "Deterministic",
+   "Probabilistic",
+   "Adaptive",
+   "Emergent"
+  ],
+  "answerIndex": 0,
+  "explanation": "The same inputs always give the same output."
+ },
+ {
+  "text": "Genetic algorithms that use random mutation and selection are:",
+  "options": [
+   "Probabilistic",
+   "Deterministic",
+   "Closed",
+   "Physical"
+  ],
+  "answerIndex": 0,
+  "explanation": "Their outcomes involve randomness."
+ },
+ {
+  "text": "How should a probabilistic system be tested?",
+  "options": [
+   "By comparing against one exact expected output",
+   "Against a range or distribution of acceptable results",
+   "It cannot be tested",
+   "Only by the end users"
+  ],
+  "answerIndex": 1,
+  "explanation": "A single differing result is not proof of a defect in a probabilistic system."
+ },
+ {
+  "text": "How should a deterministic system be tested?",
+  "options": [
+   "By checking a range of possible outputs",
+   "By comparing the actual output with a single expected output",
+   "By observing it for a year",
+   "Only through user surveys"
+  ],
+  "answerIndex": 1,
+  "explanation": "Deterministic systems always give the same output for the same input."
+ },
+ {
+  "text": "A music app that learns your taste compared with a photocopier illustrates which classification pair?",
+  "options": [
+   "Open and closed",
+   "Adaptive and non adaptive",
+   "Physical and abstract",
+   "Simple and complex"
+  ],
+  "answerIndex": 1,
+  "explanation": "One changes from feedback; the other does not."
+ },
+ {
+  "text": "Information system categories are best remembered by placing them on a pyramid because:",
+  "options": [
+   "Each one is more expensive than the one below",
+   "Each serves a different level of the organisation and summarises data from the level below",
+   "Only the top system holds data",
+   "They are built in that order"
+  ],
+  "answerIndex": 1,
+  "explanation": "TPS at the base feeds MIS, which feeds DSS and EIS."
+ },
+ {
+  "text": "Which is a key characteristic of a Transaction Processing System?",
+  "options": [
+   "Answering \"what if\" questions",
+   "Presenting executive dashboards",
+   "Storing lessons learned",
+   "Processing large volumes of routine transactions accurately and quickly"
+  ],
+  "answerIndex": 3,
+  "explanation": "TPS focuses on real-time processing, data integrity and efficiency."
+ },
+ {
+  "text": "In a retail store, which system updates stock levels every time a customer buys an item?",
+  "options": [
+   "EIS",
+   "TPS",
+   "KMS",
+   "DSS"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each sale is a routine transaction recorded by the TPS."
+ },
+ {
+  "text": "An MIS mainly serves which level of management?",
+  "options": [
+   "Operational clerks only",
+   "Middle management",
+   "Top executives only",
+   "External customers"
+  ],
+  "answerIndex": 1,
+  "explanation": "It provides routine scheduled reports to help managers track performance."
+ },
+ {
+  "text": "An MIS typically works with:",
+  "options": [
+   "Only unstructured text",
+   "Structured data organised into tables and databases",
+   "Random data generated by simulations",
+   "Expert rules and an inference engine"
+  ],
+  "answerIndex": 1,
+  "explanation": "It summarises structured transaction data into reports."
+ },
+ {
+  "text": "How does a DSS differ from an MIS?",
+  "options": [
+   "A DSS records transactions; an MIS shows dashboards",
+   "A DSS helps explore scenarios for unstructured decisions; an MIS delivers routine reports",
+   "A DSS is used by clerks; an MIS by customers",
+   "There is no difference"
+  ],
+  "answerIndex": 1,
+  "explanation": "DSS supports judgement where there is no predefined solution."
+ },
+ {
+  "text": "A DSS typically includes:",
+  "options": [
+   "Receipt printers and barcode scanners",
+   "Only fixed weekly reports",
+   "A customer complaints log",
+   "Statistical analysis, forecasting models and optimisation techniques"
+  ],
+  "answerIndex": 3,
+  "explanation": "These analytical tools support \"what if\" analysis."
+ },
+ {
+  "text": "An EIS presents information mainly through:",
+  "options": [
+   "Detailed transaction lists",
+   "Dashboards and graphical summaries of key indicators",
+   "Rule-based question and answer sessions",
+   "Raw database tables"
+  ],
+  "answerIndex": 1,
+  "explanation": "Executives need complex data accessible at a glance."
+ },
+ {
+  "text": "The two components that define an expert system are:",
+  "options": [
+   "A knowledge base and an inference engine",
+   "A dashboard and a report generator",
+   "A transaction log and a receipt printer",
+   "A sales pipeline and a customer profile"
+  ],
+  "answerIndex": 0,
+  "explanation": "The inference engine applies the knowledge base to a specific case."
+ },
+ {
+  "text": "A system that asks a clinician about symptoms and suggests possible diagnoses is a:",
+  "options": [
+   "Transaction processing system",
+   "Executive information system",
+   "Customer relationship management system",
+   "Expert system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It mimics the reasoning of a human expert."
+ },
+ {
+  "text": "Which is NOT a typical feature of a Knowledge Management System?",
+  "options": [
+   "Processing fee payments at the counter",
+   "Collaboration tools for sharing documents",
+   "Central knowledge repositories",
+   "Search facilities for retrieving material"
+  ],
+  "answerIndex": 0,
+  "explanation": "Recording payments is the job of a TPS."
+ },
+ {
+  "text": "ERP systems promote consistency and reduce duplication mainly because they:",
+  "options": [
+   "Are used only by executives",
+   "Use a centralised database shared by all modules",
+   "Do not store data",
+   "Run on paper forms"
+  ],
+  "answerIndex": 1,
+  "explanation": "All departments work from the same numbers."
+ },
+ {
+  "text": "The benefit of ERP in the fee payment scenario is that the same payment:",
+  "options": [
+   "Is printed twice for safety",
+   "Is sent to the Vice Chancellor's dashboard only",
+   "Is deleted after a week",
+   "Appears in the accounting ledger without being keyed in a second time"
+  ],
+  "answerIndex": 3,
+  "explanation": "Integration removes double entry."
+ },
+ {
+  "text": "A CRM system maintains:",
+  "options": [
+   "Production schedules for the factory",
+   "Expert rules for medical diagnosis",
+   "Customer profiles, purchase history and communication preferences",
+   "Only the general ledger"
+  ],
+  "answerIndex": 2,
+  "explanation": "CRM manages the organisation's relationships with customers."
+ },
+ {
+  "text": "In a university, CRM technology is increasingly used to manage relationships with:",
+  "options": [
+   "Server hardware",
+   "Prospective students and alumni",
+   "Building contractors only",
+   "Examination timetables"
+  ],
+  "answerIndex": 1,
+  "explanation": "It tracks interactions with people the university serves."
+ },
+ {
+  "text": "In the classroom scenario, which system makes sure no further fee reminder is sent to a student who has paid?",
+  "options": [
+   "TPS",
+   "EIS",
+   "CRM",
+   "DSS"
+  ],
+  "answerIndex": 2,
+  "explanation": "The CRM records the student's status and communication history."
+ },
+ {
+  "text": "The lesson of the \"one transaction, six systems\" scenario is that an analyst must understand:",
+  "options": [
+   "Integration and not only individual screens",
+   "Only the receipt printer",
+   "Only the top-level dashboard",
+   "Programming languages"
+  ],
+  "answerIndex": 0,
+  "explanation": "One transaction flows through many connected systems."
+ },
+ {
+  "text": "The analyst is described as both a detective and an architect. The detective part involves:",
+  "options": [
+   "Writing the program code",
+   "Buying the hardware",
+   "Training the end users",
+   "Understanding the problem and identifying what users really need"
+  ],
+  "answerIndex": 3,
+  "explanation": "The architect part then designs the solution."
+ },
+ {
+  "text": "Which is one of the primary purposes of systems analysis and design?",
+  "options": [
+   "Choosing the cheapest computer",
+   "Avoiding contact with users",
+   "Replacing managers with software",
+   "Understanding user needs so expectations are met rather than guessed at"
+  ],
+  "answerIndex": 3,
+  "explanation": "The other purposes include identifying problems, designing solutions and supporting goals."
+ },
+ {
+  "text": "What are the five stages in the scope of systems analysis and design?",
+  "options": [
+   "Planning, analysis, design, implementation, and testing and maintenance",
+   "Coding, compiling, linking, running and debugging",
+   "Input, process, output, storage and feedback",
+   "Request, approval, purchase, delivery and payment"
+  ],
+  "answerIndex": 0,
+  "explanation": "The scope covers the entire life of a system."
+ },
+ {
+  "text": "In which stage do analysts assess technical and financial feasibility and define the scope?",
+  "options": [
+   "Planning",
+   "Design",
+   "Implementation",
+   "Maintenance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Planning decides whether and what to build."
+ },
+ {
+  "text": "Creating workflows, data models and user interface blueprints that guide developers happens in:",
+  "options": [
+   "Planning",
+   "Analysis",
+   "Design",
+   "Maintenance"
+  ],
+  "answerIndex": 2,
+  "explanation": "Design turns requirements into detailed blueprints."
+ },
+ {
+  "text": "Installing self-service kiosks and writing the code that runs them belongs to:",
+  "options": [
+   "Planning",
+   "Analysis",
+   "Feasibility",
+   "Implementation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Implementation turns designs into a working system."
+ },
+ {
+  "text": "Which of the following is a benefit of good systems analysis and design?",
+  "options": [
+   "More expensive rework later",
+   "Reduced costs because problems are found early",
+   "Less collaboration between teams",
+   "Systems that are harder to update"
+  ],
+  "answerIndex": 1,
+  "explanation": "Finding issues early prevents costly rework."
+ },
+ {
+  "text": "The university online registration failure described in the notes was caused by:",
+  "options": [
+   "Insufficient attention to scalability during design",
+   "Poor programming by students",
+   "A shortage of printers",
+   "Too many security features"
+  ],
+  "answerIndex": 0,
+  "explanation": "Performance testing under peak load would have prevented it."
+ },
+ {
+  "text": "What do the three failures in the notes have in common?",
+  "options": [
+   "Each was caused by weak analysis rather than bad programming",
+   "Each was caused by hardware faults",
+   "Each was caused by hackers",
+   "Each was caused by power cuts"
+  ],
+  "answerIndex": 0,
+  "explanation": "A load never measured, a user never consulted, a public never persuaded."
+ },
+ {
+  "text": "The public transport payment system failed mainly because analysts underestimated:",
+  "options": [
+   "The speed of the servers",
+   "The number of programmers needed",
+   "The need for public awareness and an adoption strategy",
+   "The cost of printing tickets"
+  ],
+  "answerIndex": 2,
+  "explanation": "Comprehensive analysis includes user behaviour and external factors."
+ },
+ {
+  "text": "The main responsibility of a system analyst is to:",
+  "options": [
+   "Write all the program code alone",
+   "Make certain the system meets users' needs and aligns with business objectives",
+   "Repair broken computers",
+   "Approve the organisation's budget"
+  ],
+  "answerIndex": 1,
+  "explanation": "The analyst bridges the business world and the technical team."
+ },
+ {
+  "text": "Requirements that must be inferred from the business context or user behaviour are called:",
+  "options": [
+   "Explicit requirements",
+   "Technical requirements",
+   "Legal requirements",
+   "Implicit requirements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Explicit requirements are directly stated; implicit ones must be inferred."
+ },
+ {
+  "text": "Which diagram shows how entities such as students, courses and payments relate to one another?",
+  "options": [
+   "Data Flow Diagram",
+   "Gantt chart",
+   "Organisation chart",
+   "Entity Relationship Diagram"
+  ],
+  "answerIndex": 3,
+  "explanation": "ERDs directly support database design."
+ },
+ {
+  "text": "Which diagram shows how data move through a system and is easy for non-technical stakeholders to follow?",
+  "options": [
+   "Entity Relationship Diagram",
+   "Network diagram",
+   "Data Flow Diagram",
+   "Class diagram"
+  ],
+  "answerIndex": 2,
+  "explanation": "A DFD visualises the flow of data between processes."
+ },
+ {
+  "text": "Economic feasibility asks whether:",
+  "options": [
+   "The system can be built with available technology",
+   "The system complies with the law",
+   "The project is financially worthwhile",
+   "Staff will use the system"
+  ],
+  "answerIndex": 2,
+  "explanation": "It weighs costs against benefits."
+ },
+ {
+  "text": "Legal feasibility asks whether:",
+  "options": [
+   "The project fits the budget",
+   "The system complies with the relevant laws and regulations",
+   "The technology exists",
+   "The users like the interface"
+  ],
+  "answerIndex": 1,
+  "explanation": "Compliance must be confirmed before committing to the project."
+ },
+ {
+  "text": "Testing that confirms the system meets business needs and is ready for deployment is:",
+  "options": [
+   "Unit testing",
+   "User acceptance testing",
+   "Integration testing",
+   "Load testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Users confirm the system does what the business requires."
+ },
+ {
+  "text": "During implementation, which task does the analyst typically help with?",
+  "options": [
+   "Designing the company logo",
+   "Setting staff salaries",
+   "Data migration from the old system to the new one",
+   "Writing the marketing slogan"
+  ],
+  "answerIndex": 2,
+  "explanation": "Analysts support migration, configuration, training and transition."
+ },
+ {
+  "text": "Which skill means translating technical concepts into language business stakeholders understand?",
+  "options": [
+   "Technical proficiency",
+   "Communication",
+   "Time management",
+   "Data entry"
+  ],
+  "answerIndex": 1,
+  "explanation": "Clear speaking and writing are central to the analyst's role."
+ },
+ {
+  "text": "According to the notes, does an analyst need to write the code?",
+  "options": [
+   "Yes, the analyst writes all the code",
+   "No, and technology knowledge is not needed",
+   "No, but must understand the constraints and capabilities of the technology",
+   "Only for the database"
+  ],
+  "answerIndex": 2,
+  "explanation": "Technical proficiency is about understanding, not necessarily coding."
+ },
+ {
+  "text": "In the \"day in the life\" example, why does the analyst log the wrong-balance incident but not fix it immediately?",
+  "options": [
+   "Because fixing faults is not the analyst's concern",
+   "Because the incident is not important",
+   "Because the printer must be replaced first",
+   "To first find out whether it is a data problem or a logic problem"
+  ],
+  "answerIndex": 3,
+  "explanation": "Diagnose the cause before changing anything."
+ },
+ {
+  "text": "What does the \"day in the life of a system analyst\" example show most clearly?",
+  "options": [
+   "Analysts spend the whole day programming",
+   "Analysts never talk to users",
+   "Analysts only work with hardware",
+   "Most of the work involves people, questions and written evidence rather than computers"
+  ],
+  "answerIndex": 3,
+  "explanation": "Analysis is mainly about understanding people and processes."
+ }
+]

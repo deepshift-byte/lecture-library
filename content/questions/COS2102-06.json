@@ -1,0 +1,1047 @@
+[
+ {
+  "text": "Which of the following is NOT a benefit of using coding standards?",
+  "options": [
+   "Improved readability",
+   "Enhanced maintainability",
+   "Uniformity in coding style",
+   "Faster system performance"
+  ],
+  "answerIndex": 3,
+  "explanation": "Coding standards give consistency, readability and maintainability, not speed."
+ },
+ {
+  "text": "A developer names a variable x instead of total_price. Which best practice has been ignored?",
+  "options": [
+   "Meaningful names",
+   "Modular code",
+   "Commenting",
+   "Line length"
+  ],
+  "answerIndex": 0,
+  "explanation": "Descriptive names make code self documenting."
+ },
+ {
+  "text": "What does PEP 8 provide for Python programming?",
+  "options": [
+   "A style guide",
+   "Security protocols",
+   "Unit testing tools",
+   "Debugging techniques"
+  ],
+  "answerIndex": 0,
+  "explanation": "PEP 8 is the official Python style guide."
+ },
+ {
+  "text": "Which method is NOT commonly used for training users?",
+  "options": [
+   "Hands on sessions",
+   "Automated testing tools",
+   "Online tutorials",
+   "User manuals"
+  ],
+  "answerIndex": 1,
+  "explanation": "The three training methods are hands on sessions, online tutorials and manuals."
+ },
+ {
+  "text": "A registration system goes live the day after training ends and users are immediately stranded. What was missing?",
+  "options": [
+   "A support arrangement after training",
+   "A user manual",
+   "More hands on sessions",
+   "Beta testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Support after go live is part of training."
+ },
+ {
+  "text": "Which type of testing is primarily conducted by developers?",
+  "options": [
+   "System testing",
+   "Integration testing",
+   "User acceptance testing",
+   "Unit testing"
+  ],
+  "answerIndex": 3,
+  "explanation": "Developers test their own components in isolation."
+ },
+ {
+  "text": "What type of testing checks how modules interact with one another?",
+  "options": [
+   "Unit testing",
+   "System testing",
+   "Integration testing",
+   "Smoke testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Integration testing checks data flow between modules."
+ },
+ {
+  "text": "What is the main goal of user acceptance testing?",
+  "options": [
+   "Validating the system against user requirements",
+   "Testing under extreme load",
+   "Detecting interface issues between modules",
+   "Testing internal code structures"
+  ],
+  "answerIndex": 0,
+  "explanation": "UAT checks business, not technical, requirements."
+ },
+ {
+  "text": "A bug found by users after release costs far more to fix than the same bug found during unit testing. This is because:",
+  "options": [
+   "Users report bugs badly",
+   "The cost of fixing a defect rises the later it is found",
+   "Unit tests are cheaper to write",
+   "Developers work faster early on"
+  ],
+  "answerIndex": 1,
+  "explanation": "Late defects require more rework."
+ },
+ {
+  "text": "What is the primary focus of black box testing?",
+  "options": [
+   "Verifying internal code logic",
+   "Testing outputs based on various inputs",
+   "Testing modules in isolation",
+   "Ensuring code follows standards"
+  ],
+  "answerIndex": 1,
+  "explanation": "The tester sees no internal code."
+ },
+ {
+  "text": "A tester is given the payment gateway interface specification but not its source code. This tester is doing:",
+  "options": [
+   "Gray box testing",
+   "Black box testing",
+   "White box testing",
+   "Smoke testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Partial knowledge of interfaces is gray box."
+ },
+ {
+  "text": "Which testing type combines elements of black box and white box testing?",
+  "options": [
+   "Unit testing",
+   "Gray box testing",
+   "Regression testing",
+   "Integration testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gray box uses partial knowledge."
+ },
+ {
+  "text": "What is the primary purpose of regression testing?",
+  "options": [
+   "To verify new changes have not introduced bugs",
+   "To confirm the system meets user requirements",
+   "To test performance under load",
+   "To validate individual components"
+  ],
+  "answerIndex": 0,
+  "explanation": "It protects functionality that already worked."
+ },
+ {
+  "text": "A team adds an online reservation feature and borrowing stops working. Which type of testing should have caught this?",
+  "options": [
+   "Unit testing",
+   "Smoke testing",
+   "Security testing",
+   "Regression testing"
+  ],
+  "answerIndex": 3,
+  "explanation": "Re-running existing tests after a change catches this."
+ },
+ {
+  "text": "In which stage is smoke testing typically performed?",
+  "options": [
+   "After bug fixes only",
+   "Just before release",
+   "Immediately after a new build",
+   "During user acceptance testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Smoke testing is a quick sanity check of a new build."
+ },
+ {
+  "text": "Which type of testing evaluates the system under heavy traffic or stress conditions?",
+  "options": [
+   "Performance testing",
+   "Security testing",
+   "Unit testing",
+   "Regression testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It checks load and scalability."
+ },
+ {
+  "text": "A hospital system must prove that patient records are encrypted and unreachable by unauthorised users. This calls for:",
+  "options": [
+   "Performance testing",
+   "Smoke testing",
+   "Security testing",
+   "Alpha testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Security testing checks vulnerabilities and unauthorised access."
+ },
+ {
+  "text": "What is the difference between alpha and beta testing?",
+  "options": [
+   "Alpha is external, beta is internal",
+   "Alpha is internal, beta uses a limited group of external users",
+   "Alpha tests code, beta tests hardware",
+   "There is no difference"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alpha is in house; beta is with external users."
+ },
+ {
+  "text": "What does modular code help achieve?",
+  "options": [
+   "Faster runtime performance",
+   "Easier testing and maintenance",
+   "Better graphics",
+   "Reduced system requirements"
+  ],
+  "answerIndex": 1,
+  "explanation": "Smaller modules are easier to test and expand."
+ },
+ {
+  "text": "A test case written after the test has been run is unreliable because:",
+  "options": [
+   "It takes longer",
+   "The expected result can be adjusted to match whatever happened",
+   "It cannot be repeated",
+   "It is not documented"
+  ],
+  "answerIndex": 1,
+  "explanation": "Test cases are written beforehand to prevent rationalising."
+ },
+ {
+  "text": "According to the chapter, a system that works perfectly but that nobody was trained to operate has:",
+  "options": [
+   "Succeeded",
+   "Partially succeeded",
+   "Saved money",
+   "Failed just as completely as one never finished"
+  ],
+  "answerIndex": 3,
+  "explanation": "Training matters as much as working code."
+ },
+ {
+  "text": "Coding standards are:",
+  "options": [
+   "Guidelines developers follow so code is consistent, readable and maintainable",
+   "Hardware specifications",
+   "Testing tools",
+   "Project budgets"
+  ],
+  "answerIndex": 0,
+  "explanation": "They help others understand and change code."
+ },
+ {
+  "text": "Why does consistency matter in coding standards?",
+  "options": [
+   "It makes code run faster",
+   "It enforces uniformity no matter who writes the code",
+   "It removes the need for testing",
+   "It hides the code"
+  ],
+  "answerIndex": 1,
+  "explanation": "Uniform code is easier to maintain."
+ },
+ {
+  "text": "Readability in code is improved by:",
+  "options": [
+   "Very short variable names",
+   "No comments at all",
+   "Meaningful variable names, clear indentation and proper formatting",
+   "Putting all code on one line"
+  ],
+  "answerIndex": 2,
+  "explanation": "Well organised code is quicker to understand."
+ },
+ {
+  "text": "Maintainability means code is:",
+  "options": [
+   "Impossible to change",
+   "Written once and never read",
+   "Hidden from other developers",
+   "Easier to debug, test and extend"
+  ],
+  "answerIndex": 3,
+  "explanation": "Clear code supports future change."
+ },
+ {
+  "text": "In an e commerce website, separate modules for authentication, catalogue and orders illustrate:",
+  "options": [
+   "Writing modular code",
+   "Commenting code",
+   "Meaningful names",
+   "Following line length rules"
+  ],
+  "answerIndex": 0,
+  "explanation": "Modules keep code organised."
+ },
+ {
+  "text": "A comment explaining why a particular discount algorithm was chosen illustrates:",
+  "options": [
+   "Meaningful naming",
+   "Commenting complex logic and decisions",
+   "Smoke testing",
+   "Regression testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Comments explain non obvious decisions."
+ },
+ {
+  "text": "Code whose names make its purpose clear without extra explanation is called:",
+  "options": [
+   "Obfuscated code",
+   "Legacy code",
+   "Self documenting code",
+   "Machine code"
+  ],
+  "answerIndex": 2,
+  "explanation": "Descriptive names document the code."
+ },
+ {
+  "text": "Which style guide applies to Java?",
+  "options": [
+   "PEP 8",
+   "Airbnb JavaScript Style Guide",
+   "Google Java Style Guide",
+   "Material Design"
+  ],
+  "answerIndex": 2,
+  "explanation": "Google publishes guidelines for clean Java."
+ },
+ {
+  "text": "The Airbnb style guide is for which language?",
+  "options": [
+   "JavaScript",
+   "Python",
+   "Java",
+   "C++"
+  ],
+  "answerIndex": 0,
+  "explanation": "It encourages clarity and consistency in JavaScript."
+ },
+ {
+  "text": "In PEP 8, variables and functions are named in:",
+  "options": [
+   "CamelCase",
+   "snake_case",
+   "UPPERCASE",
+   "kebab-case"
+  ],
+  "answerIndex": 1,
+  "explanation": "Class names use CamelCase."
+ },
+ {
+  "text": "In PEP 8, class names use:",
+  "options": [
+   "snake_case",
+   "lowercase only",
+   "CamelCase",
+   "numbers only"
+  ],
+  "answerIndex": 2,
+  "explanation": "For example StudentRecord."
+ },
+ {
+  "text": "PEP 8 recommends how many spaces per indentation level?",
+  "options": [
+   "Two",
+   "Eight",
+   "Four",
+   "One"
+  ],
+  "answerIndex": 2,
+  "explanation": "Four spaces per level."
+ },
+ {
+  "text": "PEP 8 limits lines to:",
+  "options": [
+   "Seventy nine characters",
+   "Forty characters",
+   "One hundred and twenty characters",
+   "No limit"
+  ],
+  "answerIndex": 0,
+  "explanation": "This keeps code readable in narrow windows."
+ },
+ {
+  "text": "Which variable name follows PEP 8 best?",
+  "options": [
+   "total_price",
+   "TotalPrice",
+   "x",
+   "TOTALprice"
+  ],
+  "answerIndex": 0,
+  "explanation": "Variables use snake_case and are descriptive."
+ },
+ {
+  "text": "Proper training of users mainly:",
+  "options": [
+   "Removes the need for testing",
+   "Makes the system faster",
+   "Increases confidence, reduces errors and encourages adoption",
+   "Replaces the support team"
+  ],
+  "answerIndex": 2,
+  "explanation": "Even good systems fail if users can't use them."
+ },
+ {
+  "text": "Students practising course registration in a test environment before go live is an example of:",
+  "options": [
+   "Hands on training",
+   "A user manual",
+   "Beta testing",
+   "Regression testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users practise in a controlled environment."
+ },
+ {
+  "text": "Self paced instructional videos that staff can watch when they have time are:",
+  "options": [
+   "Hands on sessions",
+   "User manuals",
+   "Online tutorials and webinars",
+   "Smoke tests"
+  ],
+  "answerIndex": 2,
+  "explanation": "They can be accessed at any time."
+ },
+ {
+  "text": "A guide with step by step instructions for adding products and updating stock is:",
+  "options": [
+   "A webinar",
+   "A user manual",
+   "A test case",
+   "A style guide"
+  ],
+  "answerIndex": 1,
+  "explanation": "Manuals can be printed or digital."
+ },
+ {
+  "text": "Which training element is most often forgotten?",
+  "options": [
+   "Live sessions",
+   "Online guides",
+   "Support after training ends",
+   "Manuals"
+  ],
+  "answerIndex": 2,
+  "explanation": "Users are stranded when they need help most."
+ },
+ {
+  "text": "In the registration training example, which element was provided after training ends?",
+  "options": [
+   "More exams",
+   "A new system",
+   "Removal of the portal",
+   "A support team users can contact"
+  ],
+  "answerIndex": 3,
+  "explanation": "Support continues after go live."
+ },
+ {
+  "text": "Unit testing involves:",
+  "options": [
+   "Testing the whole system with real users",
+   "Testing how modules interact",
+   "Testing individual components or functions in isolation",
+   "Testing under heavy load"
+  ],
+  "answerIndex": 2,
+  "explanation": "It verifies each part performs as expected."
+ },
+ {
+  "text": "Why is unit testing important?",
+  "options": [
+   "It identifies bugs early when they are cheapest to fix",
+   "It replaces all other testing",
+   "It is done by end users",
+   "It tests the whole system"
+  ],
+  "answerIndex": 0,
+  "explanation": "Early detection saves cost."
+ },
+ {
+  "text": "A unit test on a login function would check:",
+  "options": [
+   "The payment gateway updates orders",
+   "Two thousand users can log in at once",
+   "Valid credentials are accepted and invalid ones rejected",
+   "Students like the colour scheme"
+  ],
+  "answerIndex": 2,
+  "explanation": "Unit tests check one function's behaviour."
+ },
+ {
+  "text": "Checking that a placed order is passed to the payment module and the confirmation updates the order status is:",
+  "options": [
+   "Unit testing",
+   "Integration testing",
+   "Smoke testing",
+   "Alpha testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "It tests interaction between modules."
+ },
+ {
+  "text": "Integration testing detects issues in:",
+  "options": [
+   "Variable naming",
+   "Colour schemes",
+   "Hardware purchasing",
+   "Data flow, dependencies and interactions between modules"
+  ],
+  "answerIndex": 3,
+  "explanation": "It confirms components work together."
+ },
+ {
+  "text": "System testing involves:",
+  "options": [
+   "Testing one function",
+   "Testing with no requirements",
+   "Writing code",
+   "Testing the entire system against the required specifications"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is the final step before deployment to production."
+ },
+ {
+  "text": "User acceptance testing is normally:",
+  "options": [
+   "The first test written",
+   "Done only by developers",
+   "Done after retirement",
+   "The last phase of testing before release"
+  ],
+  "answerIndex": 3,
+  "explanation": "Real users confirm the system meets their needs."
+ },
+ {
+  "text": "Why does UAT surface problems developers miss?",
+  "options": [
+   "Users try real world things a developer would never think to try",
+   "Users are better programmers",
+   "Developers never test",
+   "UAT uses special hardware"
+  ],
+  "answerIndex": 0,
+  "explanation": "Real conditions reveal real problems."
+ },
+ {
+  "text": "In the library UAT example, who decides whether the system is accepted?",
+  "options": [
+   "The development team",
+   "The users",
+   "The project manager alone",
+   "The hardware vendor"
+  ],
+  "answerIndex": 1,
+  "explanation": "Acceptance is a decision made by users."
+ },
+ {
+  "text": "In the library UAT, a student searching, borrowing and returning a book is:",
+  "options": [
+   "A unit test",
+   "A user acceptance scenario",
+   "A smoke test",
+   "White box testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Real users test real tasks."
+ },
+ {
+  "text": "The second way of classifying testing (black, white, gray box) asks:",
+  "options": [
+   "How long testing takes",
+   "How many testers are used",
+   "Which language is used",
+   "How much of the internal code the tester can see"
+  ],
+  "answerIndex": 3,
+  "explanation": "Visibility of internals defines the box type."
+ },
+ {
+  "text": "In white box testing, the tester has:",
+  "options": [
+   "Full access to the code and design documents",
+   "No knowledge of the code",
+   "Only the interface specification",
+   "Only user manuals"
+  ],
+  "answerIndex": 0,
+  "explanation": "White box tests internal logic."
+ },
+ {
+  "text": "Black box testing is typically done by:",
+  "options": [
+   "Only the original developer",
+   "Quality assurance teams and end users",
+   "Database administrators only",
+   "Hardware engineers"
+  ],
+  "answerIndex": 1,
+  "explanation": "Testers verify outputs without seeing code."
+ },
+ {
+  "text": "White box testing is typically used during:",
+  "options": [
+   "User acceptance testing only",
+   "Unit testing and integration testing",
+   "Beta testing only",
+   "Training"
+  ],
+  "answerIndex": 1,
+  "explanation": "Developers test internal structures."
+ },
+ {
+  "text": "Black box testing is typically used during:",
+  "options": [
+   "Unit testing only",
+   "Code review only",
+   "Requirements gathering",
+   "System testing and user acceptance testing"
+  ],
+  "answerIndex": 3,
+  "explanation": "It focuses on inputs and outputs."
+ },
+ {
+  "text": "Gray box testing is typically used during:",
+  "options": [
+   "Unit testing only",
+   "Integration testing and system testing",
+   "Training",
+   "Requirements gathering"
+  ],
+  "answerIndex": 1,
+  "explanation": "It tests interactions with partial knowledge."
+ },
+ {
+  "text": "Entering search terms on an e commerce site and checking the right products come back, without considering the backend, is:",
+  "options": [
+   "White box testing",
+   "Gray box testing",
+   "Black box testing",
+   "Unit testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only inputs and outputs are considered."
+ },
+ {
+  "text": "Verifying a product sorting algorithm by reviewing its actual logic is:",
+  "options": [
+   "White box testing",
+   "Black box testing",
+   "Gray box testing",
+   "Beta testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "The tester examines internal code."
+ },
+ {
+  "text": "Testing a payment gateway interaction with a known interface but no access to gateway internals is:",
+  "options": [
+   "White box testing",
+   "Black box testing",
+   "Gray box testing",
+   "Alpha testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Partial knowledge defines gray box."
+ },
+ {
+  "text": "Gray box testers often work on:",
+  "options": [
+   "Paint and colour choices",
+   "Training manuals",
+   "API integrations or security",
+   "Hardware purchasing"
+  ],
+  "answerIndex": 2,
+  "explanation": "They have partial code access."
+ },
+ {
+  "text": "Regression testing is essential after:",
+  "options": [
+   "Requirements gathering only",
+   "Training only",
+   "Any update or bug fix",
+   "The system is retired"
+  ],
+  "answerIndex": 2,
+  "explanation": "Changes can break existing features."
+ },
+ {
+  "text": "Smoke testing is often called:",
+  "options": [
+   "A sanity check",
+   "An acceptance test",
+   "A load test",
+   "A penetration test"
+  ],
+  "answerIndex": 0,
+  "explanation": "It confirms critical functions work at all."
+ },
+ {
+  "text": "Performance testing is especially important for an e commerce platform because:",
+  "options": [
+   "It has no users",
+   "It never changes",
+   "It has no database",
+   "It must handle high traffic on sale days"
+  ],
+  "answerIndex": 3,
+  "explanation": "Load and scalability matter at peaks."
+ },
+ {
+  "text": "Alpha testing is carried out:",
+  "options": [
+   "By external customers after release",
+   "In house by the internal QA team and developers at the end of system testing",
+   "By the government",
+   "Only during requirements"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alpha is internal."
+ },
+ {
+  "text": "Beta testing is carried out:",
+  "options": [
+   "By developers only",
+   "During unit testing",
+   "By a limited group of external users just before UAT or final release",
+   "After retirement"
+  ],
+  "answerIndex": 2,
+  "explanation": "External users give feedback on function and experience."
+ },
+ {
+  "text": "Why do students most often skip regression testing?",
+  "options": [
+   "It is illegal",
+   "Developers test what they changed, not what they didn't touch",
+   "It requires users",
+   "It is only for hardware"
+  ],
+  "answerIndex": 1,
+  "explanation": "Changes can break other modules through shared files or records."
+ },
+ {
+  "text": "A change in one module can break another through:",
+  "options": [
+   "Different colour themes",
+   "A shared file, a shared database record or a shared assumption",
+   "Using comments",
+   "Using meaningful names"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hidden connections cause regressions."
+ },
+ {
+  "text": "Security testing is used during:",
+  "options": [
+   "Integration and system testing, sometimes as part of UAT",
+   "Requirements gathering only",
+   "Training only",
+   "Retirement only"
+  ],
+  "answerIndex": 0,
+  "explanation": "It checks vulnerabilities and access."
+ },
+ {
+  "text": "According to Table 6.5, unit testing occurs:",
+  "options": [
+   "After release",
+   "During user acceptance",
+   "Only after bug fixes",
+   "During development, early"
+  ],
+  "answerIndex": 3,
+  "explanation": "Individual functions are tested first."
+ },
+ {
+  "text": "According to Table 6.5, regression testing is used:",
+  "options": [
+   "Only before coding starts",
+   "After code changes or bug fixes",
+   "Only by end users",
+   "Never in practice"
+  ],
+  "answerIndex": 1,
+  "explanation": "It ensures existing features still work."
+ },
+ {
+  "text": "Selecting the right testing type at each stage separates a system that works in the laboratory from one that works:",
+  "options": [
+   "Only on developer laptops",
+   "In the registry office on the busiest morning of the year",
+   "Only during training",
+   "Only offline"
+  ],
+  "answerIndex": 1,
+  "explanation": "Real conditions are the true test."
+ },
+ {
+  "text": "A test case is described as:",
+  "options": [
+   "A box for storing code",
+   "The unit of work in testing, written before testing starts",
+   "A training manual",
+   "A project charter"
+  ],
+  "answerIndex": 1,
+  "explanation": "It states input and expected result beforehand."
+ },
+ {
+  "text": "A test case must state:",
+  "options": [
+   "Only the tester's name",
+   "Only the date",
+   "The input and the expected result",
+   "Only the module name"
+  ],
+  "answerIndex": 2,
+  "explanation": "The outcome is compared with the expected result."
+ },
+ {
+  "text": "In Table 6.6, test U01 calculates fees with unit price 500, units 3, bursary true and expects 1350. What does this imply about the bursary?",
+  "options": [
+   "It doubles the fee",
+   "It has no effect",
+   "It makes the fee zero",
+   "It gives a 10 percent discount"
+  ],
+  "answerIndex": 3,
+  "explanation": "500 × 3 = 1500; 1350 is 90 percent of 1500."
+ },
+ {
+  "text": "In Table 6.6, U02 tests 0 units and expects 0 with no error. This kind of test checks:",
+  "options": [
+   "Peak load",
+   "User satisfaction",
+   "Security",
+   "A boundary or edge case"
+  ],
+  "answerIndex": 3,
+  "explanation": "Zero is a boundary value that often breaks code."
+ },
+ {
+  "text": "Test I01, \"enrolment writes to the fees module\", is at which level?",
+  "options": [
+   "Unit",
+   "Integration",
+   "System",
+   "Acceptance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It checks two modules working together."
+ },
+ {
+  "text": "Test P01 with two thousand concurrent users is:",
+  "options": [
+   "Unit testing",
+   "Performance testing",
+   "Regression testing",
+   "Alpha testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "It checks load handling."
+ },
+ {
+  "text": "Test A01, a real first year registering unaided in under six minutes, is:",
+  "options": [
+   "Acceptance testing",
+   "Unit testing",
+   "Smoke testing",
+   "White box testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "A real user validates usability."
+ },
+ {
+  "text": "Test R01, borrowing a book after adding reservations, is:",
+  "options": [
+   "Unit testing",
+   "Performance testing",
+   "Regression testing",
+   "Beta testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "It confirms an old feature still works after a change."
+ },
+ {
+  "text": "Test S01, a new student registering end to end with records appearing consistently in all tables, is:",
+  "options": [
+   "Unit testing",
+   "System testing",
+   "Integration testing only",
+   "Beta testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "It tests the full path through the whole system."
+ },
+ {
+  "text": "Implementation covers:",
+  "options": [
+   "Only writing code",
+   "Only buying hardware",
+   "Writing code, testing, training users and handing over with support",
+   "Only gathering requirements"
+  ],
+  "answerIndex": 2,
+  "explanation": "All are needed for a usable system."
+ },
+ {
+  "text": "The cost of fixing a defect:",
+  "options": [
+   "Rises the later it is found",
+   "Falls the later it is found",
+   "Is the same at every stage",
+   "Is zero after release"
+  ],
+  "answerIndex": 0,
+  "explanation": "Early testing is cheapest."
+ },
+ {
+  "text": "A team runs a quick check that a new build starts and users can log in before deeper tests. This is:",
+  "options": [
+   "Smoke testing",
+   "Regression testing",
+   "User acceptance testing",
+   "Beta testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It confirms the build is worth testing further."
+ },
+ {
+  "text": "Which testing level validates business requirements rather than technical ones?",
+  "options": [
+   "Unit testing",
+   "Integration testing",
+   "White box testing",
+   "User acceptance testing"
+  ],
+  "answerIndex": 3,
+  "explanation": "Users judge whether their needs are met."
+ },
+ {
+  "text": "A developer checks every branch of an if statement in a fee function. This is:",
+  "options": [
+   "White box unit testing",
+   "Black box acceptance testing",
+   "Beta testing",
+   "Performance testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It requires seeing the code."
+ },
+ {
+  "text": "A university releases a new portal to fifty volunteer students for feedback before launch. This is:",
+  "options": [
+   "Alpha testing",
+   "Unit testing",
+   "Beta testing",
+   "Smoke testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "A limited external group tests before release."
+ },
+ {
+  "text": "The QA team tests the whole portal internally at the end of system testing. This is:",
+  "options": [
+   "Beta testing",
+   "Alpha testing",
+   "Unit testing",
+   "Regression testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alpha testing is internal."
+ },
+ {
+  "text": "Checking that a results page loads within three seconds for 95 percent of requests is:",
+  "options": [
+   "A security test",
+   "A unit test",
+   "A performance test",
+   "A usability manual"
+  ],
+  "answerIndex": 2,
+  "explanation": "It measures behaviour under load."
+ },
+ {
+  "text": "Checking that a student cannot open another student's results by changing the URL is:",
+  "options": [
+   "Security testing",
+   "Performance testing",
+   "Smoke testing",
+   "Alpha testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It tests unauthorised access."
+ },
+ {
+  "text": "A style guide is:",
+  "options": [
+   "A database schema",
+   "A published document defining naming, indentation, line length and other conventions",
+   "A test plan",
+   "A training video"
+  ],
+  "answerIndex": 1,
+  "explanation": "It keeps code readable across a team."
+ },
+ {
+  "text": "In Activity 6.4, black, white or gray box choices should be justified by:",
+  "options": [
+   "What the tester can and cannot see",
+   "Who happens to be doing the test",
+   "How long the test takes",
+   "The colour of the interface"
+  ],
+  "answerIndex": 0,
+  "explanation": "Visibility, not job title, defines the box."
+ },
+ {
+  "text": "In Activity 6.5, after adding a fourth feature you rerun your original tests. This practices:",
+  "options": [
+   "Smoke testing",
+   "Alpha testing",
+   "Regression testing",
+   "Beta testing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Original tests check nothing was broken."
+ },
+ {
+  "text": "Why could an acceptance test not be written by a developer alone?",
+  "options": [
+   "Developers cannot write",
+   "Acceptance reflects users' own business needs and decision",
+   "It needs special hardware",
+   "It is illegal"
+  ],
+  "answerIndex": 1,
+  "explanation": "Users define what acceptable means."
+ },
+ {
+  "text": "Which is the correct order of the four testing levels?",
+  "options": [
+   "System, unit, acceptance, integration",
+   "Acceptance, system, integration, unit",
+   "Unit, integration, system, user acceptance",
+   "Integration, unit, acceptance, system"
+  ],
+  "answerIndex": 2,
+  "explanation": "Testing moves from small parts to the whole with real users."
+ }
+]

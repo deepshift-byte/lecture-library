@@ -1,0 +1,1069 @@
+[
+ {
+  "text": "A sponsor asks you to add two features, keep the same deadline and keep the same budget. What will actually happen?",
+  "options": [
+   "The project will absorb it",
+   "Quality will silently drop",
+   "The critical path will shorten",
+   "Float will increase"
+  ],
+  "answerIndex": 1,
+  "explanation": "If scope grows and time and cost cannot move, quality quietly gives way."
+ },
+ {
+  "text": "What is the primary purpose of project management in system development?",
+  "options": [
+   "To allocate resources effectively and achieve project goals",
+   "To delay project delivery",
+   "To reduce stakeholder involvement",
+   "To focus only on coding tasks"
+  ],
+  "answerIndex": 0,
+  "explanation": "It meets objectives within time, cost and quality constraints."
+ },
+ {
+  "text": "Which of the following is NOT a benefit of effective project management?",
+  "options": [
+   "Increased scope creep",
+   "Improved resource allocation",
+   "Mitigated risks",
+   "Timely delivery"
+  ],
+  "answerIndex": 0,
+  "explanation": "Good management controls scope creep rather than increasing it."
+ },
+ {
+  "text": "A Gantt chart for your project shows forty bars and everything looks equally urgent. What do you need next?",
+  "options": [
+   "A bigger chart",
+   "More milestones",
+   "A critical path analysis",
+   "A risk register"
+  ],
+  "answerIndex": 2,
+  "explanation": "CPM shows which tasks actually control the deadline."
+ },
+ {
+  "text": "What does a Gantt chart primarily display?",
+  "options": [
+   "Project risks and failures",
+   "Stakeholder roles",
+   "Financial reports",
+   "Tasks, durations, dependencies and progress"
+  ],
+  "answerIndex": 3,
+  "explanation": "It shows the schedule over time."
+ },
+ {
+  "text": "What is the critical path in project management?",
+  "options": [
+   "The sequence of non essential tasks",
+   "The longest sequence of tasks that determines the project duration",
+   "A timeline of the most expensive activities",
+   "Tasks that can be delayed safely"
+  ],
+  "answerIndex": 1,
+  "explanation": "The critical path sets the minimum completion time."
+ },
+ {
+  "text": "A task has O = 4, M = 6 and P = 14 days. Its expected time is:",
+  "options": [
+   "6 days",
+   "8 days",
+   "7 days",
+   "9 days"
+  ],
+  "answerIndex": 2,
+  "explanation": "(4 + 24 + 14) / 6 = 42 / 6 = 7."
+ },
+ {
+  "text": "Which project management tool uses optimistic, pessimistic and most likely time estimates?",
+  "options": [
+   "Gantt chart",
+   "PERT",
+   "CPM",
+   "Work breakdown structure"
+  ],
+  "answerIndex": 1,
+  "explanation": "PERT combines three estimates into one expected time."
+ },
+ {
+  "text": "Testing is on the critical path and is running late. Adding a second designer to the interface task, which has eight days of float, will:",
+  "options": [
+   "Save eight days",
+   "Save no days at all",
+   "Save four days",
+   "Shorten the critical path"
+  ],
+  "answerIndex": 1,
+  "explanation": "Speeding up a non critical task does not move the finish date."
+ },
+ {
+  "text": "What is scope creep?",
+  "options": [
+   "A reduction in scope due to budget constraints",
+   "The use of outdated tools",
+   "The addition of new requirements without proper management",
+   "Stakeholder disagreement on goals"
+  ],
+  "answerIndex": 2,
+  "explanation": "Features are added outside agreed scope without adjusting time or budget."
+ },
+ {
+  "text": "Which of the following best describes risk management?",
+  "options": [
+   "Assigning resources to non essential tasks",
+   "Completing tasks ahead of schedule",
+   "Identifying, assessing and mitigating project risks",
+   "Focusing only on budget constraints"
+  ],
+  "answerIndex": 2,
+  "explanation": "It deals with threats before they materialise."
+ },
+ {
+  "text": "A risk is rated low likelihood and low impact. According to the risk matrix, the correct response is to:",
+  "options": [
+   "Accept it and move on",
+   "Act now",
+   "Escalate to the sponsor",
+   "Cancel the project"
+  ],
+  "answerIndex": 0,
+  "explanation": "Low, low risks can be accepted and left alone."
+ },
+ {
+  "text": "What is a primary limitation of Gantt charts?",
+  "options": [
+   "They cannot show dependencies at all",
+   "They cannot handle long projects",
+   "They cannot show milestones",
+   "They do not display critical paths clearly"
+  ],
+  "answerIndex": 3,
+  "explanation": "A Gantt chart does not reveal which delay matters most."
+ },
+ {
+  "text": "Which of the following is an example of a technical risk in system development?",
+  "options": [
+   "Budget overruns",
+   "Failure of an API to integrate with the system",
+   "Stakeholder disagreements",
+   "Unclear project objectives"
+  ],
+  "answerIndex": 1,
+  "explanation": "Technology failures are technical risks."
+ },
+ {
+  "text": "Which risk management step involves creating strategies to minimise risks?",
+  "options": [
+   "Risk identification",
+   "Risk mitigation planning",
+   "Risk assessment",
+   "Risk review"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mitigation planning develops strategies to reduce or remove risk."
+ },
+ {
+  "text": "PERT and CPM are primarily used for:",
+  "options": [
+   "Budget allocation",
+   "Schedule planning and management",
+   "Risk identification",
+   "Stakeholder engagement"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both are scheduling tools."
+ },
+ {
+  "text": "In a Gantt chart, what does a milestone represent?",
+  "options": [
+   "A dependency between tasks",
+   "A significant event or checkpoint in the timeline",
+   "A delay in the project",
+   "A task needing more resources"
+  ],
+  "answerIndex": 1,
+  "explanation": "Milestones are shown as diamonds."
+ },
+ {
+  "text": "A university ERP project was abandoned after large cost overruns. The source notes attribute this mainly to:",
+  "options": [
+   "Absence of defined scope and stakeholder alignment",
+   "Faulty hardware",
+   "An unsuitable programming language",
+   "Too few developers"
+  ],
+  "answerIndex": 0,
+  "explanation": "It was attempted without structured project management."
+ },
+ {
+  "text": "A team writes a risk register at project start and never opens it again. Which step have they skipped?",
+  "options": [
+   "Monitoring",
+   "Identification",
+   "Assessment",
+   "Mitigation planning"
+  ],
+  "answerIndex": 0,
+  "explanation": "Risks must be tracked continuously."
+ },
+ {
+  "text": "You are told a task at the bottom of your work breakdown structure will take about three months. This tells you that:",
+  "options": [
+   "The project is large",
+   "The task is on the critical path",
+   "The estimate is optimistic",
+   "The task has not been broken down far enough"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bottom level items should be estimable in days by one person."
+ },
+ {
+  "text": "Project management is defined as the application of knowledge, skills, tools and techniques to:",
+  "options": [
+   "Writing code faster",
+   "Hardware procurement only",
+   "Marketing the finished system",
+   "Project activities in order to meet objectives within constraints"
+  ],
+  "answerIndex": 3,
+  "explanation": "Constraints include time, cost and quality."
+ },
+ {
+  "text": "Which three constraints squeeze every project at once?",
+  "options": [
+   "Hardware, software and network",
+   "Scope, time and cost",
+   "Users, managers and developers",
+   "Analysis, design and testing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Quality sits in the middle of these three."
+ },
+ {
+  "text": "In the project constraints model, quality represents:",
+  "options": [
+   "What users actually receive after scope, time and cost are balanced",
+   "The number of developers",
+   "The budget",
+   "The deadline"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stretch one side and another must give."
+ },
+ {
+  "text": "Scope in a project is:",
+  "options": [
+   "The project deadline",
+   "The project budget",
+   "The testing plan",
+   "Everything the system is agreed to do, and by implication everything it is not"
+  ],
+  "answerIndex": 3,
+  "explanation": "Scope defines what is in and out."
+ },
+ {
+  "text": "Which is one of the five benefits of managing a project well?",
+  "options": [
+   "Unlimited budget",
+   "No need for testing",
+   "Removal of stakeholders",
+   "Enhanced communication"
+  ],
+  "answerIndex": 3,
+  "explanation": "Everyone knows what is happening, late and coming next."
+ },
+ {
+  "text": "\"Better resource allocation\" means:",
+  "options": [
+   "More people are always hired",
+   "Time, budget and people are used where they produce the most value",
+   "Resources are allocated randomly",
+   "Only senior staff are used"
+  ],
+  "answerIndex": 1,
+  "explanation": "Resources go where they matter, not where they are free."
+ },
+ {
+  "text": "How does project management achieve timely delivery?",
+  "options": [
+   "By overtime at the end",
+   "A structured schedule shows what must finish before what",
+   "By removing testing",
+   "By ignoring dependencies"
+  ],
+  "answerIndex": 1,
+  "explanation": "Deadlines are met by planning, not by last minute overtime."
+ },
+ {
+  "text": "Risk mitigation as a project management benefit means:",
+  "options": [
+   "Problems are ignored until they happen",
+   "Risks are transferred to users",
+   "Problems are identified and dealt with early when still cheap",
+   "Testing is delayed"
+  ],
+  "answerIndex": 2,
+  "explanation": "Early handling keeps costs down."
+ },
+ {
+  "text": "Quality assurance as a benefit means the system meets:",
+  "options": [
+   "Standards the team settles for at the end",
+   "Standards set before work started",
+   "No standards",
+   "Only cost standards"
+  ],
+  "answerIndex": 1,
+  "explanation": "Defined processes protect agreed standards."
+ },
+ {
+  "text": "The Electronic Medical Records project succeeded mainly because:",
+  "options": [
+   "It used a new programming language",
+   "It had no stakeholders",
+   "It skipped testing",
+   "The team used Gantt charts and formal risk management"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rigorous project management produced on time delivery."
+ },
+ {
+  "text": "The key lesson from comparing the medical records and ERP projects is that:",
+  "options": [
+   "ERP systems cannot be built",
+   "Most system projects fail for management reasons rather than technical ones",
+   "Medical records are simple",
+   "Technology always decides success"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both kinds of system are mature; management made the difference."
+ },
+ {
+  "text": "Which tool shows when things happen?",
+  "options": [
+   "The Gantt chart",
+   "PERT",
+   "CPM",
+   "The risk register"
+  ],
+  "answerIndex": 0,
+  "explanation": "PERT estimates duration and CPM finds the controlling tasks."
+ },
+ {
+  "text": "Which tool identifies which tasks the deadline actually depends on?",
+  "options": [
+   "Gantt chart",
+   "PERT",
+   "CPM",
+   "Work breakdown structure"
+  ],
+  "answerIndex": 2,
+  "explanation": "The critical path controls the finish date."
+ },
+ {
+  "text": "Before Gantt, PERT or CPM can be used, the project must be:",
+  "options": [
+   "Fully coded",
+   "Broken into pieces small enough to estimate",
+   "Deployed",
+   "Tested"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is done with a work breakdown structure."
+ },
+ {
+  "text": "The top of a work breakdown structure names:",
+  "options": [
+   "The individual tasks",
+   "The project",
+   "The developers",
+   "The test cases"
+  ],
+  "answerIndex": 1,
+  "explanation": "Then phases, then tasks below them."
+ },
+ {
+  "text": "You keep breaking down a work breakdown structure until each bottom item:",
+  "options": [
+   "Takes at least a month",
+   "Can be handed to one person and estimated in days",
+   "Involves the whole team",
+   "Has no dependencies"
+  ],
+  "answerIndex": 1,
+  "explanation": "Small items can be estimated reliably."
+ },
+ {
+  "text": "The upper section of the work breakdown structure usually forms part of:",
+  "options": [
+   "The user manual",
+   "The test report",
+   "The source code",
+   "The initial project description presented for approval"
+  ],
+  "answerIndex": 3,
+  "explanation": "It summarises phases and milestones for approval."
+ },
+ {
+  "text": "What are the four steps to build a Gantt chart?",
+  "options": [
+   "Plan, risk analyse, engineer, evaluate",
+   "Identify tasks, define durations, determine dependencies, visualise the schedule",
+   "Identify, assess, mitigate, monitor",
+   "Inception, elaboration, construction, transition"
+  ],
+  "answerIndex": 1,
+  "explanation": "These four steps produce the chart."
+ },
+ {
+  "text": "On a Gantt chart, overlapping bars show:",
+  "options": [
+   "Tasks that failed",
+   "Tasks that were cancelled",
+   "Budget overruns",
+   "Tasks that run in parallel"
+  ],
+  "answerIndex": 3,
+  "explanation": "E.g. database and interface design can proceed together."
+ },
+ {
+  "text": "On a Gantt chart, the longest bars show:",
+  "options": [
+   "Where the effort is concentrated",
+   "Which tasks are least important",
+   "The cheapest tasks",
+   "Completed milestones"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bar length reflects duration."
+ },
+ {
+  "text": "On a Gantt chart, diamonds represent:",
+  "options": [
+   "Risks",
+   "Dependencies",
+   "Milestones",
+   "Resources"
+  ],
+  "answerIndex": 2,
+  "explanation": "Milestones are checkpoints for sponsor approval."
+ },
+ {
+  "text": "In the e commerce Gantt example, which is a milestone?",
+  "options": [
+   "User research",
+   "Prototype approval",
+   "Database design",
+   "Frontend development"
+  ],
+  "answerIndex": 1,
+  "explanation": "Kickoff, prototype approval and final testing are milestones."
+ },
+ {
+  "text": "A dependency is:",
+  "options": [
+   "A risk with high impact",
+   "A milestone",
+   "An estimate of duration",
+   "A relationship where one task cannot start until another has finished"
+  ],
+  "answerIndex": 3,
+  "explanation": "Dependencies are shown with arrows on a Gantt chart."
+ },
+ {
+  "text": "Which software is mentioned for visualising a Gantt chart?",
+  "options": [
+   "A compiler",
+   "A web browser only",
+   "An antivirus program",
+   "Microsoft Project or a spreadsheet"
+  ],
+  "answerIndex": 3,
+  "explanation": "Any scheduling tool or spreadsheet can be used."
+ },
+ {
+  "text": "PERT stands for:",
+  "options": [
+   "Programme Evaluation and Review Technique",
+   "Project Estimation and Resource Tool",
+   "Planned Execution and Risk Testing",
+   "Process Engineering and Release Timing"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a statistical scheduling tool."
+ },
+ {
+  "text": "Why does PERT exist?",
+  "options": [
+   "To replace Gantt charts",
+   "To calculate budgets",
+   "To test code",
+   "Human beings are bad at single estimates"
+  ],
+  "answerIndex": 3,
+  "explanation": "It asks for three estimates instead of one."
+ },
+ {
+  "text": "In PERT, O stands for:",
+  "options": [
+   "Optimistic time",
+   "Overall time",
+   "Ordered time",
+   "Original time"
+  ],
+  "answerIndex": 0,
+  "explanation": "The best case when everything goes right."
+ },
+ {
+  "text": "In PERT, P stands for:",
+  "options": [
+   "Planned time",
+   "Pessimistic time",
+   "Probable time",
+   "Peak time"
+  ],
+  "answerIndex": 1,
+  "explanation": "The worst case when things go wrong."
+ },
+ {
+  "text": "The PERT expected time formula is:",
+  "options": [
+   "TE = (O + M + P) / 3",
+   "TE = (4O + M + P) / 6",
+   "TE = (O + 4M + P) / 6",
+   "TE = (O + 2M + P) / 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "The most likely value is weighted four times."
+ },
+ {
+  "text": "Why is M weighted four times in the PERT formula?",
+  "options": [
+   "It is always the largest",
+   "It is the most probable outcome",
+   "It is chosen by the sponsor",
+   "It removes uncertainty completely"
+  ],
+  "answerIndex": 1,
+  "explanation": "The extremes still pull the answer in their direction."
+ },
+ {
+  "text": "For route analysis, O = 5, M = 7, P = 10. TE is approximately:",
+  "options": [
+   "7 days",
+   "7.33 days",
+   "7.17 days",
+   "6.5 days"
+  ],
+  "answerIndex": 2,
+  "explanation": "(5 + 28 + 10) / 6 = 43 / 6."
+ },
+ {
+  "text": "In the route analysis example, why is TE larger than M?",
+  "options": [
+   "The formula corrects for things going wrong more often than unexpectedly right",
+   "Because of a calculation error",
+   "Because O was too small",
+   "Because M is always ignored"
+  ],
+  "answerIndex": 0,
+  "explanation": "The pessimistic tail pulls the estimate up."
+ },
+ {
+  "text": "A task has O = 2, M = 5, P = 8 days. Its expected time is:",
+  "options": [
+   "5 days",
+   "4 days",
+   "6 days",
+   "5.5 days"
+  ],
+  "answerIndex": 0,
+  "explanation": "(2 + 20 + 8) / 6 = 30 / 6 = 5."
+ },
+ {
+  "text": "A task has O = 3, M = 6, P = 15 days. Its expected time is:",
+  "options": [
+   "7 days",
+   "6 days",
+   "8 days",
+   "9 days"
+  ],
+  "answerIndex": 0,
+  "explanation": "(3 + 24 + 15) / 6 = 42 / 6 = 7."
+ },
+ {
+  "text": "A task has O = 6, M = 9, P = 18 days. Its expected time is:",
+  "options": [
+   "9 days",
+   "11 days",
+   "12 days",
+   "10 days"
+  ],
+  "answerIndex": 3,
+  "explanation": "(6 + 36 + 18) / 6 = 60 / 6 = 10."
+ },
+ {
+  "text": "A task has O = 1, M = 2, P = 9 days. Its expected time is:",
+  "options": [
+   "2 days",
+   "3 days",
+   "4 days",
+   "5 days"
+  ],
+  "answerIndex": 1,
+  "explanation": "(1 + 8 + 9) / 6 = 18 / 6 = 3."
+ },
+ {
+  "text": "A task has O = 10, M = 12, P = 20 days. Its expected time is:",
+  "options": [
+   "12 days",
+   "14 days",
+   "15 days",
+   "13 days"
+  ],
+  "answerIndex": 3,
+  "explanation": "(10 + 48 + 20) / 6 = 78 / 6 = 13."
+ },
+ {
+  "text": "CPM stands for:",
+  "options": [
+   "Cost Planning Model",
+   "Control Process Management",
+   "Critical Path Method",
+   "Central Project Matrix"
+  ],
+  "answerIndex": 2,
+  "explanation": "It identifies the tasks that control project duration."
+ },
+ {
+  "text": "Tasks on the critical path have:",
+  "options": [
+   "Unlimited float",
+   "No dependencies",
+   "Zero float",
+   "No duration"
+  ],
+  "answerIndex": 2,
+  "explanation": "If they slip a day, the project slips a day."
+ },
+ {
+  "text": "Float is:",
+  "options": [
+   "The amount a non critical task can be delayed without delaying the project",
+   "The project budget surplus",
+   "The number of extra staff",
+   "The time spent testing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only tasks off the critical path have float."
+ },
+ {
+  "text": "A critical task slips by three days. The project finish date will:",
+  "options": [
+   "Stay the same",
+   "Slip by three days",
+   "Move earlier",
+   "Slip by one day only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Critical tasks directly control completion."
+ },
+ {
+  "text": "Which statement about the critical path is true?",
+  "options": [
+   "It is the shortest path through the network",
+   "It contains only cheap tasks",
+   "It can be delayed freely",
+   "It is the longest path and sets the minimum possible completion time"
+  ],
+  "answerIndex": 3,
+  "explanation": "The project cannot finish sooner than its longest path."
+ },
+ {
+  "text": "Paths A–B–C take 12 days, A–D–C take 9 days, and A–E–C take 15 days. The critical path is:",
+  "options": [
+   "A–B–C",
+   "A–E–C",
+   "A–D–C",
+   "All of them"
+  ],
+  "answerIndex": 1,
+  "explanation": "The longest path, 15 days, is critical."
+ },
+ {
+  "text": "Using the paths A–B–C 12 days, A–D–C 9 days, A–E–C 15 days, the float on A–D–C is:",
+  "options": [
+   "3 days",
+   "6 days",
+   "9 days",
+   "0 days"
+  ],
+  "answerIndex": 1,
+  "explanation": "15 minus 9 equals 6."
+ },
+ {
+  "text": "Using the paths A–B–C 12 days, A–D–C 9 days, A–E–C 15 days, the minimum project duration is:",
+  "options": [
+   "9 days",
+   "12 days",
+   "36 days",
+   "15 days"
+  ],
+  "answerIndex": 3,
+  "explanation": "The critical path sets the minimum."
+ },
+ {
+  "text": "How does CPM help optimise resources?",
+  "options": [
+   "People can be moved from tasks with float onto at risk critical tasks",
+   "It hires extra staff automatically",
+   "It removes the need for testing",
+   "It reduces the budget"
+  ],
+  "answerIndex": 0,
+  "explanation": "Float is spare capacity that can be redeployed."
+ },
+ {
+  "text": "In the university registration CPM example, which task sits on the critical path?",
+  "options": [
+   "Interface colour scheme",
+   "Printing manuals",
+   "Training venue booking",
+   "Backend development"
+  ],
+  "answerIndex": 3,
+  "explanation": "Resources must prioritise the backend."
+ },
+ {
+  "text": "In the registration example, adding an extra tester while the backend is unfinished will:",
+  "options": [
+   "Not move the deadline by a single day",
+   "Halve the project time",
+   "Shorten the critical path",
+   "Remove the need for development"
+  ],
+  "answerIndex": 0,
+  "explanation": "Testing cannot start until development is complete."
+ },
+ {
+  "text": "Which tool is immediately readable by non technical stakeholders?",
+  "options": [
+   "CPM network",
+   "Gantt chart",
+   "PERT calculation",
+   "Risk matrix formula"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bars over a calendar are easy to read."
+ },
+ {
+  "text": "The strength of PERT is that it:",
+  "options": [
+   "Shows exactly where to add people",
+   "Is easiest to read for sponsors",
+   "Handles uncertainty honestly",
+   "Schedules tasks automatically"
+  ],
+  "answerIndex": 2,
+  "explanation": "It combines best, likely and worst cases."
+ },
+ {
+  "text": "A weakness of PERT is that it:",
+  "options": [
+   "Cannot handle uncertainty",
+   "Cannot be calculated",
+   "Ignores the most likely estimate",
+   "Only estimates duration and does not schedule"
+  ],
+  "answerIndex": 3,
+  "explanation": "Scheduling is done with Gantt and CPM."
+ },
+ {
+  "text": "PERT is especially useful for:",
+  "options": [
+   "Drawing organisation charts",
+   "Writing requirements",
+   "Estimating tasks the team has never done before",
+   "Recording risks"
+  ],
+  "answerIndex": 2,
+  "explanation": "Uncertainty is greatest for new tasks."
+ },
+ {
+  "text": "CPM is best used for:",
+  "options": [
+   "Deciding where to add people when time is short",
+   "Communicating to non technical sponsors",
+   "Estimating unknown tasks",
+   "Writing test cases"
+  ],
+  "answerIndex": 0,
+  "explanation": "It shows exactly where effort matters."
+ },
+ {
+  "text": "A weakness of CPM is that it is:",
+  "options": [
+   "Unable to find the longest path",
+   "Only for small projects",
+   "Only for budgeting",
+   "Harder for a sponsor to read at a glance"
+  ],
+  "answerIndex": 3,
+  "explanation": "Network diagrams are less intuitive than bars."
+ },
+ {
+  "text": "Risk management is the process of:",
+  "options": [
+   "Identifying, assessing and mitigating risks that may affect project success",
+   "Avoiding all projects",
+   "Removing stakeholders",
+   "Increasing scope"
+  ],
+  "answerIndex": 0,
+  "explanation": "It prevents failures and increases confidence."
+ },
+ {
+  "text": "Why does risk management increase stakeholder confidence?",
+  "options": [
+   "It guarantees no problems occur",
+   "It hides problems",
+   "Stakeholders trust a team that has a plan for what might go wrong",
+   "It shortens the project"
+  ],
+  "answerIndex": 2,
+  "explanation": "Visible planning builds trust."
+ },
+ {
+  "text": "A healthcare project adds pharmacy integration after work has started without adjusting time or budget. This is:",
+  "options": [
+   "Budget overrun",
+   "Technology failure",
+   "Stakeholder alignment",
+   "Scope creep"
+  ],
+  "answerIndex": 3,
+  "explanation": "Features were added outside the agreed scope."
+ },
+ {
+  "text": "An e commerce platform needs unanticipated server upgrades. This is an example of:",
+  "options": [
+   "Budget overrun",
+   "Scope creep",
+   "Stakeholder misalignment",
+   "Float"
+  ],
+  "answerIndex": 0,
+  "explanation": "The project consumes more money than allocated."
+ },
+ {
+  "text": "A university ERP suffers repeated database crashes. This is:",
+  "options": [
+   "Scope creep",
+   "Stakeholder misalignment",
+   "Technology failure",
+   "Schedule float"
+  ],
+  "answerIndex": 2,
+  "explanation": "Software or hardware does not perform as expected."
+ },
+ {
+  "text": "Administrators want cost saving features while users need usability features, and nobody resolves it. This is:",
+  "options": [
+   "Technology failure",
+   "Budget overrun",
+   "A milestone",
+   "Stakeholder misalignment"
+  ],
+  "answerIndex": 3,
+  "explanation": "Different stakeholders want incompatible things."
+ },
+ {
+  "text": "Which risk type is described as the most common and hardest to refuse?",
+  "options": [
+   "Technology failure",
+   "Scope creep",
+   "Budget overrun",
+   "Stakeholder misalignment"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each addition sounds reasonable on its own."
+ },
+ {
+  "text": "The defence against scope creep is:",
+  "options": [
+   "Saying no to every change",
+   "Accepting every change immediately",
+   "Formally assessing every change for its effect on time and cost before accepting it",
+   "Hiding changes from the sponsor"
+  ],
+  "answerIndex": 2,
+  "explanation": "Changes are allowed, but only with assessment."
+ },
+ {
+  "text": "What are the four steps of risk management in order?",
+  "options": [
+   "Planning, design, coding, testing",
+   "Identification, assessment, mitigation planning, monitoring",
+   "Assessment, identification, monitoring, mitigation",
+   "Mitigation, monitoring, identification, assessment"
+  ],
+  "answerIndex": 1,
+  "explanation": "Identify, assess, mitigate, monitor."
+ },
+ {
+  "text": "Risk identification commonly uses:",
+  "options": [
+   "Gantt charts only",
+   "Code reviews only",
+   "Brainstorming sessions or standard checklists",
+   "PERT formulas"
+  ],
+  "answerIndex": 2,
+  "explanation": "These pinpoint what could go wrong."
+ },
+ {
+  "text": "Risk assessment evaluates each risk according to:",
+  "options": [
+   "Its cost to fix only",
+   "Its likelihood and its impact",
+   "The person who raised it",
+   "Its alphabetical order"
+  ],
+  "answerIndex": 1,
+  "explanation": "This places it on the risk matrix."
+ },
+ {
+  "text": "How many cells does the risk matrix in the chapter have?",
+  "options": [
+   "Four",
+   "Nine",
+   "Six",
+   "Sixteen"
+  ],
+  "answerIndex": 1,
+  "explanation": "Three likelihood levels by three impact levels."
+ },
+ {
+  "text": "The value of the risk matrix is that it:",
+  "options": [
+   "Removes all risks",
+   "Turns a long list of worries into a few needing action now",
+   "Calculates expected time",
+   "Shows task durations"
+  ],
+  "answerIndex": 1,
+  "explanation": "It prioritises where to act."
+ },
+ {
+  "text": "In the digital payment example, security vulnerabilities were rated:",
+  "options": [
+   "High impact, medium likelihood: act now",
+   "Low impact, low likelihood: accept",
+   "Low impact, high likelihood: watch",
+   "No impact"
+  ],
+  "answerIndex": 0,
+  "explanation": "A breach would expose customer funds."
+ },
+ {
+  "text": "The mitigation for payment security risk in the example was:",
+  "options": [
+   "Launching without testing",
+   "Encryption and penetration testing before launch",
+   "Removing the payment feature",
+   "Insuring the developers"
+  ],
+  "answerIndex": 1,
+  "explanation": "The system launched securely."
+ },
+ {
+  "text": "A risk register is:",
+  "options": [
+   "A list of developers",
+   "A Gantt chart",
+   "A budget spreadsheet",
+   "A living document listing every risk with its assessment, mitigation and owner"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is reviewed at every project meeting."
+ },
+ {
+  "text": "A risk register written once and never opened again is described as:",
+  "options": [
+   "Best practice",
+   "Paperwork, not risk management",
+   "A critical path",
+   "A milestone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Registers must be living documents."
+ },
+ {
+  "text": "In Table 4.5, the mitigation for \"Students have no data bundles during registration week\" is:",
+  "options": [
+   "Freeze scope after design sign off",
+   "Provide a low bandwidth version and open campus labs",
+   "Pair every module with a second developer",
+   "Load test at three times expected peak"
+  ],
+  "answerIndex": 1,
+  "explanation": "The analyst owns this high, high risk."
+ },
+ {
+  "text": "In Table 4.5, the mitigation for \"Key developer leaves before integration\" is:",
+  "options": [
+   "Open campus labs",
+   "Run a trial migration",
+   "Enforce documentation standards and pair every module with a second developer",
+   "Freeze scope"
+  ],
+  "answerIndex": 2,
+  "explanation": "This reduces dependence on one person."
+ },
+ {
+  "text": "In Table 4.5, incomplete data migration is mitigated by:",
+  "options": [
+   "Hands on training",
+   "A full trial migration with reconciled record counts two weeks before go live",
+   "Standby server capacity",
+   "Routing requests to phase two"
+  ],
+  "answerIndex": 1,
+  "explanation": "The database administrator owns this risk."
+ },
+ {
+  "text": "In Table 4.5, faculties requesting extra report formats is handled by:",
+  "options": [
+   "Freezing scope after design sign off and routing new requests to phase two",
+   "Load testing",
+   "Pairing developers",
+   "Opening labs"
+  ],
+  "answerIndex": 0,
+  "explanation": "This controls scope creep."
+ },
+ {
+  "text": "Every risk in a register should have:",
+  "options": [
+   "No assigned person",
+   "A programming language",
+   "A Gantt bar",
+   "An owner responsible for the action"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ownership makes sure actions happen."
+ },
+ {
+  "text": "In Activity 4.4, if a sponsor gives you one extra developer, you should put them on:",
+  "options": [
+   "A task on the critical path",
+   "The task with the most float",
+   "Any task chosen at random",
+   "Documentation only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only critical tasks control the deadline."
+ }
+]
