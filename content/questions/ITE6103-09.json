@@ -1,0 +1,1201 @@
+[
+ {
+  "text": "The time taken to move the disk arm to the required track is called:",
+  "options": [
+   "Rotational delay",
+   "Seek time",
+   "Transfer time",
+   "Latency of the bus"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The SCAN algorithm is also known as the:",
+  "options": [
+   "Lift or elevator algorithm",
+   "Shortest job first algorithm",
+   "Banker's algorithm",
+   "Round robin algorithm"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which allocation method gives the best direct access but needs the file size to be known in advance?",
+  "options": [
+   "Linked",
+   "Indexed",
+   "Contiguous",
+   "Clustered"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In a free space bit vector, a bit set to one means the block is:",
+  "options": [
+   "Allocated",
+   "Damaged",
+   "Reserved for the operating system",
+   "Free"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In an access matrix, the rows represent:",
+  "options": [
+   "Objects",
+   "Users only",
+   "Domains",
+   "Access rights"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Rotational delay is the time taken for the:",
+  "options": [
+   "Arm to move",
+   "Beginning of the required sector to reach the head",
+   "Data to travel along the bus",
+   "Disk to be formatted"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The transfer time T for b bytes is given by:",
+  "options": [
+   "T = b + rN",
+   "T = b divided by r times N",
+   "T = rN divided by b",
+   "T = b times r times N"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The main risk of the shortest seek time first policy is:",
+  "options": [
+   "High head movement",
+   "Starvation of distant requests",
+   "Loss of data",
+   "Deadlock"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The C-SCAN policy differs from SCAN because it:",
+  "options": [
+   "Never reverses",
+   "Returns the arm to the opposite end and scans again in the same direction",
+   "Serves the nearest request first",
+   "Ignores the outermost track"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Low level formatting of a disk:",
+  "options": [
+   "Creates the directory structure",
+   "Divides the disk into sectors that the controller can read and write",
+   "Installs the operating system",
+   "Partitions the disk into drives"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The boot block holds:",
+  "options": [
+   "The file allocation table",
+   "The swap space",
+   "The program that starts the operating system when the machine is powered up",
+   "The access matrix"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The file allocation table used by MS-DOS is a variation of:",
+  "options": [
+   "Linked allocation",
+   "Contiguous allocation",
+   "Indexed allocation",
+   "Clustered segmentation"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The main weakness of indexed allocation is that:",
+  "options": [
+   "It cannot support direct access",
+   "It suffers from external fragmentation",
+   "Files cannot grow",
+   "The index block wastes space, especially for small files"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The main weakness of linked allocation is that it:",
+  "options": [
+   "Needs the file size in advance",
+   "Causes external fragmentation",
+   "Cannot be used on a disk",
+   "Supports only sequential access efficiently"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "External fragmentation is a problem for which allocation method?",
+  "options": [
+   "Linked",
+   "Indexed",
+   "Contiguous",
+   "None of them"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the grouping method of free space management, the first free block holds:",
+  "options": [
+   "The whole file",
+   "The directory",
+   "The bit vector",
+   "The addresses of n free blocks, the last of which points to the next group"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the counting method, each entry of the free space list holds:",
+  "options": [
+   "One block address only",
+   "A file name and a size",
+   "A domain and a right",
+   "A disk address and the number of contiguous free blocks that follow it"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A file descriptor is:",
+  "options": [
+   "The name of the file",
+   "The first block of the file",
+   "The index into the open file table returned when a file is opened",
+   "The protection bit"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The principle of least privilege states that programs, users and systems should be given:",
+  "options": [
+   "All available rights",
+   "Just enough privilege to perform their tasks and no more",
+   "Rights according to seniority",
+   "No rights at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is one of the four questions asked about revocation of access rights?",
+  "options": [
+   "Whether the disk is full",
+   "Whether the file is contiguous",
+   "Whether it is immediate or delayed",
+   "Whether the process is deadlocked Section B: five structured questions (fifteen marks each)"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which device provides the bulk of secondary storage in most computer systems?",
+  "options": [
+   "The CPU cache",
+   "The disk",
+   "The keyboard",
+   "The printer"
+  ],
+  "answerIndex": 1,
+  "explanation": "Disks are the I/O device common to every computer."
+ },
+ {
+  "text": "Magnetic tape is now used mainly for:",
+  "options": [
+   "Main memory",
+   "Running programs directly",
+   "Backup, because its access time is much slower than a disk",
+   "Cache memory"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tape was an early secondary storage medium."
+ },
+ {
+  "text": "Modern disk drives are addressed as:",
+  "options": [
+   "Two dimensional grids of pixels",
+   "Large one dimensional arrays of logical blocks",
+   "Single bytes only",
+   "Pages and frames"
+  ],
+  "answerIndex": 1,
+  "explanation": "The logical block is the smallest unit of transfer."
+ },
+ {
+  "text": "The basic unit of information storage on a disk is the:",
+  "options": [
+   "Sector",
+   "Cylinder",
+   "Platter",
+   "Arm"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sectors lie along circular tracks."
+ },
+ {
+  "text": "To read or write, the head must be positioned:",
+  "options": [
+   "Anywhere on the disk",
+   "Only at the outer edge",
+   "At the desired track and at the start of the desired sector",
+   "At the centre spindle"
+  ],
+  "answerIndex": 2,
+  "explanation": "The arm moves to the track; rotation brings the sector."
+ },
+ {
+  "text": "Seek time is:",
+  "options": [
+   "The time to move the disk arm to the required track",
+   "The time for the sector to rotate under the head",
+   "The time to transfer the data",
+   "The time to boot the computer"
+  ],
+  "answerIndex": 0,
+  "explanation": "It includes start up time and track crossing time."
+ },
+ {
+  "text": "Rotational delay is:",
+  "options": [
+   "The time to move the arm",
+   "The time to transfer data",
+   "The time to format the disk",
+   "The time for the beginning of the desired sector to reach the head"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is also called rotational latency."
+ },
+ {
+  "text": "Access time is:",
+  "options": [
+   "The transfer time only",
+   "The seek time only",
+   "The time to read a whole disk",
+   "The sum of seek time and rotational delay"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is the time to get into position to read or write."
+ },
+ {
+  "text": "At 15000 revolutions per minute, the average rotational delay is:",
+  "options": [
+   "4 milliseconds",
+   "15 milliseconds",
+   "0.5 milliseconds",
+   "2 milliseconds"
+  ],
+  "answerIndex": 3,
+  "explanation": "One revolution takes 4 ms; on average we wait half a revolution."
+ },
+ {
+  "text": "At 7200 revolutions per minute, the average rotational delay is about:",
+  "options": [
+   "8.33 milliseconds",
+   "2 milliseconds",
+   "7.2 milliseconds",
+   "4.17 milliseconds"
+  ],
+  "answerIndex": 3,
+  "explanation": "7200 rpm is 120 revolutions per second, so 8.33 ms per turn; half is about 4.17 ms."
+ },
+ {
+  "text": "In the transfer time formula T = b / (rN), N stands for:",
+  "options": [
+   "The number of tracks",
+   "The number of requests",
+   "The number of heads",
+   "The number of bytes on a track"
+  ],
+  "answerIndex": 3,
+  "explanation": "b is bytes to transfer and r is revolutions per second."
+ },
+ {
+  "text": "The total average access time Ta is:",
+  "options": [
+   "Ts + 1/(2r) + T",
+   "Ts only",
+   "T only",
+   "2r + Ts"
+  ],
+  "answerIndex": 0,
+  "explanation": "Seek time plus average rotational delay plus transfer time."
+ },
+ {
+  "text": "First come first served disk scheduling is:",
+  "options": [
+   "Always the fastest",
+   "Fair, because requests are honoured in the order received",
+   "Prone to starvation",
+   "The elevator algorithm"
+  ],
+  "answerIndex": 1,
+  "explanation": "Performance can be poor with scattered requests."
+ },
+ {
+  "text": "A last in first out disk policy can improve throughput because:",
+  "options": [
+   "Giving the device to the most recent user causes little arm movement through a sequential file",
+   "It serves the oldest request first",
+   "It never moves the arm",
+   "It is random"
+  ],
+  "answerIndex": 0,
+  "explanation": "Locality reduces head movement."
+ },
+ {
+  "text": "Shortest seek time first selects:",
+  "options": [
+   "The oldest request",
+   "The request needing the least arm movement from the current position",
+   "The request on the highest track",
+   "A random request"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is a form of shortest job first."
+ },
+ {
+  "text": "The main weakness of shortest seek time first is:",
+  "options": [
+   "Distant requests may starve under heavy load",
+   "It always gives the worst head movement",
+   "It is unfair to nearby requests",
+   "It cannot be implemented"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its overheads are also higher."
+ },
+ {
+  "text": "SCAN is also called the:",
+  "options": [
+   "Circular algorithm",
+   "FIFO algorithm",
+   "Banker's algorithm",
+   "Elevator algorithm"
+  ],
+  "answerIndex": 3,
+  "explanation": "The head sweeps one way then back, like a lift."
+ },
+ {
+  "text": "In SCAN, the head:",
+  "options": [
+   "Serves only one direction and jumps back",
+   "Moves to one end servicing requests, then reverses and services requests in the other direction",
+   "Serves the closest request regardless of direction",
+   "Serves requests in arrival order"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is guaranteed to service every request in one complete pass."
+ },
+ {
+  "text": "C-SCAN differs from SCAN in that it:",
+  "options": [
+   "Scans in both directions",
+   "Serves the nearest request first",
+   "Serves in arrival order",
+   "Scans in one direction only and returns the arm to the opposite end before scanning again"
+  ],
+  "answerIndex": 3,
+  "explanation": "This reduces the maximum delay for new requests."
+ },
+ {
+  "text": "LOOK differs from SCAN in that it:",
+  "options": [
+   "Always goes to the last track",
+   "Reverses when there are no more requests in its direction, without going to the end of the disk",
+   "Serves requests in arrival order",
+   "Never reverses"
+  ],
+  "answerIndex": 1,
+  "explanation": "It goes only as far as the last request."
+ },
+ {
+  "text": "For the queue 98, 183, 37, 122, 14, 124, 65, 67 with the head at 53, FCFS total head movement is:",
+  "options": [
+   "640 cylinders",
+   "236 cylinders",
+   "331 cylinders",
+   "299 cylinders"
+  ],
+  "answerIndex": 0,
+  "explanation": "Serving in arrival order causes large swings."
+ },
+ {
+  "text": "For the same queue with the head at 53, SSTF total head movement is:",
+  "options": [
+   "236 cylinders",
+   "640 cylinders",
+   "382 cylinders",
+   "299 cylinders"
+  ],
+  "answerIndex": 0,
+  "explanation": "Order 65, 67, 37, 14, 98, 122, 124, 183."
+ },
+ {
+  "text": "For the same queue with the head at 53, the first request served by SSTF is:",
+  "options": [
+   "65",
+   "98",
+   "37",
+   "14"
+  ],
+  "answerIndex": 0,
+  "explanation": "65 is 12 cylinders away; 37 is 16 away."
+ },
+ {
+  "text": "For the same queue, LOOK total head movement is:",
+  "options": [
+   "299 cylinders",
+   "331 cylinders",
+   "382 cylinders",
+   "236 cylinders"
+  ],
+  "answerIndex": 0,
+  "explanation": "It stops at 183 instead of going to 199."
+ },
+ {
+  "text": "For the same queue, C-SCAN total head movement is:",
+  "options": [
+   "331 cylinders",
+   "382 cylinders",
+   "299 cylinders",
+   "640 cylinders"
+  ],
+  "answerIndex": 1,
+  "explanation": "It goes to 199, returns to 0, then serves 14 and 37."
+ },
+ {
+  "text": "Why are algorithms of the SCAN family the usual choice in real systems?",
+  "options": [
+   "They always give the lowest possible head movement",
+   "They are the simplest to program",
+   "They give good head movement while guaranteeing every request is eventually served",
+   "They serve requests in arrival order"
+  ],
+  "answerIndex": 2,
+  "explanation": "SSTF is lower here but risks starvation."
+ },
+ {
+  "text": "With the head at 50 and queue 82, 170, 43, 140, 24, 16, 190, the FCFS total head movement is:",
+  "options": [
+   "208 cylinders",
+   "340 cylinders",
+   "642 cylinders",
+   "190 cylinders"
+  ],
+  "answerIndex": 2,
+  "explanation": "32 + 88 + 127 + 97 + 116 + 8 + 174 = 642."
+ },
+ {
+  "text": "With the head at 50 and queue 82, 170, 43, 140, 24, 16, 190, the SSTF total head movement is:",
+  "options": [
+   "208 cylinders",
+   "642 cylinders",
+   "174 cylinders",
+   "250 cylinders"
+  ],
+  "answerIndex": 0,
+  "explanation": "Order 43, 24, 16, 82, 140, 170, 190: 7 + 19 + 8 + 66 + 58 + 30 + 20."
+ },
+ {
+  "text": "Low level (physical) formatting:",
+  "options": [
+   "Creates the directory structure",
+   "Installs the operating system",
+   "Deletes the partition table",
+   "Divides the disk into sectors with a header, data area and trailer"
+  ],
+  "answerIndex": 3,
+  "explanation": "The header and trailer hold sector numbers and error correcting codes."
+ },
+ {
+  "text": "The error correcting code in a sector is:",
+  "options": [
+   "Updated on every write and recalculated on every read",
+   "Written only once at the factory",
+   "Never used",
+   "Stored only in memory"
+  ],
+  "answerIndex": 0,
+  "explanation": "A mismatch shows the sector is damaged."
+ },
+ {
+  "text": "Logical formatting:",
+  "options": [
+   "Stores the initial file system structures, such as the directory and free space records, on the disk",
+   "Divides the disk into sectors",
+   "Repairs damaged hardware",
+   "Changes the disk speed"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is done after partitioning."
+ },
+ {
+  "text": "When a computer is powered up, the first program to run is:",
+  "options": [
+   "The word processor",
+   "The full operating system from the network",
+   "The disk scheduler",
+   "A program in read only memory that runs diagnostics and the stage zero boot loader"
+  ],
+  "answerIndex": 3,
+  "explanation": "It reads the boot block from the boot device."
+ },
+ {
+  "text": "On a PC booting from a hard disk, the boot sector also contains:",
+  "options": [
+   "A partition table",
+   "The user's documents",
+   "The page table",
+   "The interrupt vector"
+  ],
+  "answerIndex": 0,
+  "explanation": "The boot ROM tells the controller to read the boot blocks."
+ },
+ {
+  "text": "The main goal in designing swap space is to:",
+  "options": [
+   "Store user documents",
+   "Save as much disk space as possible",
+   "Make booting faster",
+   "Provide the best throughput for the virtual memory system"
+  ],
+  "answerIndex": 3,
+  "explanation": "It must move pages in and out quickly."
+ },
+ {
+  "text": "Why does Unix often place several swap areas on separate disks?",
+  "options": [
+   "To hide them from users",
+   "Because one disk cannot hold swap",
+   "To spread the paging and swapping load across several devices",
+   "To make booting slower"
+  ],
+  "answerIndex": 2,
+  "explanation": "Spreading I/O improves throughput."
+ },
+ {
+  "text": "Swap space in a normal file in the file system is:",
+  "options": [
+   "The fastest possible arrangement",
+   "Impossible",
+   "Always contiguous",
+   "Easy to implement but inefficient because of fragmentation and directory overhead"
+  ],
+  "answerIndex": 3,
+  "explanation": "External fragmentation can increase swapping times."
+ },
+ {
+  "text": "Swap space in a separate raw partition is managed by:",
+  "options": [
+   "A swap space storage manager using algorithms optimised for speed",
+   "The normal directory system",
+   "The user by hand",
+   "The printer spooler"
+  ],
+  "answerIndex": 0,
+  "explanation": "Internal fragmentation may increase."
+ },
+ {
+  "text": "Stable storage is storage in which information is:",
+  "options": [
+   "Never lost, achieved by replicating it on devices with independent failure modes",
+   "Kept only in RAM",
+   "Lost when power fails",
+   "Stored on a single tape"
+  ],
+  "answerIndex": 0,
+  "explanation": "Updates are coordinated so not all copies fail together."
+ },
+ {
+  "text": "A head crash on a fixed hard disk generally:",
+  "options": [
+   "Leaves the data unharmed",
+   "Destroys the data",
+   "Only slows the disk",
+   "Improves performance"
+  ],
+  "answerIndex": 1,
+  "explanation": "A tape or optical drive failure often leaves the cartridge intact."
+ },
+ {
+  "text": "A file is:",
+  "options": [
+   "A single bit",
+   "A CPU register",
+   "A process control block",
+   "A collection of similar records treated as one entity and referred to by name"
+  ],
+  "answerIndex": 3,
+  "explanation": "Files have unique names and may be created and deleted."
+ },
+ {
+  "text": "The basic element of data, holding a single value, is a:",
+  "options": [
+   "Record",
+   "Field",
+   "File",
+   "Database"
+  ],
+  "answerIndex": 1,
+  "explanation": "For example a student registration number."
+ },
+ {
+  "text": "A collection of related fields treated as a unit is a:",
+  "options": [
+   "Field",
+   "Database",
+   "Sector",
+   "Record"
+  ],
+  "answerIndex": 3,
+  "explanation": "For example all the details of one student."
+ },
+ {
+  "text": "A collection of related data used by several applications and usually managed by a separate system is a:",
+  "options": [
+   "Database",
+   "Record",
+   "Field",
+   "Sector"
+  ],
+  "answerIndex": 0,
+  "explanation": "A DBMS is usually independent of the operating system."
+ },
+ {
+  "text": "Which file attribute is the only one kept in a form people can read?",
+  "options": [
+   "Identifier",
+   "Location",
+   "Name",
+   "Size"
+  ],
+  "answerIndex": 2,
+  "explanation": "The identifier is a unique number used inside the file system."
+ },
+ {
+  "text": "The file attribute that points to where the file is stored on the device is the:",
+  "options": [
+   "Type",
+   "Protection",
+   "Name",
+   "Location"
+  ],
+  "answerIndex": 3,
+  "explanation": "Size, protection and timestamps are other attributes."
+ },
+ {
+  "text": "Information about files is kept in:",
+  "options": [
+   "The CPU registers",
+   "The printer queue",
+   "The page table",
+   "The directory structure, which is itself on the disk"
+  ],
+  "answerIndex": 3,
+  "explanation": "Directories hold the file attributes."
+ },
+ {
+  "text": "Which file operation declares an existing file in use by a process so it can work on it?",
+  "options": [
+   "Create",
+   "Delete",
+   "Close",
+   "Open"
+  ],
+  "answerIndex": 3,
+  "explanation": "Close ends the process's use of the file."
+ },
+ {
+  "text": "A file with the extension .obj or .o is usually:",
+  "options": [
+   "A ready to run program",
+   "Source code",
+   "A text document",
+   "Compiled machine language not yet linked"
+  ],
+  "answerIndex": 3,
+  "explanation": "Executables use exe, com or bin."
+ },
+ {
+  "text": "Which statement about file extensions is correct?",
+  "options": [
+   "The extension always determines the file's true contents",
+   "Files cannot have extensions",
+   "An extension only suggests the file's type; the contents decide what it really is",
+   "Extensions are used only on Unix"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is a naming convention."
+ },
+ {
+  "text": "Which is an objective of a file management system?",
+  "options": [
+   "To minimise or eliminate the possibility of lost or destroyed data",
+   "To make files impossible to share",
+   "To slow down response time",
+   "To use only one storage device type"
+  ],
+  "answerIndex": 0,
+  "explanation": "Others include validity, performance and multi user support."
+ },
+ {
+  "text": "The file organisation module:",
+  "options": [
+   "Talks directly to the hardware",
+   "Translates logical block addresses into physical block addresses and manages free space",
+   "Handles only the user interface",
+   "Prints files"
+  ],
+  "answerIndex": 1,
+  "explanation": "It knows the allocation method and file location."
+ },
+ {
+  "text": "The logical file system is responsible for:",
+  "options": [
+   "Moving the disk arm",
+   "Handling interrupts",
+   "The directory structure, protection and security",
+   "Low level formatting"
+  ],
+  "answerIndex": 2,
+  "explanation": "It provides the file organisation module with information from a file name."
+ },
+ {
+  "text": "When a file is opened, its directory entry is copied into the:",
+  "options": [
+   "Page table",
+   "Frame table",
+   "Interrupt vector",
+   "Open file table"
+  ],
+  "answerIndex": 3,
+  "explanation": "Further references use the index into this table."
+ },
+ {
+  "text": "In Unix, the index into the open file table returned to the program is called a:",
+  "options": [
+   "File handle",
+   "Inode number",
+   "File descriptor",
+   "Page number"
+  ],
+  "answerIndex": 2,
+  "explanation": "Windows NT calls it a file handle."
+ },
+ {
+  "text": "The place in the directory structure where a file system is attached is the:",
+  "options": [
+   "Mount point",
+   "Boot block",
+   "Index block",
+   "Sector"
+  ],
+  "answerIndex": 0,
+  "explanation": "A file system must be mounted before it can be used."
+ },
+ {
+  "text": "During mounting, the OS checks that the device:",
+  "options": [
+   "Is switched off",
+   "Contains a valid file system by reading its device directory",
+   "Has no files",
+   "Is a printer"
+  ],
+  "answerIndex": 1,
+  "explanation": "It then records the mount in its directory structure."
+ },
+ {
+  "text": "In contiguous allocation, a file is defined by:",
+  "options": [
+   "The disk address of its first block and its length in blocks",
+   "A linked list of blocks",
+   "An index block",
+   "A FAT entry"
+  ],
+  "answerIndex": 0,
+  "explanation": "A file starting at b with n blocks occupies b to b + n − 1."
+ },
+ {
+  "text": "Contiguous allocation gives:",
+  "options": [
+   "Poor direct access",
+   "Excellent direct access, because block i of a file at b is simply b + i",
+   "No access at all",
+   "Access only through pointers"
+  ],
+  "answerIndex": 1,
+  "explanation": "Seeks are minimal too."
+ },
+ {
+  "text": "The main weakness of contiguous allocation is that:",
+  "options": [
+   "It cannot support direct access",
+   "It suffers from external fragmentation and the size must be known in advance",
+   "A lost pointer breaks the file",
+   "The index block wastes space"
+  ],
+  "answerIndex": 1,
+  "explanation": "Compaction can take hours."
+ },
+ {
+  "text": "In linked allocation, each file is:",
+  "options": [
+   "A set of consecutive blocks",
+   "A linked list of disk blocks that may be scattered anywhere on the disk",
+   "A single index block",
+   "Stored in memory only"
+  ],
+  "answerIndex": 1,
+  "explanation": "There is no external fragmentation."
+ },
+ {
+  "text": "The major problem of linked allocation is that:",
+  "options": [
+   "It has severe external fragmentation",
+   "It supports only sequential access efficiently",
+   "The file size must be declared at creation",
+   "It needs compaction weekly"
+  ],
+  "answerIndex": 1,
+  "explanation": "Finding block i means following pointers from the start."
+ },
+ {
+  "text": "With 4 byte pointers in 512 byte blocks, linked allocation uses about what fraction of disk for pointers?",
+  "options": [
+   "4 percent",
+   "0.78 percent",
+   "12.5 percent",
+   "50 percent"
+  ],
+  "answerIndex": 1,
+  "explanation": "4 ÷ 512 ≈ 0.78 percent."
+ },
+ {
+  "text": "Allocating clusters of blocks instead of single blocks in linked allocation:",
+  "options": [
+   "Increases pointer overhead",
+   "Removes the need for pointers",
+   "Creates external fragmentation",
+   "Reduces pointer overhead and seeks but increases internal fragmentation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Fewer pointers are needed per byte stored."
+ },
+ {
+  "text": "A reliability problem of linked allocation is that:",
+  "options": [
+   "Files cannot grow",
+   "It needs an index block",
+   "Files must be contiguous",
+   "A single lost or damaged pointer breaks the chain of the file"
+  ],
+  "answerIndex": 3,
+  "explanation": "Doubly linked lists help but add overhead."
+ },
+ {
+  "text": "The file allocation table (FAT) used by MS-DOS has:",
+  "options": [
+   "One entry per file",
+   "One entry per disk block, each holding the number of the next block of the file",
+   "One entry per user",
+   "No entries for unused blocks"
+  ],
+  "answerIndex": 1,
+  "explanation": "Unused blocks have a zero value; the last block holds an end of file value."
+ },
+ {
+  "text": "In indexed allocation, each file has:",
+  "options": [
+   "Its own index block, an array of disk block addresses",
+   "A single pointer to the next file",
+   "A FAT entry for each byte",
+   "No directory entry"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ith entry points to the ith block."
+ },
+ {
+  "text": "Indexed allocation supports:",
+  "options": [
+   "Only sequential access",
+   "Only contiguous files",
+   "Direct access without external fragmentation",
+   "No file growth"
+  ],
+  "answerIndex": 2,
+  "explanation": "Its weakness is wasted space in the index block."
+ },
+ {
+  "text": "Why is indexed allocation wasteful for small files?",
+  "options": [
+   "Small files need contiguous blocks",
+   "Small files cannot be indexed",
+   "The index block's pointer overhead is large compared with the small amount of data",
+   "The index is stored in RAM"
+  ],
+  "answerIndex": 2,
+  "explanation": "A whole index block may hold only a few pointers."
+ },
+ {
+  "text": "Two schemes for files larger than one index block can describe are:",
+  "options": [
+   "Paging and segmentation",
+   "FCFS and SSTF",
+   "Grouping and counting",
+   "The linked scheme and the multilevel index"
+  ],
+  "answerIndex": 3,
+  "explanation": "A multilevel index uses first and second level index blocks."
+ },
+ {
+  "text": "In a free space bit vector, a free block is shown by:",
+  "options": [
+   "A bit value of zero",
+   "A pointer",
+   "A bit value of one",
+   "A count"
+  ],
+  "answerIndex": 2,
+  "explanation": "Allocated blocks have a zero bit."
+ },
+ {
+  "text": "The main advantage of the bit vector is that:",
+  "options": [
+   "It is simple and efficient to find the first free block or a run of free blocks",
+   "It needs no memory at all",
+   "It stores file names",
+   "It removes the need for a directory"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first free block is found from the words of zeros and the first one bit."
+ },
+ {
+  "text": "A bit vector reads 0011110011. Using 0 as the first block, which is the first free block?",
+  "options": [
+   "Block 0",
+   "Block 1",
+   "Block 6",
+   "Block 2"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bits 0 and 1 are zero (allocated); bit 2 is the first one."
+ },
+ {
+  "text": "In the linked list method of free space management, if blocks 2, 3, 4, 5 and 8 are free:",
+  "options": [
+   "Block 8 points to 2",
+   "Block 2 points to 3, 3 to 4, 4 to 5, and 5 to 8",
+   "All blocks point to block 0",
+   "No pointers are used"
+  ],
+  "answerIndex": 1,
+  "explanation": "A pointer to the first free block is kept in a special location."
+ },
+ {
+  "text": "In grouping, the first free block stores:",
+  "options": [
+   "The file name",
+   "The addresses of n free blocks, the last of which holds the next group",
+   "Only one pointer",
+   "The bit vector"
+  ],
+  "answerIndex": 1,
+  "explanation": "Many free block addresses can be found quickly."
+ },
+ {
+  "text": "In counting, each free space list entry holds:",
+  "options": [
+   "Only a single block address",
+   "A disk address and the number of free contiguous blocks that follow",
+   "One bit per block",
+   "The name of the owner"
+  ],
+  "answerIndex": 1,
+  "explanation": "The list is shorter when runs are long."
+ },
+ {
+  "text": "The role of protection is to:",
+  "options": [
+   "Make the computer faster",
+   "Encrypt every network message",
+   "Delete unused files",
+   "Provide a mechanism for enforcing the policies that govern the use of resources"
+  ],
+  "answerIndex": 3,
+  "explanation": "Policies may be set by designers, managers or users."
+ },
+ {
+  "text": "The principle of least privilege states that:",
+  "options": [
+   "Programs, users and systems should have just enough privilege for their tasks and no more",
+   "Senior users should have every privilege",
+   "All users should have the same privileges",
+   "No user should have any privilege"
+  ],
+  "answerIndex": 0,
+  "explanation": "It limits damage when a component fails or is compromised."
+ },
+ {
+  "text": "A process operates within a protection domain, which specifies:",
+  "options": [
+   "The process's priority only",
+   "The speed of the CPU",
+   "The resources that the process may reach and the operations allowed on them",
+   "The disk scheduling algorithm"
+  ],
+  "answerIndex": 2,
+  "explanation": "A domain is a collection of access rights."
+ },
+ {
+  "text": "An access right is written as:",
+  "options": [
+   "A single number",
+   "A file extension",
+   "A disk address",
+   "An ordered pair of object name and rights set"
+  ],
+  "answerIndex": 3,
+  "explanation": "For example, file F with the rights read and write."
+ },
+ {
+  "text": "When each user is a domain, domain switching occurs when:",
+  "options": [
+   "A procedure is called",
+   "A message is sent",
+   "The disk is formatted",
+   "One user logs out and another logs in"
+  ],
+  "answerIndex": 3,
+  "explanation": "If each procedure is a domain, switching happens on a procedure call."
+ },
+ {
+  "text": "In an access matrix, rows represent:",
+  "options": [
+   "Objects",
+   "Access rights",
+   "Files only",
+   "Domains"
+  ],
+  "answerIndex": 3,
+  "explanation": "Columns represent objects and entries are sets of access rights."
+ },
+ {
+  "text": "In the chapter's access matrix, which domain can use the laser printer?",
+  "options": [
+   "D1",
+   "D3",
+   "D2 only",
+   "D4"
+  ],
+  "answerIndex": 2,
+  "explanation": "D2 has the print right on the printer."
+ },
+ {
+  "text": "In the chapter's access matrix, D4 differs from D1 because it can also:",
+  "options": [
+   "Write files F1 and F3",
+   "Print",
+   "Execute F3",
+   "Delete F2"
+  ],
+  "answerIndex": 0,
+  "explanation": "D1 can only read F1 and F3."
+ },
+ {
+  "text": "The three additional operations that allow controlled change to the access matrix are:",
+  "options": [
+   "Read, write and execute",
+   "Open, close and delete",
+   "Seek, read and write",
+   "Copy, owner and control"
+  ],
+  "answerIndex": 3,
+  "explanation": "They let rights be passed and managed."
+ },
+ {
+  "text": "In the school office example, why does the head teacher not get write access to the fees ledger?",
+  "options": [
+   "The head teacher cannot use computers",
+   "The ledger is read only for everyone",
+   "Least privilege separates duties, so fraud is harder to hide",
+   "The printer needs it"
+  ],
+  "answerIndex": 2,
+  "explanation": "Seniority is not the same as needing a right."
+ },
+ {
+  "text": "Which revocation scheme was adopted in the MULTICS system?",
+  "options": [
+   "Reacquisition",
+   "Back pointers",
+   "Indirection",
+   "Keys"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each object keeps pointers to all its capabilities."
+ },
+ {
+  "text": "Which revocation scheme does NOT allow selective revocation?",
+  "options": [
+   "Back pointers",
+   "Keys",
+   "Reacquisition",
+   "Indirection"
+  ],
+  "answerIndex": 3,
+  "explanation": "Deleting the global table entry revokes it for everyone."
+ },
+ {
+  "text": "The revocation question \"can a subset of the rights be revoked?\" concerns:",
+  "options": [
+   "Immediate or delayed revocation",
+   "Selective or general revocation",
+   "Temporary or permanent revocation",
+   "Partial or total revocation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Selective or general concerns which users are affected."
+ },
+ {
+  "text": "Which command on Linux sets a file to be readable and writable by its owner and readable by everyone else?",
+  "options": [
+   "chmod 777",
+   "chmod 000",
+   "chmod 644",
+   "chmod 111"
+  ],
+  "answerIndex": 2,
+  "explanation": "6 is read and write; 4 is read only."
+ }
+]

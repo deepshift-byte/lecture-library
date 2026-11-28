@@ -1,0 +1,915 @@
+[
+ {
+  "text": "A page fault occurs when:",
+  "options": [
+   "The disk fails",
+   "A referenced page is not in memory",
+   "Memory is full",
+   "The page table is lost"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which algorithm gives the lowest possible number of page faults?",
+  "options": [
+   "FIFO",
+   "Optimal",
+   "LRU",
+   "Second chance"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the enhanced second chance algorithm, which pair is the best page to replace?",
+  "options": [
+   "(1, 1)",
+   "(1, 0)",
+   "(0, 0)",
+   "(0, 1)"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Thrashing is best cured by:",
+  "options": [
+   "Adding more processes",
+   "Reducing the degree of multiprogramming",
+   "Using FIFO replacement",
+   "Increasing the page size only"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In demand paging, an entry marked invalid may mean that the page is:",
+  "options": [
+   "On the disk",
+   "Always illegal",
+   "Corrupted",
+   "Shared"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "For the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 with three frames, FIFO produces:",
+  "options": [
+   "12 faults",
+   "9 faults",
+   "15 faults",
+   "20 faults"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "For the same string and three frames, LRU produces:",
+  "options": [
+   "9 faults",
+   "15 faults",
+   "12 faults",
+   "6 faults"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "For the same string and three frames, the optimal algorithm produces:",
+  "options": [
+   "9 faults",
+   "12 faults",
+   "15 faults",
+   "3 faults"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Pure demand paging means that a page is brought into memory:",
+  "options": [
+   "As soon as the process starts",
+   "When the disk is idle",
+   "Only when it is referenced",
+   "At compile time"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "After a page fault has been serviced, the operating system:",
+  "options": [
+   "Terminates the process",
+   "Restarts the instruction that was interrupted",
+   "Skips the instruction",
+   "Writes the page table to disk"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A reference string is:",
+  "options": [
+   "A list of file names",
+   "The sequence of page numbers referenced by a process",
+   "The list of free frames",
+   "The order of processes in the ready queue"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The reference bit of a page is set by:",
+  "options": [
+   "The compiler",
+   "The user program",
+   "The disk controller",
+   "The hardware whenever the page is referenced"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The second chance algorithm is based on:",
+  "options": [
+   "LRU replacement",
+   "FIFO replacement",
+   "Optimal replacement",
+   "Random replacement"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The weakness of the least frequently used algorithm is that:",
+  "options": [
+   "It needs no hardware",
+   "It always replaces the newest page",
+   "A page used heavily early in a process keeps a high count and stays in memory long after it is useless",
+   "It cannot be programmed"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In page buffering, the desired page is read into a free frame:",
+  "options": [
+   "After the victim has been written out",
+   "Only when memory is empty",
+   "Before the victim is written out, so the process can restart sooner",
+   "Never"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The working set of a process is the:",
+  "options": [
+   "List of its open files",
+   "Number of processes it has created",
+   "Set of frames on the disk",
+   "Set of pages it is actively using"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Local page replacement means that a process:",
+  "options": [
+   "May take a frame from any process",
+   "Replaces only its own pages",
+   "Never faults",
+   "Shares all its frames"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The clearest benefit of virtual memory is that a program:",
+  "options": [
+   "Can be larger than physical memory",
+   "Needs no disk",
+   "Runs without an operating system",
+   "Never causes a fault"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Increasing the number of frames given to a process generally:",
+  "options": [
+   "Increases the number of page faults",
+   "Has no effect at all",
+   "Reduces the number of page faults",
+   "Causes thrashing"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The optimal algorithm is mainly used:",
+  "options": [
+   "As a standard against which real algorithms are measured",
+   "In every modern operating system",
+   "In batch systems only",
+   "For disk scheduling Section B: five structured questions (fifteen marks each)"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Virtual memory is a technique that:",
+  "options": [
+   "Requires every process to be entirely in memory",
+   "Allows a process to execute while it is not completely in memory",
+   "Replaces the hard disk",
+   "Stores programs only in the CPU cache"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its main visible advantage is that programs can be larger than physical memory."
+ },
+ {
+  "text": "Virtual memory separates:",
+  "options": [
+   "The user's logical memory from physical memory",
+   "The CPU from the disk",
+   "The keyboard from the screen",
+   "The kernel from the hardware"
+  ],
+  "answerIndex": 0,
+  "explanation": "This allows a very large virtual memory on a smaller physical memory."
+ },
+ {
+  "text": "Which is a situation where the whole program does not need to be loaded?",
+  "options": [
+   "The main loop that runs on every input",
+   "The code currently executing",
+   "Error handling routines that are used only when an error occurs",
+   "The data being processed right now"
+  ],
+  "answerIndex": 2,
+  "explanation": "Rare options and oversized tables are other examples."
+ },
+ {
+  "text": "Which is a benefit of executing a program that is only partly in memory?",
+  "options": [
+   "Programs must be smaller than physical memory",
+   "More I/O is needed to load each program",
+   "Programs run without a CPU",
+   "More programs can run at the same time, raising CPU utilisation and throughput"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each program takes less physical memory."
+ },
+ {
+  "text": "Virtual memory is most commonly implemented by:",
+  "options": [
+   "Overlays",
+   "Demand paging",
+   "Spooling",
+   "Static linking"
+  ],
+  "answerIndex": 1,
+  "explanation": "Demand segmentation can also be used."
+ },
+ {
+  "text": "In the tailor analogy, the workbench represents:",
+  "options": [
+   "The disk",
+   "Physical memory",
+   "The CPU",
+   "The page table"
+  ],
+  "answerIndex": 1,
+  "explanation": "The store at the back is the disk."
+ },
+ {
+  "text": "Demand paging means:",
+  "options": [
+   "All pages are loaded at the start",
+   "Pages are never loaded",
+   "Pages are loaded in random order",
+   "A page is brought into memory only when it is needed"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is like paging with swapping, but only needed pages are swapped in."
+ },
+ {
+  "text": "The part of the system that decides which pages of a process to bring into memory is the:",
+  "options": [
+   "Pager",
+   "Linker",
+   "Compiler",
+   "Spooler"
+  ],
+  "answerIndex": 0,
+  "explanation": "A pager deals with pages; a swapper deals with whole processes."
+ },
+ {
+  "text": "In demand paging, a page table entry marked valid means the page is:",
+  "options": [
+   "Legal and present in memory",
+   "Not part of the address space",
+   "On disk only",
+   "Being deleted"
+  ],
+  "answerIndex": 0,
+  "explanation": "Invalid means not legal, or legal but on disk."
+ },
+ {
+  "text": "A page table entry marked invalid means the page is:",
+  "options": [
+   "Present in memory and legal",
+   "Either not in the process's address space or currently on disk",
+   "Being executed now",
+   "Shared by all processes"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marking it invalid has no effect if the page is never referenced."
+ },
+ {
+  "text": "Access to a page marked invalid causes:",
+  "options": [
+   "A deadlock",
+   "A context switch to the BIOS",
+   "A page fault trap",
+   "The program to be deleted"
+  ],
+  "answerIndex": 2,
+  "explanation": "The OS then checks the reference and pages it in if valid."
+ },
+ {
+  "text": "In handling a page fault, what is the first step?",
+  "options": [
+   "Restart the instruction",
+   "Find a free frame",
+   "Schedule a disk read",
+   "Check an internal table to see whether the reference was valid or invalid"
+  ],
+  "answerIndex": 3,
+  "explanation": "An invalid reference ends the process."
+ },
+ {
+  "text": "If the reference that caused a page fault was invalid, the OS:",
+  "options": [
+   "Pages in the page",
+   "Ignores it",
+   "Restarts the computer",
+   "Terminates the process"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only valid references are paged in."
+ },
+ {
+  "text": "After the disk read completes during page fault handling, the OS:",
+  "options": [
+   "Updates the internal table and page table, then restarts the interrupted instruction",
+   "Deletes the page",
+   "Terminates the process",
+   "Writes the page back to disk"
+  ],
+  "answerIndex": 0,
+  "explanation": "The process continues as though the page had always been in memory."
+ },
+ {
+  "text": "What is the last step in handling a page fault?",
+  "options": [
+   "Find a free frame",
+   "Restart the instruction that was interrupted by the trap",
+   "Check the internal table",
+   "Schedule the disk read"
+  ],
+  "answerIndex": 1,
+  "explanation": "The process can now reach the page normally."
+ },
+ {
+  "text": "When there is no free frame during a page fault, the OS uses:",
+  "options": [
+   "Spooling",
+   "Page replacement",
+   "Static linking",
+   "Overlays"
+  ],
+  "answerIndex": 1,
+  "explanation": "A victim frame is chosen and freed."
+ },
+ {
+  "text": "A disadvantage of demand paging is that:",
+  "options": [
+   "There are more tables and more CPU overhead for handling page interrupts",
+   "Programs cannot be larger than memory",
+   "Memory is used less efficiently",
+   "Multiprogramming is strictly limited"
+  ],
+  "answerIndex": 0,
+  "explanation": "Another is that no limit on address space size can encourage careless programming."
+ },
+ {
+  "text": "An advantage of demand paging is that:",
+  "options": [
+   "No page faults ever occur",
+   "Memory is used more efficiently because only needed pages are held",
+   "There is no need for disk",
+   "Every page is always in memory"
+  ],
+  "answerIndex": 1,
+  "explanation": "A large virtual memory is also available to every program."
+ },
+ {
+  "text": "When building a reference string, why can consecutive references to the same page be reduced to one?",
+  "options": [
+   "They are always faults",
+   "They are errors",
+   "The page size changes",
+   "Immediate repeat references to a page already in memory never cause a fault"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only the first reference can fault."
+ },
+ {
+  "text": "With a page size of 100 bytes, the addresses 0100, 0432, 0101, 0612 reduce to the page references:",
+  "options": [
+   "100, 432, 101, 612",
+   "1, 4, 1, 6",
+   "0, 4, 0, 6",
+   "1, 1, 1, 1"
+  ],
+  "answerIndex": 1,
+  "explanation": "Divide each address by 100 and keep the page number."
+ },
+ {
+  "text": "As the number of available frames increases, the number of page faults generally:",
+  "options": [
+   "Rises",
+   "Stays the same",
+   "Falls",
+   "Becomes zero immediately"
+  ],
+  "answerIndex": 2,
+  "explanation": "More frames means more pages kept in memory."
+ },
+ {
+  "text": "FIFO page replacement replaces:",
+  "options": [
+   "The page that was brought into memory earliest",
+   "The page that will not be used for the longest time",
+   "The page that has not been used for the longest time",
+   "The page with the highest count"
+  ],
+  "answerIndex": 0,
+  "explanation": "The oldest page is at the head of the FIFO queue."
+ },
+ {
+  "text": "On the string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1 with three frames, FIFO produces:",
+  "options": [
+   "12 page faults",
+   "15 page faults",
+   "9 page faults",
+   "20 page faults"
+  ],
+  "answerIndex": 1,
+  "explanation": "FIFO is the worst of the three algorithms here."
+ },
+ {
+  "text": "On the standard string with three frames, LRU produces:",
+  "options": [
+   "15 page faults",
+   "9 page faults",
+   "12 page faults",
+   "10 page faults"
+  ],
+  "answerIndex": 2,
+  "explanation": "LRU lies between FIFO and optimal."
+ },
+ {
+  "text": "On the standard string with three frames, the optimal algorithm produces:",
+  "options": [
+   "12 page faults",
+   "15 page faults",
+   "6 page faults",
+   "9 page faults"
+  ],
+  "answerIndex": 3,
+  "explanation": "No algorithm can do better than nine on this string."
+ },
+ {
+  "text": "On the standard string with three frames under FIFO, the reference to page 2 replaces:",
+  "options": [
+   "Page 7",
+   "Page 0",
+   "Page 1",
+   "No page"
+  ],
+  "answerIndex": 0,
+  "explanation": "7 was the first page in."
+ },
+ {
+  "text": "A weakness of FIFO is that it:",
+  "options": [
+   "Is very hard to program",
+   "Requires knowledge of the future",
+   "Never replaces any page",
+   "May replace a heavily used page simply because it was loaded early"
+  ],
+  "answerIndex": 3,
+  "explanation": "It ignores how often or recently a page is used."
+ },
+ {
+  "text": "The odd FIFO behaviour where adding frames increases page faults is known as:",
+  "options": [
+   "Thrashing",
+   "Deadlock",
+   "Belady's anomaly",
+   "The fifty percent rule"
+  ],
+  "answerIndex": 2,
+  "explanation": "The chapter describes it as an odd behaviour of FIFO."
+ },
+ {
+  "text": "For the string 1 2 3 4 1 2 5 1 2 3 4 5, FIFO gives 9 faults with 3 frames. With 4 frames it gives:",
+  "options": [
+   "8 faults",
+   "6 faults",
+   "9 faults",
+   "10 faults"
+  ],
+  "answerIndex": 3,
+  "explanation": "This is the classic example of Belady's anomaly."
+ },
+ {
+  "text": "The optimal page replacement algorithm replaces:",
+  "options": [
+   "The page that will not be used for the longest period of time in the future",
+   "The oldest page",
+   "The most recently used page",
+   "The page with the smallest count"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is also called OPT or MIN."
+ },
+ {
+  "text": "Why is the optimal algorithm not used in real operating systems?",
+  "options": [
+   "It produces too many faults",
+   "It is too simple",
+   "It requires knowledge of the future reference string",
+   "It needs no hardware"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is used as a measuring stick for other algorithms."
+ },
+ {
+  "text": "When an algorithm is called \"good\", it usually means it:",
+  "options": [
+   "Has more faults than FIFO",
+   "Comes close to the optimal number of faults",
+   "Never faults",
+   "Uses no memory"
+  ],
+  "answerIndex": 1,
+  "explanation": "The optimal figure is the benchmark."
+ },
+ {
+  "text": "LRU replaces:",
+  "options": [
+   "The page that has not been used for the longest period of time",
+   "The page loaded first",
+   "The page that will be used soonest",
+   "A random page"
+  ],
+  "answerIndex": 0,
+  "explanation": "It uses the recent past to approximate the future."
+ },
+ {
+  "text": "LRU associates with each page:",
+  "options": [
+   "The time it was loaded",
+   "The time of its last use",
+   "The time of its next use",
+   "Its file name"
+  ],
+  "answerIndex": 1,
+  "explanation": "The page with the oldest last use is the victim."
+ },
+ {
+  "text": "For the optimal algorithm, the page fault rate on string S compared with S reversed is:",
+  "options": [
+   "Always double",
+   "The same",
+   "Always half",
+   "Unrelated"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is an interesting property noted in the chapter."
+ },
+ {
+  "text": "The reference bit for a page is set by:",
+  "options": [
+   "The user manually",
+   "The hardware whenever the page is referenced",
+   "The compiler",
+   "The disk controller at boot"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS clears the bits initially."
+ },
+ {
+  "text": "In the additional reference bits algorithm, a page whose 8 bit register is 00000000:",
+  "options": [
+   "Has not been used for eight periods",
+   "Was used in every period",
+   "Is the most recently used page",
+   "Is invalid"
+  ],
+  "answerIndex": 0,
+  "explanation": "11111111 means used at least once in every period."
+ },
+ {
+  "text": "Between pages with history registers 11000100 and 01110111, which is the better candidate for replacement?",
+  "options": [
+   "11000100, because its value is higher",
+   "01110111, because its value is lower",
+   "Both are equal",
+   "Neither can be replaced"
+  ],
+  "answerIndex": 1,
+  "explanation": "The page with the lowest number is the least recently used."
+ },
+ {
+  "text": "The basic algorithm behind second chance replacement is:",
+  "options": [
+   "Optimal",
+   "LFU",
+   "FIFO",
+   "MFU"
+  ],
+  "answerIndex": 2,
+  "explanation": "It adds a check of the reference bit."
+ },
+ {
+  "text": "In the second chance algorithm, if the selected page's reference bit is 1:",
+  "options": [
+   "The bit is cleared, its arrival time is reset and the next page is examined",
+   "It is replaced immediately",
+   "The process is terminated",
+   "The bit is set to 2"
+  ],
+  "answerIndex": 0,
+  "explanation": "The page gets a second chance to stay."
+ },
+ {
+  "text": "In the second chance algorithm, if the selected page's reference bit is 0:",
+  "options": [
+   "The page is replaced",
+   "It is given another chance",
+   "The bit is set to 1",
+   "The page is locked"
+  ],
+  "answerIndex": 0,
+  "explanation": "A page not referenced recently is the victim."
+ },
+ {
+  "text": "The enhanced second chance algorithm considers:",
+  "options": [
+   "The reference bit and the modify bit as an ordered pair",
+   "Only the modify bit",
+   "Only the arrival time",
+   "The size of the page"
+  ],
+  "answerIndex": 0,
+  "explanation": "This creates four classes of pages."
+ },
+ {
+  "text": "In the enhanced second chance algorithm, the best page to replace is in class:",
+  "options": [
+   "(1, 1), recently used and modified",
+   "(0, 1), not recently used but modified",
+   "(0, 0), neither recently used nor modified",
+   "(1, 0), recently used but clean"
+  ],
+  "answerIndex": 2,
+  "explanation": "It does not need writing out and is unlikely to be needed soon."
+ },
+ {
+  "text": "Why is class (0, 1) a less good choice than (0, 0)?",
+  "options": [
+   "It was used recently",
+   "It cannot be replaced",
+   "The page has been modified and must be written out before replacement",
+   "It is invalid"
+  ],
+  "answerIndex": 2,
+  "explanation": "Writing to disk adds cost."
+ },
+ {
+  "text": "The least frequently used algorithm replaces:",
+  "options": [
+   "The page with the largest count",
+   "The oldest page",
+   "The page used most recently",
+   "The page with the smallest reference count"
+  ],
+  "answerIndex": 3,
+  "explanation": "It suffers when a page was used heavily early and never again."
+ },
+ {
+  "text": "The most frequently used algorithm replaces the page with the largest count because:",
+  "options": [
+   "Large counts mean the page is broken",
+   "The page with the smallest count is assumed to have just arrived and not yet been used",
+   "It is the oldest page",
+   "It is easier to compute"
+  ],
+  "answerIndex": 1,
+  "explanation": "It argues small counts belong to new pages."
+ },
+ {
+  "text": "A weakness of LFU is that:",
+  "options": [
+   "It never replaces any page",
+   "It needs knowledge of the future",
+   "It replaces pages at random",
+   "A page used heavily early and then never again stays in memory too long"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its high count keeps it resident after it has become useless."
+ },
+ {
+  "text": "In page buffering, the desired page is read into a free frame from a pool:",
+  "options": [
+   "After the victim is written out",
+   "Only at shutdown",
+   "Before the victim is written out",
+   "Never"
+  ],
+  "answerIndex": 2,
+  "explanation": "The process can restart without waiting for the write."
+ },
+ {
+  "text": "A second benefit of page buffering is that:",
+  "options": [
+   "A page wrongly replaced by FIFO can be retrieved quickly from the free frame buffer without I/O",
+   "It removes the need for any page table",
+   "It doubles the memory size",
+   "It prevents all page faults"
+  ],
+  "answerIndex": 0,
+  "explanation": "The buffer protects against the weakness of FIFO."
+ },
+ {
+  "text": "Fixed frame allocation suggests:",
+  "options": [
+   "Global replacement only",
+   "No replacement at all",
+   "Random replacement",
+   "Local page replacement, where a process replaces only its own pages"
+  ],
+  "answerIndex": 3,
+  "explanation": "Dynamic allocation suggests global replacement."
+ },
+ {
+  "text": "Global replacement means a process:",
+  "options": [
+   "Can only replace its own pages",
+   "May take a frame from another process",
+   "Never replaces pages",
+   "Owns all frames"
+  ],
+  "answerIndex": 1,
+  "explanation": "It goes with dynamic allocation."
+ },
+ {
+  "text": "Thrashing is:",
+  "options": [
+   "The condition in which the system spends most of its time paging rather than executing",
+   "A fast way of running processes",
+   "A disk scheduling algorithm",
+   "A type of deadlock between two printers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Processes with too few frames fault again and again."
+ },
+ {
+  "text": "The cause of thrashing is that processes:",
+  "options": [
+   "Have too many frames",
+   "Do not use memory",
+   "Have too few frames to hold the pages they are actively using",
+   "Never fault"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each fault means waiting for the disk."
+ },
+ {
+  "text": "What happens to CPU utilisation when the degree of multiprogramming rises beyond the point of thrashing?",
+  "options": [
+   "It collapses",
+   "It keeps rising",
+   "It stays at 100 percent",
+   "It is unaffected"
+  ],
+  "answerIndex": 0,
+  "explanation": "The CPU waits for the disk most of the time."
+ },
+ {
+  "text": "The cure for thrashing is to:",
+  "options": [
+   "Add more processes",
+   "Increase the time slice only",
+   "Disable the disk",
+   "Reduce the degree of multiprogramming"
+  ],
+  "answerIndex": 3,
+  "explanation": "Swap out processes so the rest have enough frames."
+ },
+ {
+  "text": "The working set of a process is:",
+  "options": [
+   "All the pages of the process on disk",
+   "The set of free frames",
+   "The list of open files",
+   "The set of pages it is actively using at a given time"
+  ],
+  "answerIndex": 3,
+  "explanation": "A system behaves well when each process has frames for its working set."
+ },
+ {
+  "text": "Why is adding more processes a bad response to thrashing?",
+  "options": [
+   "It makes thrashing worse because each process gets even fewer frames",
+   "It always cures thrashing",
+   "It has no effect",
+   "It reduces page faults"
+  ],
+  "answerIndex": 0,
+  "explanation": "The cure is fewer processes, not more."
+ },
+ {
+  "text": "Which statement about page faults is true?",
+  "options": [
+   "They mean the hardware is broken",
+   "They never happen with demand paging",
+   "They always crash the system",
+   "They are normal, expected events in a demand paging system"
+  ],
+  "answerIndex": 3,
+  "explanation": "A fault simply means the page must be fetched from disk."
+ },
+ {
+  "text": "For the string 1 2 3 4 1 2 5 1 2 3 4 5 with 4 frames, LRU produces:",
+  "options": [
+   "8 page faults",
+   "10 page faults",
+   "12 page faults",
+   "6 page faults"
+  ],
+  "answerIndex": 0,
+  "explanation": "LRU does not suffer from Belady's anomaly."
+ },
+ {
+  "text": "For the string 1 2 3 4 1 2 5 1 2 3 4 5 with 3 frames, the optimal algorithm produces:",
+  "options": [
+   "9 page faults",
+   "7 page faults",
+   "10 page faults",
+   "5 page faults"
+  ],
+  "answerIndex": 1,
+  "explanation": "Always replacing the page whose next use is furthest away gives 7 faults, the lowest possible."
+ },
+ {
+  "text": "The usual ranking of the three main algorithms from best to worst is:",
+  "options": [
+   "Optimal, LRU, FIFO",
+   "FIFO, LRU, Optimal",
+   "LRU, FIFO, Optimal",
+   "Optimal, FIFO, LRU"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is why real systems approximate LRU."
+ },
+ {
+  "text": "The frame chosen to be freed when a page must be replaced is the:",
+  "options": [
+   "Free frame",
+   "Reference frame",
+   "Working frame",
+   "Victim frame"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its page may need to be written to disk first."
+ },
+ {
+  "text": "A process references a page that is already in memory. This counts as:",
+  "options": [
+   "One page fault",
+   "Two page faults",
+   "A deadlock",
+   "No page fault"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only references to non resident pages fault."
+ }
+]

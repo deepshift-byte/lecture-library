@@ -1,0 +1,959 @@
+[
+ {
+  "text": "The single program that runs at all times on a computer is called the:",
+  "options": [
+   "Compiler",
+   "Loader",
+   "Kernel",
+   "Shell"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is NOT one of the three functions of an operating system?",
+  "options": [
+   "Ability to compile",
+   "Convenience",
+   "Efficiency",
+   "Ability to evolve"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The output of an assembler is:",
+  "options": [
+   "A source program",
+   "A running process",
+   "An executable placed in memory",
+   "An object program"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The module that keeps track of the status of devices is the:",
+  "options": [
+   "Scheduler",
+   "Input and output traffic controller",
+   "File manager",
+   "Linker"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Multiprogramming was developed mainly to solve the problem that:",
+  "options": [
+   "The processor was idle while a job waited for input or output",
+   "Users could not type",
+   "Memory was too large",
+   "Printers were too fast"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Spooling stands for:",
+  "options": [
+   "System pooling of lines",
+   "Sharing of program logic",
+   "Serial printing of output lines",
+   "Simultaneous peripheral operations on line"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which service is needed only when a system has more than one user?",
+  "options": [
+   "Accounting",
+   "Program execution",
+   "Error detection",
+   "File system manipulation"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In a simple batch system, memory is divided into:",
+  "options": [
+   "The operating system area and the user program area",
+   "Four equal partitions",
+   "Pages and frames",
+   "Segments"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Time sharing is also known as:",
+  "options": [
+   "Spooling",
+   "Batching",
+   "Buffering",
+   "Multitasking"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A system that must react to sensor data within a fixed period of time is called a:",
+  "options": [
+   "Batch system",
+   "Real time system",
+   "Distributed system",
+   "Time sharing system"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A program written in a high level language is translated by a:",
+  "options": [
+   "Compiler",
+   "Linker",
+   "Loader",
+   "Monitor"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The system program that places a ready program into main memory is the:",
+  "options": [
+   "Compiler",
+   "Assembler",
+   "Editor",
+   "Loader"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The tool that joins an object program with the library routines it calls is the:",
+  "options": [
+   "Loader",
+   "Linker",
+   "Compiler",
+   "Command interpreter"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the layered view of a computer system, the layer directly above the hardware is the:",
+  "options": [
+   "Application programs",
+   "Operating system",
+   "Users",
+   "Compilers"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which statement describes a distributed system?",
+  "options": [
+   "Jobs are collected and run as a group",
+   "One processor is shared between many terminals",
+   "The system must respond within a fixed time",
+   "Computation is spread among several processors that have their own memories"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The component that accepts the commands a user types and passes them to the rest of the system is the:",
+  "options": [
+   "File manager",
+   "Protection system",
+   "Device driver",
+   "Command interpreter"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A buffer is best described as:",
+  "options": [
+   "A spare processor",
+   "A waiting area in memory or on disk where data rest",
+   "A type of compiler",
+   "An area of the page table"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is an application program rather than a system program?",
+  "options": [
+   "A compiler",
+   "A loader",
+   "A payroll system",
+   "The kernel"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The degree of multiprogramming means the:",
+  "options": [
+   "Speed of the processor",
+   "Number of users with accounts",
+   "Number of jobs kept in memory at one time",
+   "Number of disks attached"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Error detection as an operating system service means that the system:",
+  "options": [
+   "Stays aware of errors in the processor, the devices and the memory",
+   "Corrects the logic of user programs",
+   "Prevents users from typing wrongly",
+   "Recompiles a program that fails Section B: five structured questions (fifteen marks each)"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "An operating system is best described as:",
+  "options": [
+   "A program that only translates source code into machine code",
+   "A program that acts as an intermediary between the user and the computer hardware",
+   "A hardware device that controls the processor",
+   "A collection of application programs such as word processors"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS sits between users and hardware, managing resources and providing services."
+ },
+ {
+  "text": "Viewing the operating system as a \"resource manager\" means it:",
+  "options": [
+   "Allocates the processor, memory, devices and files among competing programs",
+   "Only manages the user's documents",
+   "Only controls the printer",
+   "Manages the company's human resources"
+  ],
+  "answerIndex": 0,
+  "explanation": "As a resource manager the OS decides who gets the CPU, memory, I/O devices and files, and when."
+ },
+ {
+  "text": "Viewing the operating system as a \"control program\" means it:",
+  "options": [
+   "Is a program that only runs at shutdown",
+   "Controls the electrical supply to hardware",
+   "Controls the execution of user programs to prevent errors and improper use of the computer",
+   "Is a program written by the user to control applications"
+  ],
+  "answerIndex": 2,
+  "explanation": "A control program supervises user programs so they cannot misuse the machine."
+ },
+ {
+  "text": "The \"convenience\" function of an operating system means it:",
+  "options": [
+   "Makes the computer easier to use",
+   "Lets the system run as fast as possible regardless of the user",
+   "Allows new hardware to be added later",
+   "Reduces the price of the hardware"
+  ],
+  "answerIndex": 0,
+  "explanation": "Convenience is about making the computer easier for people to use."
+ },
+ {
+  "text": "The \"efficiency\" function of an operating system means it:",
+  "options": [
+   "Makes the computer more attractive to look at",
+   "Allows computer system resources to be used in an efficient manner",
+   "Prevents any new software from being installed",
+   "Writes programs on behalf of the user"
+  ],
+  "answerIndex": 1,
+  "explanation": "Efficiency is about using resources well."
+ },
+ {
+  "text": "The \"ability to evolve\" function of an operating system means it:",
+  "options": [
+   "Changes its own code randomly over time",
+   "Permits new system functions to be developed and introduced without interfering with service",
+   "Replaces the hardware automatically",
+   "Can only run on one type of machine forever"
+  ],
+  "answerIndex": 1,
+  "explanation": "An OS should be built so that new features and hardware can be added without disrupting service."
+ },
+ {
+  "text": "In the layered view of a computer system, the operating system lies between:",
+  "options": [
+   "The hardware and the system and application programs",
+   "The user and the application programs",
+   "The application programs and the internet",
+   "The compiler and the linker"
+  ],
+  "answerIndex": 0,
+  "explanation": "The order is hardware, operating system, system programs, application programs, users."
+ },
+ {
+  "text": "Which of these is an example of a system program rather than an application program?",
+  "options": [
+   "A spreadsheet",
+   "A game",
+   "A web browser used to shop online",
+   "A compiler"
+  ],
+  "answerIndex": 3,
+  "explanation": "Compilers, assemblers, editors and loaders are system programs that support program development."
+ },
+ {
+  "text": "The two basic purposes of an operating system are:",
+  "options": [
+   "To print documents and send email",
+   "To compile programs and play media",
+   "To provide a convenient environment for users and to manage the computer's resources efficiently",
+   "To protect the hardware from dust and heat"
+  ],
+  "answerIndex": 2,
+  "explanation": "The OS makes the machine usable and manages its resources."
+ },
+ {
+  "text": "A program written in a high level language such as C is called a:",
+  "options": [
+   "Object program",
+   "Load module",
+   "Machine program",
+   "Source program"
+  ],
+  "answerIndex": 3,
+  "explanation": "Source code is what the programmer writes before translation."
+ },
+ {
+  "text": "The job of a compiler is to:",
+  "options": [
+   "Load a program into memory",
+   "Combine several object modules into one",
+   "Translate a high level language program into machine or object code",
+   "Schedule processes on the CPU"
+  ],
+  "answerIndex": 2,
+  "explanation": "A compiler translates a high level source program."
+ },
+ {
+  "text": "An assembler translates:",
+  "options": [
+   "High level language into assembly language only",
+   "Machine code into source code",
+   "Assembly language into machine code",
+   "One high level language into another"
+  ],
+  "answerIndex": 2,
+  "explanation": "An assembler turns mnemonic assembly code into an object program."
+ },
+ {
+  "text": "The job of a linker is to:",
+  "options": [
+   "Translate assembly language into machine code",
+   "Display output on the screen",
+   "Manage the file system",
+   "Combine object modules and library routines into a single executable program"
+  ],
+  "answerIndex": 3,
+  "explanation": "The linker resolves references between separately compiled modules and libraries."
+ },
+ {
+  "text": "The job of a loader is to:",
+  "options": [
+   "Translate source code",
+   "Delete unused files",
+   "Place an executable program into main memory so it can run",
+   "Send data across the network"
+  ],
+  "answerIndex": 2,
+  "explanation": "The loader brings the program into memory and prepares it for execution."
+ },
+ {
+  "text": "The correct order of the program development toolchain is:",
+  "options": [
+   "Loader, linker, compiler, source program",
+   "Source program, compiler or assembler, object program, linker, loader, running program",
+   "Object program, source program, loader, compiler",
+   "Linker, source program, loader, compiler"
+  ],
+  "answerIndex": 1,
+  "explanation": "Code is written, translated, linked, then loaded into memory."
+ },
+ {
+  "text": "A device handler (device driver) is responsible for:",
+  "options": [
+   "Controlling one particular type of device on behalf of the operating system",
+   "Writing user documents",
+   "Compiling programs",
+   "Allocating CPU time to processes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each device type has a handler that knows how to talk to it."
+ },
+ {
+  "text": "The input and output traffic controller in an operating system:",
+  "options": [
+   "Compiles programs",
+   "Keeps track of the status of all devices and channels",
+   "Controls road traffic",
+   "Decides which file to delete"
+  ],
+  "answerIndex": 1,
+  "explanation": "The I/O traffic controller knows whether each device is busy or free."
+ },
+ {
+  "text": "In the earliest computers, before operating systems:",
+  "options": [
+   "Programmers operated the machine directly from a console",
+   "Users logged in from remote terminals",
+   "Many programs ran at the same time",
+   "Programs were downloaded from the internet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Early machines had no OS; programmers loaded and ran programs by hand."
+ },
+ {
+  "text": "Simple batch systems improved on the earliest machines by:",
+  "options": [
+   "Allowing many users to interact at once",
+   "Grouping jobs with similar needs and running them one after another automatically",
+   "Guaranteeing response within a fixed time",
+   "Linking computers into a network"
+  ],
+  "answerIndex": 1,
+  "explanation": "Batching reduced setup time between jobs."
+ },
+ {
+  "text": "Time sharing systems were developed to:",
+  "options": [
+   "Process a whole month of payroll without any user",
+   "Control industrial machines",
+   "Let many users interact with the computer at the same time through terminals",
+   "Reduce the number of users"
+  ],
+  "answerIndex": 2,
+  "explanation": "Time sharing switches the CPU between users quickly so each gets fast interaction."
+ },
+ {
+  "text": "Which development brought one computer per user with a graphical interface?",
+  "options": [
+   "Personal computers",
+   "Batch systems",
+   "Mainframe time sharing",
+   "Spooling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Personal computers put a machine on each desk and focused on user convenience."
+ },
+ {
+  "text": "The operating system service \"program execution\" means the system can:",
+  "options": [
+   "Write programs for the user",
+   "Only display error messages",
+   "Load a program into memory, run it, and end its execution normally or abnormally",
+   "Only manage printers"
+  ],
+  "answerIndex": 2,
+  "explanation": "Running and ending programs is a basic service."
+ },
+ {
+  "text": "The service \"I/O operations\" is provided by the OS because:",
+  "options": [
+   "Users prefer to type slowly",
+   "Users usually cannot control I/O devices directly, for efficiency and protection",
+   "I/O devices are always faulty",
+   "Programs never need input"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS performs I/O on behalf of programs."
+ },
+ {
+  "text": "File system manipulation as an OS service includes:",
+  "options": [
+   "Translating programs into machine code",
+   "Allocating the network bandwidth only",
+   "Designing the layout of a document",
+   "Creating, deleting, reading and writing files and directories"
+  ],
+  "answerIndex": 3,
+  "explanation": "Programs need to create, read, write and delete files."
+ },
+ {
+  "text": "Two ways processes communicate, as an OS service, are:",
+  "options": [
+   "Compiling and linking",
+   "Shared memory and message passing",
+   "Paging and spooling",
+   "Batch and real time"
+  ],
+  "answerIndex": 1,
+  "explanation": "Processes either share a memory area or send messages through the OS."
+ },
+ {
+  "text": "Error detection as an OS service means the OS:",
+  "options": [
+   "Prevents the user from making typing errors",
+   "Detects errors in the CPU, memory, I/O devices or user programs and takes action",
+   "Corrects spelling in documents",
+   "Deletes programs that run slowly"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS must notice and respond to errors to keep computing correct."
+ },
+ {
+  "text": "Which three services exist mainly for systems with several users?",
+  "options": [
+   "Resource allocation, accounting and protection",
+   "Compiling, linking and loading",
+   "Printing, scanning and copying",
+   "Paging, swapping and spooling"
+  ],
+  "answerIndex": 0,
+  "explanation": "These make sure resources are shared fairly, usage is recorded, and users are protected."
+ },
+ {
+  "text": "The \"accounting\" service of an operating system:",
+  "options": [
+   "Calculates the company's tax",
+   "Prints bank statements",
+   "Keeps track of which users use how much and what kind of resources",
+   "Prevents users from logging in"
+  ],
+  "answerIndex": 2,
+  "explanation": "Usage records support billing and statistics."
+ },
+ {
+  "text": "The \"protection\" service of an operating system:",
+  "options": [
+   "Protects the computer from physical damage",
+   "Encrypts every file automatically",
+   "Ensures that all access to system resources is controlled",
+   "Stops all network traffic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Protection controls access so users and processes cannot interfere with each other."
+ },
+ {
+  "text": "Which of these is a component of an operating system?",
+  "options": [
+   "Spreadsheet formulas",
+   "Web page design",
+   "Process management",
+   "Email etiquette"
+  ],
+  "answerIndex": 2,
+  "explanation": "Typical components include process, memory, file, I/O, secondary storage, networking, protection and the command interpreter."
+ },
+ {
+  "text": "The command interpreter (shell) is the part of the OS that:",
+  "options": [
+   "Translates programs into machine code",
+   "Stores files on disk",
+   "Manages the network card",
+   "Reads and carries out the commands typed by the user"
+  ],
+  "answerIndex": 3,
+  "explanation": "The shell takes user commands and asks the OS to perform them."
+ },
+ {
+  "text": "In a batch system, jobs are usually scheduled using:",
+  "options": [
+   "Round robin with short time slices",
+   "Priority by user's age",
+   "Random selection",
+   "First come, first served"
+  ],
+  "answerIndex": 3,
+  "explanation": "Batch jobs run in the order they arrive."
+ },
+ {
+  "text": "In a simple batch system, memory is usually divided into:",
+  "options": [
+   "Two areas, one for the operating system and one for the user program",
+   "Many areas, one per user terminal",
+   "No areas at all",
+   "Pages of equal size for every user"
+  ],
+  "answerIndex": 0,
+  "explanation": "One part holds the resident monitor or OS and the other holds the current job."
+ },
+ {
+  "text": "A major advantage of batch systems is that:",
+  "options": [
+   "Users get an immediate response",
+   "Large amounts of repetitive work can be processed with little operator intervention",
+   "The CPU is never idle",
+   "Users can debug programs interactively"
+  ],
+  "answerIndex": 1,
+  "explanation": "Batch suits large repeated jobs such as payroll."
+ },
+ {
+  "text": "A major disadvantage of batch systems is that:",
+  "options": [
+   "They cannot process large jobs",
+   "They need a network",
+   "They require a graphical interface",
+   "There is no interaction between the user and the job while it runs"
+  ],
+  "answerIndex": 3,
+  "explanation": "Users submit a job and wait; they cannot interact or correct it mid run."
+ },
+ {
+  "text": "Producing monthly bank statements for all customers overnight is a good example of:",
+  "options": [
+   "Real time processing",
+   "Time sharing",
+   "Distributed processing",
+   "Batch processing"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is a large, repetitive job with no need for interaction."
+ },
+ {
+  "text": "Multiprogramming increases CPU utilisation by:",
+  "options": [
+   "Running only one job at a time",
+   "Giving each user a separate CPU",
+   "Removing all I/O operations",
+   "Keeping several jobs in memory so that the CPU switches to another when one waits for I/O"
+  ],
+  "answerIndex": 3,
+  "explanation": "When a job waits, another job uses the CPU."
+ },
+ {
+  "text": "Which statement about multiprogramming and time sharing is correct?",
+  "options": [
+   "Every multiprogramming system is time sharing",
+   "They are exactly the same thing",
+   "Every time sharing system is a multiprogramming system, but not every multiprogramming system is time sharing",
+   "Time sharing systems hold only one job in memory"
+  ],
+  "answerIndex": 2,
+  "explanation": "Time sharing adds fast switching for interactive users on top of multiprogramming."
+ },
+ {
+  "text": "The main goal of time sharing, compared with plain multiprogramming, is to:",
+  "options": [
+   "Minimise response time for interactive users",
+   "Maximise the length of each job",
+   "Avoid using memory",
+   "Run jobs strictly in arrival order"
+  ],
+  "answerIndex": 0,
+  "explanation": "Multiprogramming aims at CPU utilisation; time sharing aims at quick response."
+ },
+ {
+  "text": "SPOOL stands for:",
+  "options": [
+   "System Program Output On Line",
+   "Simultaneous Peripheral Operations On Line",
+   "Sequential Processing Of Online Lists",
+   "Shared Peripheral Operating Language"
+  ],
+  "answerIndex": 1,
+  "explanation": "Spooling overlaps I/O of one job with computation of others."
+ },
+ {
+  "text": "In spooling, the disk is used as:",
+  "options": [
+   "A replacement for the CPU",
+   "A very large buffer between slow devices and the CPU",
+   "A permanent store for the operating system only",
+   "A network connection"
+  ],
+  "answerIndex": 1,
+  "explanation": "Input and output are staged on disk so slow devices do not hold up the CPU."
+ },
+ {
+  "text": "A common everyday example of spooling is:",
+  "options": [
+   "Typing on a keyboard",
+   "Moving the mouse",
+   "Opening a web page",
+   "Print spooling, where documents wait in a queue on disk for the printer"
+  ],
+  "answerIndex": 3,
+  "explanation": "Several users can print; jobs are queued on disk and printed one by one."
+ },
+ {
+  "text": "Spooling batch systems are important historically because they were:",
+  "options": [
+   "The first simple multiprogramming systems",
+   "The first real time systems",
+   "The first distributed systems",
+   "The first personal computers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spooling let I/O of one job overlap with execution of another."
+ },
+ {
+  "text": "The essential property of an interactive system is that:",
+  "options": [
+   "The user communicates directly with the program while it runs",
+   "Jobs are collected and run later",
+   "The system has no keyboard",
+   "Response time is guaranteed to the microsecond"
+  ],
+  "answerIndex": 0,
+  "explanation": "Interactive systems allow on line dialogue between user and program."
+ },
+ {
+  "text": "The essential property of a real time system is that:",
+  "options": [
+   "It runs jobs overnight",
+   "It must respond to events within a guaranteed time limit",
+   "It has many users at terminals",
+   "It never uses interrupts"
+  ],
+  "answerIndex": 1,
+  "explanation": "Correctness depends on both the result and the time it is delivered."
+ },
+ {
+  "text": "Which situation calls for a real time operating system?",
+  "options": [
+   "Printing end of month statements",
+   "Students typing assignments in a lab",
+   "Sharing files across branch offices",
+   "Controlling a robot arm on a factory production line"
+  ],
+  "answerIndex": 3,
+  "explanation": "Machines that must react within deadlines need real time systems."
+ },
+ {
+  "text": "The essential property of a distributed system is that:",
+  "options": [
+   "All processors share one memory and one clock",
+   "It has only one processor",
+   "It cannot share any resources",
+   "Processors do not share memory or a clock and communicate over a network"
+  ],
+  "answerIndex": 3,
+  "explanation": "Distributed systems are loosely coupled machines linked by a network."
+ },
+ {
+  "text": "A hospital with several sites sharing patient records over a network is a good example of:",
+  "options": [
+   "A batch system",
+   "A real time embedded controller",
+   "A distributed system",
+   "A single user system"
+  ],
+  "answerIndex": 2,
+  "explanation": "Separate machines cooperate and share data across the network."
+ },
+ {
+  "text": "A computer lab where many students use terminals at the same time is a good example of:",
+  "options": [
+   "A batch system",
+   "A real time system",
+   "A distributed embedded system",
+   "A time sharing system"
+  ],
+  "answerIndex": 3,
+  "explanation": "Many users share one system interactively."
+ },
+ {
+  "text": "Which of the following is a benefit of distributed systems?",
+  "options": [
+   "Resource sharing, faster computation, reliability and communication",
+   "No need for any network",
+   "Only one user can work at a time",
+   "Guaranteed lower hardware cost in every case"
+  ],
+  "answerIndex": 0,
+  "explanation": "If one site fails, others can continue, and work can be shared."
+ },
+ {
+  "text": "In a time sharing system, each user is given:",
+  "options": [
+   "The whole CPU until the job finishes",
+   "A small slice of CPU time in turn",
+   "A separate processor",
+   "No access to the CPU"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rapid switching gives each user the impression of a dedicated machine."
+ },
+ {
+  "text": "A hard real time system is one in which:",
+  "options": [
+   "Missing a deadline is a system failure",
+   "Deadlines are only targets that can be missed",
+   "There are no deadlines",
+   "Jobs are run once a month"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hard real time systems, such as flight control, must always meet deadlines."
+ },
+ {
+  "text": "A soft real time system is one in which:",
+  "options": [
+   "No task has priority",
+   "A critical task gets priority but an occasional missed deadline is tolerated",
+   "Every missed deadline causes a disaster",
+   "There is no operating system"
+  ],
+  "answerIndex": 1,
+  "explanation": "Multimedia streaming is a typical soft real time example."
+ },
+ {
+  "text": "A common mistake is to think the operating system is the same as:",
+  "options": [
+   "The kernel",
+   "A resource manager",
+   "A control program",
+   "The user interface or a single application program"
+  ],
+  "answerIndex": 3,
+  "explanation": "The interface is only one part; the OS manages all resources beneath it."
+ },
+ {
+  "text": "The kernel is the part of the operating system that:",
+  "options": [
+   "Is loaded only when the user prints",
+   "Runs only during installation",
+   "Is stored only on the internet",
+   "Is always resident in memory and provides core services"
+  ],
+  "answerIndex": 3,
+  "explanation": "The kernel runs at all times and manages core functions."
+ },
+ {
+  "text": "Which job does the operating system perform when a program asks to read a file?",
+  "options": [
+   "It asks the user to type the file again",
+   "It checks access rights, locates the file and transfers the data through the device driver",
+   "It compiles the file",
+   "It deletes the file after reading"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS mediates all I/O and file access."
+ },
+ {
+  "text": "Memory management, as an OS component, is responsible for:",
+  "options": [
+   "Designing the memory chips",
+   "Writing data only to the hard disk",
+   "Keeping track of which parts of memory are in use and by whom",
+   "Choosing the keyboard layout"
+  ],
+  "answerIndex": 2,
+  "explanation": "It decides which processes to load and allocates and frees memory."
+ },
+ {
+  "text": "Secondary storage management, as an OS component, is responsible for:",
+  "options": [
+   "Running the CPU at a higher speed",
+   "Printing documents only",
+   "Free space management, storage allocation and disk scheduling",
+   "Translating source code"
+  ],
+  "answerIndex": 2,
+  "explanation": "Disks must be organised and scheduled efficiently."
+ },
+ {
+  "text": "An operating system for a mobile phone must pay special attention to:",
+  "options": [
+   "Punched cards",
+   "Battery life, touch input and limited memory",
+   "Overnight batch jobs only",
+   "Large operator consoles"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mobile systems balance performance with power use and small screens."
+ },
+ {
+  "text": "Which statement about operating systems is true?",
+  "options": [
+   "Without an operating system, each program would need to control the hardware itself",
+   "An operating system is needed only for printing",
+   "Operating systems are only used on large mainframes",
+   "An operating system replaces the need for hardware"
+  ],
+  "answerIndex": 0,
+  "explanation": "The OS gives every program a common way to use hardware."
+ },
+ {
+  "text": "Which is the best description of a job in a batch system?",
+  "options": [
+   "A user typing at a terminal",
+   "A single key press",
+   "A program together with its data and control instructions submitted for processing",
+   "A web page"
+  ],
+  "answerIndex": 2,
+  "explanation": "Jobs were submitted as decks with control cards and data."
+ },
+ {
+  "text": "Multiprogramming requires the operating system to provide:",
+  "options": [
+   "Memory management and CPU scheduling",
+   "Only a printer driver",
+   "A graphical interface",
+   "No protection at all"
+  ],
+  "answerIndex": 0,
+  "explanation": "Several jobs in memory need to be placed, protected and scheduled."
+ },
+ {
+  "text": "Why does a real time system often have little or no secondary storage use in its critical path?",
+  "options": [
+   "Disks are too cheap",
+   "Disk access is too slow and unpredictable for strict deadlines",
+   "Real time systems never store data",
+   "Disks cannot be connected to real time systems"
+  ],
+  "answerIndex": 1,
+  "explanation": "Predictable timing is more important than large storage."
+ },
+ {
+  "text": "Which of the following is NOT an operating system?",
+  "options": [
+   "Linux",
+   "Windows",
+   "Microsoft Word",
+   "Android"
+  ],
+  "answerIndex": 2,
+  "explanation": "Microsoft Word is an application program."
+ },
+ {
+  "text": "The first program that runs when a computer is switched on, and which loads the operating system, is the:",
+  "options": [
+   "Bootstrap program",
+   "Compiler",
+   "Spooler",
+   "Linker"
+  ],
+  "answerIndex": 0,
+  "explanation": "The bootstrap program, often in firmware, loads the kernel."
+ },
+ {
+  "text": "A user who wants to fix a program error as soon as it appears would prefer:",
+  "options": [
+   "An interactive time sharing system",
+   "A batch system",
+   "An offline system",
+   "A spooling printer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Interactive systems give immediate feedback."
+ },
+ {
+  "text": "Operating systems that run on a network of separate computers and make them appear as one system are called:",
+  "options": [
+   "Batch operating systems",
+   "Single user operating systems",
+   "Distributed operating systems",
+   "Spooling systems"
+  ],
+  "answerIndex": 2,
+  "explanation": "A distributed OS hides the separation between machines."
+ }
+]

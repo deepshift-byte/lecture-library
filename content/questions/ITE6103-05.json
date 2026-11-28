@@ -1,0 +1,904 @@
+[
+ {
+  "text": "Which of these is NOT a necessary condition for deadlock?",
+  "options": [
+   "Mutual exclusion",
+   "Hold and wait",
+   "Circular wait",
+   "Preemption of resources"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In a resource allocation graph, an arrow from a resource to a process is called:",
+  "options": [
+   "A request edge",
+   "A wait edge",
+   "A claim edge",
+   "An assignment edge"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Most operating systems, including Unix, handle deadlock by:",
+  "options": [
+   "Prevention",
+   "Avoidance",
+   "Using the banker's algorithm",
+   "Ignoring the problem"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The algorithm used for avoidance where a resource type has several instances is:",
+  "options": [
+   "The wait for graph",
+   "First come first served",
+   "The resource allocation graph algorithm",
+   "The banker's algorithm"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which is a true statement?",
+  "options": [
+   "Every deadlocked state is unsafe",
+   "Every unsafe state is deadlocked",
+   "Safe states may be deadlocked",
+   "Unsafe states are impossible"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Where every resource type has a single instance, a cycle in the resource allocation graph means:",
+  "options": [
+   "Starvation",
+   "Deadlock",
+   "Safety",
+   "Nothing at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A process uses a resource in the sequence:",
+  "options": [
+   "Use, request, release",
+   "Release, request, use",
+   "Request, release, use",
+   "Request, use, release"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Circular wait can be prevented by:",
+  "options": [
+   "Allowing preemption of all resources",
+   "Imposing a total ordering of resource types and requesting in increasing order",
+   "Sharing every resource",
+   "Increasing the number of processes"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "One protocol for preventing hold and wait requires that a process:",
+  "options": [
+   "Requests and is allocated all its resources before it begins execution",
+   "Never releases a resource",
+   "Holds only one resource for ever",
+   "Runs at the highest priority"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A wait for graph is obtained from a resource allocation graph by:",
+  "options": [
+   "Adding more resources",
+   "Reversing every arrow",
+   "Deleting all cycles",
+   "Removing the resource nodes and joining the appropriate edges"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Recovery from deadlock by process termination may be done by:",
+  "options": [
+   "Restarting the operating system only",
+   "Increasing the priority of every process",
+   "Aborting all deadlocked processes or aborting one at a time until the cycle breaks",
+   "Ignoring the processes"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which set of issues arises in recovery by resource preemption?",
+  "options": [
+   "Selecting a victim, rollback and starvation 13.Deadlock avoidance requires the operating system to know in advance: (a) the names of the users (b) the maximum resources each process may request (c) the size of each program file (d) the speed of the disk",
+   "Paging, swapping and caching",
+   "Seek time, latency and transfer",
+   "Compile, link and load"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A sequence of processes is safe if:",
+  "options": [
+   "The resources each process may still request can be met from what is available plus what the earlier processes hold",
+   "No process ever requests a resource",
+   "All processes are terminated",
+   "Every process holds its maximum need already"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which resource cannot normally be involved in a deadlock?",
+  "options": [
+   "A printer",
+   "A tape drive",
+   "A scanner 16.How often the detection algorithm should be run depends mainly on: (a) the number of users logged in (b) how frequently deadlocks are expected to occur (c) the size of the disk (d) the page size",
+   "A read only file that many processes may read at once"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The difference between deadlock and starvation is that in deadlock the processes:",
+  "options": [
+   "Move slowly",
+   "Will never move again",
+   "Always recover by themselves",
+   "Hold no resources"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The resource allocation graph algorithm for avoidance can be used only where:",
+  "options": [
+   "There are many instances of each resource type",
+   "There are no cycles possible",
+   "Processes never request resources",
+   "Each resource type has a single instance"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A cost of requiring every process to take all its resources at the start is that:",
+  "options": [
+   "Resource utilisation may be low and starvation is possible",
+   "Deadlock still occurs",
+   "Processes run faster",
+   "Memory is wasted by paging"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In deadlock detection where resource types have several instances, the three data structures used are:",
+  "options": [
+   "Page table, frame table and segment table",
+   "Ready queue, device queue and job queue",
+   "Base, limit and offset Section B: five structured questions (fifteen marks each)",
+   "Available, Allocation and Request"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Deadlock is a situation in which:",
+  "options": [
+   "Each process in a set waits for an event that only another process in the set can cause",
+   "A process runs faster than all others",
+   "The CPU is switched off",
+   "A process is waiting for the user to log in"
+  ],
+  "answerIndex": 0,
+  "explanation": "The waiting processes never change state again."
+ },
+ {
+  "text": "Two identical printers of the same model form:",
+  "options": [
+   "Two resource types with one instance each",
+   "No resource type",
+   "One resource type with two instances",
+   "A plotter"
+  ],
+  "answerIndex": 2,
+  "explanation": "Any instance of the type satisfies a request."
+ },
+ {
+  "text": "A printer and a plotter are:",
+  "options": [
+   "Two instances of one type",
+   "The same resource",
+   "Sharable resources",
+   "Different resource types"
+  ],
+  "answerIndex": 3,
+  "explanation": "A request for one cannot be met by the other."
+ },
+ {
+  "text": "The normal order in which a process uses a resource is:",
+  "options": [
+   "Use, request, release",
+   "Release, request, use",
+   "Request, use, release",
+   "Request, release, use"
+  ],
+  "answerIndex": 2,
+  "explanation": "If the request cannot be granted, the process waits."
+ },
+ {
+  "text": "In the matatu picture, each driver holds:",
+  "options": [
+   "The piece of road the other one needs",
+   "No road at all",
+   "Every piece of road",
+   "A broken down vehicle"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each waits for the other to move first, so no one moves."
+ },
+ {
+  "text": "How many conditions must hold at the same time for deadlock to occur?",
+  "options": [
+   "Two",
+   "Three",
+   "Six",
+   "Four"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mutual exclusion, hold and wait, no preemption and circular wait."
+ },
+ {
+  "text": "The mutual exclusion condition for deadlock means:",
+  "options": [
+   "All resources are shared freely",
+   "At least one resource is held in a non sharable mode",
+   "Processes cannot share code",
+   "Only one process exists"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only one process at a time can use that resource."
+ },
+ {
+  "text": "The hold and wait condition means:",
+  "options": [
+   "A process holds no resources",
+   "A process releases everything before waiting",
+   "A process waits for the user",
+   "A process holds at least one resource while waiting for others held by other processes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Holding while waiting builds the chain of dependencies."
+ },
+ {
+  "text": "The no preemption condition means:",
+  "options": [
+   "Resources are taken away whenever needed",
+   "Processes cannot be interrupted",
+   "The CPU cannot be shared",
+   "A resource can be released only voluntarily by the process holding it"
+  ],
+  "answerIndex": 3,
+  "explanation": "Resources cannot be forcibly taken."
+ },
+ {
+  "text": "The circular wait condition means:",
+  "options": [
+   "Processes wait in a straight line",
+   "There is a chain P0 to Pn where each waits for a resource held by the next and Pn waits for P0",
+   "A process waits for itself only",
+   "Processes wait in a round robin queue for the CPU"
+  ],
+  "answerIndex": 1,
+  "explanation": "The chain closes into a circle."
+ },
+ {
+  "text": "In a resource allocation graph, a circle represents:",
+  "options": [
+   "A process",
+   "A resource type",
+   "A request edge",
+   "An instance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rectangles represent resource types."
+ },
+ {
+  "text": "In a resource allocation graph, the dots inside a rectangle show:",
+  "options": [
+   "The number of instances of that resource type",
+   "The number of processes waiting",
+   "The priority of the resource",
+   "How long the resource has been used"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each dot is one instance."
+ },
+ {
+  "text": "An arrow from a process to a resource is a:",
+  "options": [
+   "Assignment edge",
+   "Request edge",
+   "Cycle",
+   "Wait for edge between processes"
+  ],
+  "answerIndex": 1,
+  "explanation": "The process is waiting for an instance."
+ },
+ {
+  "text": "An arrow from a resource to a process is an:",
+  "options": [
+   "Assignment edge",
+   "Request edge",
+   "Error edge",
+   "Release edge"
+  ],
+  "answerIndex": 0,
+  "explanation": "An instance has been allocated to that process."
+ },
+ {
+  "text": "When a request can be met, the request edge is:",
+  "options": [
+   "Deleted and replaced with nothing",
+   "Turned into a cycle",
+   "Duplicated",
+   "Changed into an assignment edge"
+  ],
+  "answerIndex": 3,
+  "explanation": "When the resource is released, the assignment edge is deleted."
+ },
+ {
+  "text": "If a resource allocation graph contains no cycles:",
+  "options": [
+   "All processes are deadlocked",
+   "Deadlock is certain",
+   "The graph is invalid",
+   "No process is deadlocked"
+  ],
+  "answerIndex": 3,
+  "explanation": "A cycle is required for deadlock."
+ },
+ {
+  "text": "If every resource type has exactly one instance, a cycle in the graph is:",
+  "options": [
+   "Necessary but not sufficient",
+   "Neither necessary nor sufficient",
+   "Both necessary and sufficient for deadlock",
+   "Sufficient but not necessary"
+  ],
+  "answerIndex": 2,
+  "explanation": "With single instances, a cycle means deadlock."
+ },
+ {
+  "text": "If some resource types have several instances, a cycle in the graph is:",
+  "options": [
+   "Necessary but not sufficient for deadlock",
+   "Sufficient for deadlock",
+   "Irrelevant",
+   "Impossible"
+  ],
+  "answerIndex": 0,
+  "explanation": "An instance held outside the cycle may be released and break it."
+ },
+ {
+  "text": "Which of these is one of the three ways of handling deadlock?",
+  "options": [
+   "Buy more printers every day",
+   "Ignore the problem and pretend deadlocks never occur",
+   "Switch off the computer every hour",
+   "Remove the operating system"
+  ],
+  "answerIndex": 1,
+  "explanation": "Most operating systems, including Unix, ignore it."
+ },
+ {
+  "text": "Why do most general purpose operating systems ignore deadlock?",
+  "options": [
+   "Deadlocks are impossible",
+   "They have no resources",
+   "Deadlocks are rare, and preventing them adds cost to every request",
+   "Users cannot restart programs"
+  ],
+  "answerIndex": 2,
+  "explanation": "If a deadlock happens, the user can restart the affected program."
+ },
+ {
+  "text": "Prevention and avoidance both belong to the approach of:",
+  "options": [
+   "Allowing deadlock and then recovering",
+   "Ignoring deadlock",
+   "Using a protocol so the system never enters a deadlock state",
+   "Restarting the system daily"
+  ],
+  "answerIndex": 2,
+  "explanation": "Detection and recovery is the second approach."
+ },
+ {
+  "text": "Deadlock avoidance requires the operating system to know in advance:",
+  "options": [
+   "The user's password",
+   "The size of every file",
+   "Which resources each process will request and use during its lifetime",
+   "The speed of the network"
+  ],
+  "answerIndex": 2,
+  "explanation": "With this knowledge, each request can be checked."
+ },
+ {
+  "text": "Deadlock prevention works by:",
+  "options": [
+   "Ensuring that at least one of the four necessary conditions cannot hold",
+   "Checking each request against a safe state",
+   "Allowing deadlock and then aborting processes",
+   "Ignoring the problem"
+  ],
+  "answerIndex": 0,
+  "explanation": "Removing any one condition makes deadlock impossible."
+ },
+ {
+  "text": "Why can mutual exclusion rarely be removed to prevent deadlock?",
+  "options": [
+   "All resources are already sharable",
+   "It is not one of the conditions",
+   "Removing it requires new hardware",
+   "Some resources, such as printers, are genuinely non sharable"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only sharable resources, like read only files, avoid it."
+ },
+ {
+  "text": "Which resource is sharable and cannot be involved in a deadlock?",
+  "options": [
+   "A printer",
+   "A read only file",
+   "A tape drive",
+   "A scanner in use"
+  ],
+  "answerIndex": 1,
+  "explanation": "Many processes may read it at once."
+ },
+ {
+  "text": "One protocol to attack hold and wait is to:",
+  "options": [
+   "Allow processes to hold resources for ever",
+   "Take resources away by force",
+   "Number the resources",
+   "Require each process to request all its resources before it begins"
+  ],
+  "answerIndex": 3,
+  "explanation": "A process then never waits while holding."
+ },
+ {
+  "text": "A disadvantage of the hold and wait protocols is:",
+  "options": [
+   "Circular wait becomes more likely",
+   "Mutual exclusion is lost",
+   "Low resource utilisation and possible starvation",
+   "Processes can never finish"
+  ],
+  "answerIndex": 2,
+  "explanation": "Resources may sit allocated but unused."
+ },
+ {
+  "text": "To attack no preemption, if a process holding resources requests one that is not available:",
+  "options": [
+   "It keeps them and waits",
+   "It is given priority over all others",
+   "All the resources it holds are preempted and it restarts when it can get them all",
+   "The system halts"
+  ],
+  "answerIndex": 2,
+  "explanation": "Its held resources are implicitly released."
+ },
+ {
+  "text": "To attack circular wait, the system:",
+  "options": [
+   "Allows requests in any order",
+   "Imposes a total ordering of resource types and requires requests in increasing order",
+   "Removes all non sharable resources",
+   "Gives every process all resources at once"
+  ],
+  "answerIndex": 1,
+  "explanation": "No cycle can form with ordered requests."
+ },
+ {
+  "text": "With resource ordering, a process holding resource number 5 may request:",
+  "options": [
+   "Resource number 3",
+   "Resource number 1",
+   "Any resource number",
+   "Resource number 7"
+  ],
+  "answerIndex": 3,
+  "explanation": "Requests must be in increasing order."
+ },
+ {
+  "text": "The ordering of resources is defined formally by:",
+  "options": [
+   "A random number generator",
+   "The size of each resource",
+   "A one to one function F from the set of resource types to the natural numbers",
+   "The alphabetical name of each process"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each resource type gets a unique integer."
+ },
+ {
+  "text": "A side effect of deadlock prevention is:",
+  "options": [
+   "More deadlocks",
+   "Higher utilisation always",
+   "Low device utilisation and reduced throughput",
+   "No effect on performance"
+  ],
+  "answerIndex": 2,
+  "explanation": "The restrictions can leave devices idle."
+ },
+ {
+  "text": "The resource allocation state is defined by:",
+  "options": [
+   "The colour of the devices",
+   "The available resources, the allocated resources and the maximum demands of processes",
+   "The number of users only",
+   "The size of the kernel"
+  ],
+  "answerIndex": 1,
+  "explanation": "Avoidance algorithms examine this state."
+ },
+ {
+  "text": "A state is safe if:",
+  "options": [
+   "No process holds any resource",
+   "All processes are deadlocked",
+   "The system can allocate resources to each process up to its maximum in some order and avoid deadlock",
+   "Resources are allocated at random"
+  ],
+  "answerIndex": 2,
+  "explanation": "A safe state has a safe sequence."
+ },
+ {
+  "text": "A safe sequence is one in which:",
+  "options": [
+   "Processes run in alphabetical order",
+   "Every process needs no resources",
+   "Each process's remaining needs can be met by available resources plus those held by processes before it",
+   "The last process always waits for ever"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each process can finish in turn and release its resources."
+ },
+ {
+  "text": "Which statement is true?",
+  "options": [
+   "Every unsafe state is deadlocked",
+   "A safe state can be deadlocked",
+   "Safe and unsafe states are the same",
+   "Every deadlocked state is unsafe, but not every unsafe state is deadlocked"
+  ],
+  "answerIndex": 3,
+  "explanation": "Unsafe only means deadlock can no longer be guaranteed to be avoided."
+ },
+ {
+  "text": "The whole point of deadlock avoidance is to:",
+  "options": [
+   "Allow deadlock and then recover",
+   "Keep the system in a safe state at all times",
+   "Remove all resources",
+   "Ignore deadlocks"
+  ],
+  "answerIndex": 1,
+  "explanation": "Each request is granted only if the new state is safe."
+ },
+ {
+  "text": "The resource allocation graph avoidance algorithm grants a request only if:",
+  "options": [
+   "The process has the highest priority",
+   "The resource has many instances",
+   "There is already a cycle",
+   "Converting the request edge into an assignment edge does not create a cycle"
+  ],
+  "answerIndex": 3,
+  "explanation": "It works only with single instance resources."
+ },
+ {
+  "text": "The resource allocation graph algorithm can be used only when:",
+  "options": [
+   "Each resource type has many instances",
+   "Each resource type has a single instance",
+   "There are no processes",
+   "Resources are sharable"
+  ],
+  "answerIndex": 1,
+  "explanation": "For several instances, the banker's algorithm is used."
+ },
+ {
+  "text": "The banker's algorithm is used for:",
+  "options": [
+   "Deadlock avoidance where resource types have several instances",
+   "Disk scheduling",
+   "Page replacement",
+   "Process creation"
+  ],
+  "answerIndex": 0,
+  "explanation": "It grants requests only if the state stays safe."
+ },
+ {
+  "text": "The banker's algorithm is named after the way a banker:",
+  "options": [
+   "Never commits cash in a way that leaves the bank unable to satisfy all customers eventually",
+   "Counts money every evening",
+   "Locks the safe at night",
+   "Charges interest"
+  ],
+  "answerIndex": 0,
+  "explanation": "The OS grants a request only if all processes can still finish."
+ },
+ {
+  "text": "A system has 10 tape drives. P0 holds 5 and may need 10; P1 holds 2 and may need 4; P2 holds 2 and may need 9. How many drives are available?",
+  "options": [
+   "0",
+   "3",
+   "9",
+   "1"
+  ],
+  "answerIndex": 3,
+  "explanation": "10 − (5 + 2 + 2) = 1."
+ },
+ {
+  "text": "With 12 tape drives, P0 holds 5 (max 10), P1 holds 2 (max 4), P2 holds 2 (max 9). Is <P1, P0, P2> a safe sequence?",
+  "options": [
+   "Yes, because P1 can finish with the 3 free drives, then P0, then P2",
+   "No, because P1 needs more than is available",
+   "No, because P2 must always go first",
+   "It cannot be determined"
+  ],
+  "answerIndex": 0,
+  "explanation": "3 free: P1 needs 2, finishes and gives 5 free; P0 needs 5, finishes and gives 10; P2 needs 7."
+ },
+ {
+  "text": "A deadlock detection algorithm is needed when a system:",
+  "options": [
+   "Uses neither prevention nor avoidance",
+   "Uses the banker's algorithm",
+   "Has only sharable resources",
+   "Uses total ordering of resources"
+  ],
+  "answerIndex": 0,
+  "explanation": "It must detect deadlock and then recover from it."
+ },
+ {
+  "text": "In a wait for graph, a cycle means:",
+  "options": [
+   "No process is waiting",
+   "The processes in the cycle are deadlocked",
+   "The system is in a safe state",
+   "The graph must be redrawn"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is used for single instance resources."
+ },
+ {
+  "text": "The wait for graph cannot be used when:",
+  "options": [
+   "Resource types have one instance",
+   "There are only two processes",
+   "Resource types have several instances",
+   "There are no requests"
+  ],
+  "answerIndex": 2,
+  "explanation": "A matrix based algorithm is used instead."
+ },
+ {
+  "text": "In the detection algorithm for several instances, \"Available\" is:",
+  "options": [
+   "A vector showing the number of available resources of each type",
+   "A matrix of current requests",
+   "A list of deadlocked processes",
+   "The number of CPUs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Allocation and Request are n by m matrices."
+ },
+ {
+  "text": "In the detection algorithm, Request[i, j] = k means:",
+  "options": [
+   "Process Pi is asking for k more instances of resource type Rj",
+   "Pi holds k instances of Rj",
+   "There are k processes waiting",
+   "Rj has k total instances"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Request matrix holds current requests."
+ },
+ {
+  "text": "How often should deadlock detection be run?",
+  "options": [
+   "More often if deadlocks occur frequently, balanced against the cost of running it",
+   "Never",
+   "Only once when the system is installed",
+   "Every microsecond regardless of cost"
+  ],
+  "answerIndex": 0,
+  "explanation": "Delayed detection wastes resources; frequent detection costs CPU time."
+ },
+ {
+  "text": "Aborting all deadlocked processes:",
+  "options": [
+   "Breaks the cycle but discards their partial computations at great expense",
+   "Has no cost",
+   "Never breaks the cycle",
+   "Only works with one process"
+  ],
+  "answerIndex": 0,
+  "explanation": "Long computations may have to be redone."
+ },
+ {
+  "text": "Aborting one process at a time until the cycle is broken has the cost that:",
+  "options": [
+   "All processes are lost at once",
+   "It never breaks the cycle",
+   "The detection algorithm must be run again after each abort",
+   "It requires new hardware"
+  ],
+  "answerIndex": 2,
+  "explanation": "This incurs considerable overhead."
+ },
+ {
+  "text": "Which is one of the three issues in recovery by resource preemption?",
+  "options": [
+   "Buying new resources",
+   "Formatting the disk",
+   "Selecting a victim",
+   "Compiling the program again"
+  ],
+  "answerIndex": 2,
+  "explanation": "The others are rollback and starvation."
+ },
+ {
+  "text": "In resource preemption, rollback means:",
+  "options": [
+   "Moving the process to a new computer",
+   "Deleting the process completely",
+   "Running the process backwards forever",
+   "Returning the victim process to a safe state and restarting it from there"
+  ],
+  "answerIndex": 3,
+  "explanation": "A process that loses a resource cannot continue normally."
+ },
+ {
+  "text": "How can starvation be avoided when choosing victims in resource preemption?",
+  "options": [
+   "Always choose the same process",
+   "Include the number of rollbacks in the cost factor",
+   "Choose a victim at random every time",
+   "Never choose a victim"
+  ],
+  "answerIndex": 1,
+  "explanation": "Otherwise the cheapest process may be picked every time."
+ },
+ {
+  "text": "Student A holds the printer and wants the scanner; student B holds the scanner and wants the printer. This is:",
+  "options": [
+   "Starvation only",
+   "A safe state",
+   "Not a deadlock",
+   "A deadlock with all four conditions present"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each holds one device and waits for the other."
+ },
+ {
+  "text": "In the lab example, the cheapest rule to prevent deadlock is that everyone takes:",
+  "options": [
+   "Whichever device is free",
+   "Both devices at random",
+   "The scanner first and the printer second",
+   "Only the printer"
+  ],
+  "answerIndex": 2,
+  "explanation": "A fixed order removes circular wait."
+ },
+ {
+  "text": "Requiring a student to book both devices before starting removes which condition?",
+  "options": [
+   "Hold and wait",
+   "Mutual exclusion",
+   "No preemption",
+   "Circular wait"
+  ],
+  "answerIndex": 0,
+  "explanation": "No one holds a device while waiting for another."
+ },
+ {
+  "text": "Allowing a lab assistant to cancel a job and free a device removes which condition?",
+  "options": [
+   "Hold and wait",
+   "Mutual exclusion",
+   "No preemption",
+   "Circular wait"
+  ],
+  "answerIndex": 2,
+  "explanation": "The resource can then be taken away."
+ },
+ {
+  "text": "How does deadlock differ from starvation?",
+  "options": [
+   "They are exactly the same",
+   "Starvation always involves a cycle",
+   "Deadlock affects only one process",
+   "In deadlock processes can never move; in starvation a process could move but others keep being chosen"
+  ],
+  "answerIndex": 3,
+  "explanation": "Starvation is unfairness; deadlock is a permanent block."
+ },
+ {
+  "text": "How does prevention differ from avoidance?",
+  "options": [
+   "Avoidance removes a condition permanently",
+   "Prevention removes a condition permanently; avoidance checks each request against a safe state",
+   "They are the same method",
+   "Prevention needs advance knowledge of all requests"
+  ],
+  "answerIndex": 1,
+  "explanation": "Avoidance keeps all four conditions possible."
+ },
+ {
+  "text": "Resources allocated to deadlocked processes will:",
+  "options": [
+   "Be used by the deadlocked processes",
+   "Be destroyed",
+   "Speed up",
+   "Stay idle until the deadlock is broken"
+  ],
+  "answerIndex": 3,
+  "explanation": "Idle resources are the cost of delayed detection."
+ },
+ {
+  "text": "The process chosen to lose its resources or to be aborted during recovery is called the:",
+  "options": [
+   "Parent",
+   "Banker",
+   "Victim",
+   "Spooler"
+  ],
+  "answerIndex": 2,
+  "explanation": "Victims are usually chosen by lowest cost."
+ },
+ {
+  "text": "One option after a deadlock is detected is to:",
+  "options": [
+   "Inform the operator and let them deal with it by hand",
+   "Ignore it for ever",
+   "Delete the operating system",
+   "Add more processes"
+  ],
+  "answerIndex": 0,
+  "explanation": "The other is automatic recovery."
+ },
+ {
+  "text": "In the cycle P1 → R1 → P2 → R3 → P3 → R2 → P1 with single instance resources, P2 is waiting for:",
+  "options": [
+   "R1, which it already holds",
+   "R3, which is held by P3",
+   "Nothing",
+   "R2, which it holds"
+  ],
+  "answerIndex": 1,
+  "explanation": "The arrow P2 → R3 is a request edge."
+ }
+]

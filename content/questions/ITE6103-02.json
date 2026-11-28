@@ -1,0 +1,1003 @@
+[
+ {
+  "text": "A process that cannot continue until an input operation finishes is in the:",
+  "options": [
+   "New state",
+   "Waiting state",
+   "Ready state",
+   "Terminated state"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which field of the process control block holds the address of the next instruction?",
+  "options": [
+   "Pointer",
+   "Process number",
+   "Event information",
+   "Program counter"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The scheduler that controls the degree of multiprogramming by admitting jobs into memory is the:",
+  "options": [
+   "Short term scheduler",
+   "Long term scheduler",
+   "Dispatcher",
+   "Device scheduler"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Context switch time is best described as:",
+  "options": [
+   "Useful work",
+   "Pure overhead",
+   "Input and output time",
+   "Compilation time"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Two processes running the same program:",
+  "options": [
+   "Must share the same data",
+   "Are really one process",
+   "Each have their own data and resources",
+   "Cannot exist"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The process control block is:",
+  "options": [
+   "A part of the program code",
+   "The data structure holding all the information the operating system needs about one process",
+   "An area of the disk",
+   "A register inside the processor"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A process moves from the new state to the ready state when it is:",
+  "options": [
+   "Dispatched by the short term scheduler",
+   "Interrupted",
+   "Swapped out",
+   "Admitted by the long term scheduler"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The change from the ready state to the running state is carried out by the:",
+  "options": [
+   "Long term scheduler",
+   "Medium term scheduler",
+   "Device handler",
+   "Short term scheduler"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A process that has been moved out of main memory onto disk is said to be:",
+  "options": [
+   "Terminated",
+   "Running",
+   "Suspended",
+   "Created"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The queue that holds all the processes in the system is the:",
+  "options": [
+   "Ready queue",
+   "Job queue",
+   "Device queue",
+   "Free queue 11.How many device queues does a system keep? (a) exactly one (b) one for each device (c) one for each process (d) one for each user"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The medium term scheduler is part of the:",
+  "options": [
+   "Dispatching function",
+   "Compilation process",
+   "Swapping function",
+   "File system"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is NOT saved when a process is switched?",
+  "options": [
+   "The program counter",
+   "The registers in use",
+   "The source code of the program",
+   "The input and output state"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "When the operating system receives a CREATE system call it:",
+  "options": [
+   "Deletes the parent",
+   "Compiles the program",
+   "Writes the process to disk",
+   "Takes a new process control block from the free pool and inserts it into the ready list"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "When a process is terminated by a DELETE call, the operating system:",
+  "options": [
+   "Reclaims its resources and returns its control block to the free pool",
+   "Keeps its files open",
+   "Restarts it immediately",
+   "Moves it to the running state"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is a benefit of cooperating processes?",
+  "options": [
+   "Sharing of information",
+   "Fewer registers are needed",
+   "The processor is switched off",
+   "Programs become shorter"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Communication between cooperating processes is achieved through:",
+  "options": [
+   "Compilation and linking",
+   "Shared memory and message passing",
+   "Paging and segmentation",
+   "Spooling and buffering"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is a static entity?",
+  "options": [
+   "A program",
+   "A process",
+   "A context switch",
+   "A ready queue"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "At any instant, the number of processes in the running state on one processor is:",
+  "options": [
+   "Zero",
+   "One",
+   "Equal to the number of ready processes",
+   "Unlimited"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The behaviour of cooperating processes is described as:",
+  "options": [
+   "Always predictable",
+   "Impossible to reproduce in any circumstances",
+   "Fixed at compile time Section B: five structured questions (fifteen marks each)",
+   "Nondeterministic"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A process is best defined as:",
+  "options": [
+   "A program stored on disk",
+   "A file containing source code",
+   "A hardware component of the CPU",
+   "A sequential program in execution"
+  ],
+  "answerIndex": 3,
+  "explanation": "A process is a program that is running, with its own data, resources and state."
+ },
+ {
+  "text": "Which of these is NOT one of the four components of a process?",
+  "options": [
+   "The object program",
+   "The compiler that produced it",
+   "The data",
+   "The status of the process execution"
+  ],
+  "answerIndex": 1,
+  "explanation": "A process is made of the object program, the data, the resources and the status."
+ },
+ {
+  "text": "A program differs from a process because a program is:",
+  "options": [
+   "Static, while a process is dynamic",
+   "Dynamic, while a process is static",
+   "Always running, while a process never runs",
+   "Stored in the CPU registers"
+  ],
+  "answerIndex": 0,
+  "explanation": "A program is static text; a process is that program in execution."
+ },
+ {
+  "text": "Which statement about a program is correct?",
+  "options": [
+   "It exists only for a limited period of time",
+   "It changes state as it runs",
+   "It does not perform any action by itself",
+   "It holds the processor"
+  ],
+  "answerIndex": 2,
+  "explanation": "A program only becomes active when executed as a process."
+ },
+ {
+  "text": "If three users run the same text editor at the same time, there are:",
+  "options": [
+   "Three programs and one process",
+   "One program and one process",
+   "Three programs and three kernels",
+   "One program and three processes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each running copy is a separate process with its own data."
+ },
+ {
+  "text": "In the recipe analogy, the recipe written in the book represents:",
+  "options": [
+   "A program",
+   "A process",
+   "A context switch",
+   "A scheduler"
+  ],
+  "answerIndex": 0,
+  "explanation": "The cooking of the recipe is the process; the written recipe is the program."
+ },
+ {
+  "text": "How many states does a process have in the basic five state model?",
+  "options": [
+   "Three: start, run and stop",
+   "Two: running and not running",
+   "Five: new, ready, running, waiting and terminated",
+   "Seven, including zombie and orphan"
+  ],
+  "answerIndex": 2,
+  "explanation": "The model uses new, ready, running, waiting and terminated."
+ },
+ {
+  "text": "A process that has just been created and not yet admitted is in the:",
+  "options": [
+   "Ready state",
+   "Running state",
+   "New state",
+   "Terminated state"
+  ],
+  "answerIndex": 2,
+  "explanation": "New processes wait to be admitted to the pool of runnable processes."
+ },
+ {
+  "text": "A process waiting only for the processor to be given to it is in the:",
+  "options": [
+   "Waiting state",
+   "New state",
+   "Ready state",
+   "Terminated state"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ready processes have everything except the CPU."
+ },
+ {
+  "text": "A process that cannot continue until an I/O operation completes is in the:",
+  "options": [
+   "Ready state",
+   "Running state",
+   "Waiting state",
+   "New state"
+  ],
+  "answerIndex": 2,
+  "explanation": "Waiting, also called blocked, means waiting for an event."
+ },
+ {
+  "text": "How many processes can be in the running state on a single processor at one instant?",
+  "options": [
+   "Two",
+   "Only one",
+   "As many as there are users",
+   "Unlimited"
+  ],
+  "answerIndex": 1,
+  "explanation": "A single processor executes only one process at a time."
+ },
+ {
+  "text": "When a process changes state, the operating system:",
+  "options": [
+   "Places its process control block in the list for the new state",
+   "Deletes its process control block",
+   "Recompiles the program",
+   "Restarts the computer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The PCB moves between the queues that represent states."
+ },
+ {
+  "text": "When a waiting process's I/O completes, it moves to the:",
+  "options": [
+   "Running state directly",
+   "Ready state",
+   "New state",
+   "Terminated state"
+  ],
+  "answerIndex": 1,
+  "explanation": "It must wait again for the short term scheduler to choose it."
+ },
+ {
+  "text": "A running process whose time slice expires moves to the:",
+  "options": [
+   "Waiting state",
+   "Terminated state",
+   "Ready state",
+   "New state"
+  ],
+  "answerIndex": 2,
+  "explanation": "An interrupt preempts it and it rejoins the ready queue."
+ },
+ {
+  "text": "A running process that issues an I/O request moves to the:",
+  "options": [
+   "Ready state",
+   "New state",
+   "Terminated state",
+   "Waiting state"
+  ],
+  "answerIndex": 3,
+  "explanation": "It must wait for the I/O to complete."
+ },
+ {
+  "text": "Which is a characteristic of a suspended process?",
+  "options": [
+   "It is always running",
+   "It is not immediately available for execution",
+   "It cannot be swapped to disk",
+   "It can remove itself from suspension whenever it wishes"
+  ],
+  "answerIndex": 1,
+  "explanation": "A suspended process stays suspended until the agent that suspended it releases it."
+ },
+ {
+  "text": "Moving a whole process out of main memory to disk is called:",
+  "options": [
+   "Spooling",
+   "Linking",
+   "Swapping",
+   "Paging in"
+  ],
+  "answerIndex": 2,
+  "explanation": "Swapping frees main memory by moving a process image to disk."
+ },
+ {
+  "text": "A user who suspends a process in order to debug it is an example of suspension for:",
+  "options": [
+   "Swapping",
+   "Timing",
+   "Interactive user request",
+   "Parent process request"
+  ],
+  "answerIndex": 2,
+  "explanation": "Users may pause a process to inspect it."
+ },
+ {
+  "text": "A parent suspending a child to coordinate its descendants is suspension for:",
+  "options": [
+   "Swapping",
+   "Timing",
+   "Parent process request",
+   "Interactive user request"
+  ],
+  "answerIndex": 2,
+  "explanation": "Parents may suspend children to modify or coordinate them."
+ },
+ {
+  "text": "PCB stands for:",
+  "options": [
+   "Program counter buffer",
+   "Process control block",
+   "Processor cache block",
+   "Peripheral control bus"
+  ],
+  "answerIndex": 1,
+  "explanation": "The PCB holds everything the OS needs to know about one process."
+ },
+ {
+  "text": "The \"pointer\" field of a PCB is used to:",
+  "options": [
+   "Point to the next instruction",
+   "Link PCBs together to form scheduling queues",
+   "Point to the user's home directory",
+   "Point to the printer"
+  ],
+  "answerIndex": 1,
+  "explanation": "PCBs are linked into lists that represent queues."
+ },
+ {
+  "text": "The program counter in a PCB holds:",
+  "options": [
+   "The number of programs on disk",
+   "The process priority",
+   "The address of the next instruction to execute for that process",
+   "The amount of memory used"
+  ],
+  "answerIndex": 2,
+  "explanation": "Saving the program counter lets the process resume where it stopped."
+ },
+ {
+  "text": "Base and limit register values are stored in the PCB as:",
+  "options": [
+   "Accounting information",
+   "Memory management information",
+   "Event information",
+   "The list of open files"
+  ],
+  "answerIndex": 1,
+  "explanation": "They describe where the process lives in memory."
+ },
+ {
+  "text": "The amount of processor time used and time limits are stored in the PCB as:",
+  "options": [
+   "Memory management information",
+   "Accounting information",
+   "CPU registers",
+   "Event information"
+  ],
+  "answerIndex": 1,
+  "explanation": "Accounting information supports billing and limits."
+ },
+ {
+  "text": "For a blocked process, the PCB field that records what it waits for is the:",
+  "options": [
+   "Event information",
+   "Program counter",
+   "Process number",
+   "Pointer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Event information names the event the process is waiting on."
+ },
+ {
+  "text": "The unique number that identifies a process in the system is the:",
+  "options": [
+   "Program counter",
+   "Base register",
+   "Process number (process identifier)",
+   "Accounting number"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each process has a unique ID, shown as PID in ps."
+ },
+ {
+  "text": "Which does the PCB NOT normally contain?",
+  "options": [
+   "The process state",
+   "The program code itself",
+   "CPU register values",
+   "The list of open files"
+  ],
+  "answerIndex": 1,
+  "explanation": "The code sits in the process's memory area, not in the PCB."
+ },
+ {
+  "text": "A list of processes waiting for a particular device is a:",
+  "options": [
+   "Ready queue",
+   "Job queue",
+   "Free list",
+   "Device queue"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each device has its own queue."
+ },
+ {
+  "text": "In a queuing diagram, a rectangle represents:",
+  "options": [
+   "A resource that serves the queue",
+   "A process",
+   "A state transition",
+   "A queue"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rectangles are queues, circles are resources and arrows show flow."
+ },
+ {
+  "text": "In a queuing diagram, a circle represents:",
+  "options": [
+   "A queue",
+   "A terminated process",
+   "An interrupt",
+   "The resource that serves a queue"
+  ],
+  "answerIndex": 3,
+  "explanation": "Circles stand for resources such as the CPU or a device."
+ },
+ {
+  "text": "Which event does NOT move a running process out of the CPU?",
+  "options": [
+   "Issuing an I/O request",
+   "Creating a child and waiting for it",
+   "An interrupt that forces it off the CPU",
+   "Adding a new file to the disk by another user"
+  ],
+  "answerIndex": 3,
+  "explanation": "The other three are the events listed for a running process."
+ },
+ {
+  "text": "In the two state process model, a process is either:",
+  "options": [
+   "Ready or waiting",
+   "New or terminated",
+   "Running or not running",
+   "Suspended or swapped"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is the simplest model of scheduling."
+ },
+ {
+  "text": "The queue of not running processes in the two state model is usually implemented as:",
+  "options": [
+   "An array of programs on disk",
+   "A single register",
+   "A printer spool file",
+   "A linked list of pointers to processes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each entry points to a particular process."
+ },
+ {
+  "text": "The long term scheduler is also called the:",
+  "options": [
+   "Job scheduler",
+   "CPU scheduler",
+   "Dispatcher",
+   "Swapper"
+  ],
+  "answerIndex": 0,
+  "explanation": "It selects jobs from disk to load into memory."
+ },
+ {
+  "text": "The short term scheduler is also called the:",
+  "options": [
+   "CPU scheduler",
+   "Job scheduler",
+   "Swapping scheduler",
+   "Loader"
+  ],
+  "answerIndex": 0,
+  "explanation": "It chooses which ready process gets the CPU next."
+ },
+ {
+  "text": "Which scheduler controls the degree of multiprogramming?",
+  "options": [
+   "The short term scheduler",
+   "The long term scheduler",
+   "The dispatcher",
+   "The device driver"
+  ],
+  "answerIndex": 1,
+  "explanation": "It decides how many processes are admitted into memory."
+ },
+ {
+  "text": "The degree of multiprogramming is:",
+  "options": [
+   "The number of processes in memory",
+   "The number of CPUs",
+   "The speed of the clock",
+   "The size of the disk"
+  ],
+  "answerIndex": 0,
+  "explanation": "More processes in memory means a higher degree of multiprogramming."
+ },
+ {
+  "text": "For the degree of multiprogramming to stay stable:",
+  "options": [
+   "No process may ever end",
+   "The rate of process creation must equal the rate of processes leaving the system",
+   "Only one process may be in memory",
+   "The CPU must be idle half the time"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arrivals must balance departures."
+ },
+ {
+  "text": "The main aim of the long term scheduler is to:",
+  "options": [
+   "Provide a balanced mix of CPU bound and I/O bound jobs",
+   "Run the shortest job first only",
+   "Swap processes to disk",
+   "Handle interrupts"
+  ],
+  "answerIndex": 0,
+  "explanation": "A good mix keeps both CPU and devices busy."
+ },
+ {
+  "text": "Which scheduler runs most frequently?",
+  "options": [
+   "The short term scheduler",
+   "The long term scheduler",
+   "The medium term scheduler",
+   "They all run equally often"
+  ],
+  "answerIndex": 0,
+  "explanation": "It makes a decision every time the CPU must be given to a process."
+ },
+ {
+  "text": "Time sharing systems usually have:",
+  "options": [
+   "No long term scheduler, or a very small one",
+   "No short term scheduler",
+   "Only a long term scheduler",
+   "No schedulers at all"
+  ],
+  "answerIndex": 0,
+  "explanation": "Users log in directly, so jobs are not batched for admission."
+ },
+ {
+  "text": "The state change caused by the long term scheduler is:",
+  "options": [
+   "Ready to running",
+   "New to ready",
+   "Running to waiting",
+   "Waiting to ready"
+  ],
+  "answerIndex": 1,
+  "explanation": "It admits new processes into memory."
+ },
+ {
+  "text": "The state change caused by the short term scheduler is:",
+  "options": [
+   "Ready to running",
+   "New to ready",
+   "Ready to suspended",
+   "Running to terminated"
+  ],
+  "answerIndex": 0,
+  "explanation": "It dispatches a ready process onto the CPU."
+ },
+ {
+  "text": "Moving a suspended process to secondary storage is also called:",
+  "options": [
+   "Rolling in",
+   "Spooling",
+   "Dispatching",
+   "Rolling out"
+  ],
+  "answerIndex": 3,
+  "explanation": "Swapping out is also called rolling out."
+ },
+ {
+  "text": "A context switch is:",
+  "options": [
+   "Changing the user's password",
+   "Switching the computer off and on",
+   "Saving the state of one process and loading the saved state of another",
+   "Moving a file between directories"
+  ],
+  "answerIndex": 2,
+  "explanation": "It lets the CPU change from one process to another."
+ },
+ {
+  "text": "During a context switch the registers of the outgoing process are saved in its:",
+  "options": [
+   "Source program",
+   "Device queue",
+   "Process control block",
+   "Printer buffer"
+  ],
+  "answerIndex": 2,
+  "explanation": "The PCB, also called the process descriptor, holds the saved state."
+ },
+ {
+  "text": "Why is context switch time described as pure overhead?",
+  "options": [
+   "It produces extra output",
+   "No useful user work is done while it happens",
+   "It speeds up the CPU",
+   "It is done by the user"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is necessary but does not advance any user's job."
+ },
+ {
+  "text": "Context switch time depends heavily on:",
+  "options": [
+   "The size of the monitor",
+   "The user's typing speed",
+   "The colour of the desktop",
+   "Hardware support, such as the number of registers and register sets"
+  ],
+  "answerIndex": 3,
+  "explanation": "More registers mean more to save; multiple register sets reduce copying."
+ },
+ {
+  "text": "A processor has 16 general registers and 4 status registers. Each register needs 1 store and each store takes 2 time units. Using (n + m) × b × K, how long does saving the state take?",
+  "options": [
+   "32 time units",
+   "20 time units",
+   "64 time units",
+   "40 time units"
+  ],
+  "answerIndex": 3,
+  "explanation": "(16 + 4) × 1 × 2 = 40."
+ },
+ {
+  "text": "Which information is NOT saved when a process is switched?",
+  "options": [
+   "The text of the user's documents on disk",
+   "The program counter",
+   "The base and limit register values",
+   "The accounting information"
+  ],
+  "answerIndex": 0,
+  "explanation": "Files on disk stay where they are; only the process state is saved."
+ },
+ {
+  "text": "The call used to create a process has the form:",
+  "options": [
+   "CREATE (processid, attributes)",
+   "DELETE (processid)",
+   "OPEN (filename)",
+   "SWAP (memory)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The OS creates a process with the supplied or default attributes."
+ },
+ {
+  "text": "When a process creates another process, the creator is called the:",
+  "options": [
+   "Child",
+   "Sibling",
+   "Orphan",
+   "Parent"
+  ],
+  "answerIndex": 3,
+  "explanation": "The created process is the child."
+ },
+ {
+  "text": "Because a child may itself create children, processes form a:",
+  "options": [
+   "Single queue",
+   "Tree",
+   "Ring",
+   "Table with no relations"
+  ],
+  "answerIndex": 1,
+  "explanation": "Parent and child relationships form a process tree."
+ },
+ {
+  "text": "When the OS receives a CREATE call, it inserts the new PCB into the:",
+  "options": [
+   "Terminated list",
+   "Printer queue",
+   "Waiting list for the disk",
+   "Ready list"
+  ],
+  "answerIndex": 3,
+  "explanation": "Inserting it into the ready list makes the process eligible to run."
+ },
+ {
+  "text": "Which parameter is typically needed at process creation?",
+  "options": [
+   "The user's phone number",
+   "The monitor resolution",
+   "The keyboard language",
+   "Priority"
+  ],
+  "answerIndex": 3,
+  "explanation": "Priority, privilege level, memory need and access rights are given at creation."
+ },
+ {
+  "text": "After creating a child, one execution possibility is that the parent:",
+  "options": [
+   "Is deleted immediately",
+   "Becomes the child of its child",
+   "Loses all its memory",
+   "Waits until some or all of its children have terminated"
+  ],
+  "answerIndex": 3,
+  "explanation": "The other possibility is that the parent runs at the same time as its children."
+ },
+ {
+  "text": "For the child's address space, one possibility is that the child:",
+  "options": [
+   "Is a duplicate of the parent",
+   "Has no address space",
+   "Shares the CPU registers of the parent at all times",
+   "Must be on a different computer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The other possibility is that a new program is loaded into the child."
+ },
+ {
+  "text": "The DELETE system call:",
+  "options": [
+   "Creates a new process",
+   "Swaps a process to disk",
+   "Renames a process",
+   "Ends a process and reclaims its resources"
+  ],
+  "answerIndex": 3,
+  "explanation": "The OS reclaims resources, closes files and frees the PCB."
+ },
+ {
+  "text": "Which is a reason for a parent to terminate a child?",
+  "options": [
+   "The child has opened a file",
+   "The child has exceeded its allowed use of a resource",
+   "The child is in the ready state",
+   "The child has a lower process number"
+  ],
+  "answerIndex": 1,
+  "explanation": "Others: the task is no longer needed, or the parent itself is ending."
+ },
+ {
+  "text": "When a parent terminates and the system does not allow children to continue, this is called:",
+  "options": [
+   "Cascading termination",
+   "Spooling",
+   "Swapping",
+   "Dispatching"
+  ],
+  "answerIndex": 0,
+  "explanation": "All children are terminated along with the parent."
+ },
+ {
+  "text": "A cooperating process is one that:",
+  "options": [
+   "Can affect or be affected by other executing processes",
+   "Never shares any data",
+   "Runs only on its own computer",
+   "Has no parent"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sharing data makes processes cooperating."
+ },
+ {
+  "text": "Which is a benefit of cooperating processes?",
+  "options": [
+   "Guaranteed deterministic output",
+   "Less need for synchronisation",
+   "Modularity",
+   "No need for communication"
+  ],
+  "answerIndex": 2,
+  "explanation": "Benefits are information sharing, speed up, modularity and convenience."
+ },
+ {
+  "text": "One process prints abc and another prints CBA. Which output is impossible?",
+  "options": [
+   "aabbcc",
+   "abcCBA",
+   "CBAabc",
+   "abCcBA"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each process prints its own letters in its own order, and only one a, b and c exist."
+ },
+ {
+  "text": "With shared memory communication, responsibility for using the shared area correctly lies with:",
+  "options": [
+   "The operating system alone",
+   "The application programmer",
+   "The hardware vendor",
+   "The device driver"
+  ],
+  "answerIndex": 1,
+  "explanation": "The OS only provides the shared area."
+ },
+ {
+  "text": "With message passing, responsibility for communication lies with:",
+  "options": [
+   "The application programmer alone",
+   "The printer",
+   "The operating system",
+   "The compiler"
+  ],
+  "answerIndex": 2,
+  "explanation": "The OS delivers messages between processes."
+ },
+ {
+  "text": "In Linux ps output, a process in state Z is a:",
+  "options": [
+   "Zombie that has terminated but not yet been collected by its parent",
+   "Process that is running",
+   "Process sleeping on I/O",
+   "Newly created process"
+  ],
+  "answerIndex": 0,
+  "explanation": "The entry stays in the process table until the parent reads its exit status."
+ },
+ {
+  "text": "In Linux ps output, state S corresponds in the five state model to:",
+  "options": [
+   "Running",
+   "New",
+   "Waiting",
+   "Terminated"
+  ],
+  "answerIndex": 2,
+  "explanation": "S means sleeping, waiting for an event."
+ },
+ {
+  "text": "A child process whose parent has ended is called an:",
+  "options": [
+   "Zombie that cannot be removed",
+   "Ready process with no PCB",
+   "Interrupt",
+   "Orphan, and most systems give it a new parent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Orphans are adopted so their resources are reclaimed correctly."
+ },
+ {
+  "text": "Which Linux command shows processes as a tree with their identifiers?",
+  "options": [
+   "pstree -p",
+   "ls -l",
+   "cat /etc/passwd",
+   "chmod 755"
+  ],
+  "answerIndex": 0,
+  "explanation": "pstree shows parent and child relationships."
+ },
+ {
+  "text": "Which Windows command lists running processes?",
+  "options": [
+   "tasklist",
+   "dir",
+   "copy",
+   "format"
+  ],
+  "answerIndex": 0,
+  "explanation": "taskkill ends a process; tasklist lists them."
+ },
+ {
+  "text": "Which statement is a common mistake?",
+  "options": [
+   "A process moves from waiting to ready",
+   "A process moves from waiting straight to running",
+   "Only the short term scheduler moves a process from ready to running",
+   "A program is static and a process is dynamic"
+  ],
+  "answerIndex": 1,
+  "explanation": "A process leaving the waiting state goes back to the ready queue first."
+ },
+ {
+  "text": "The dispatcher is the part of the system that:",
+  "options": [
+   "Gives the processor to the process chosen by the short term scheduler",
+   "Admits jobs from disk",
+   "Prints output",
+   "Deletes old files"
+  ],
+  "answerIndex": 0,
+  "explanation": "The dispatcher performs the switch to the chosen process."
+ }
+]

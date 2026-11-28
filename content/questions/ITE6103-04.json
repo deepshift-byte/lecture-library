@@ -1,0 +1,926 @@
+[
+ {
+  "text": "A race condition arises because of:",
+  "options": [
+   "Unprotected shared data",
+   "Slow hardware",
+   "Too little memory",
+   "A missing compiler"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which is NOT a requirement for mutual exclusion?",
+  "options": [
+   "Only one process in the critical section",
+   "No deadlock or starvation",
+   "Processes must alternate strictly",
+   "A process stays in the critical section for a finite time only"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The wait operation on a semaphore S:",
+  "options": [
+   "Decreases S and may block the process",
+   "Increases S",
+   "Deletes S",
+   "Disables interrupts"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Disabling interrupts as a way of achieving mutual exclusion works only:",
+  "options": [
+   "On a multiprocessor",
+   "In batch systems",
+   "On a single processor machine",
+   "In real time systems"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In a monitor, the number of processes that may execute at one time is:",
+  "options": [
+   "Two",
+   "Any number",
+   "It depends on the number of condition variables",
+   "One"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The critical section of a program is the part that:",
+  "options": [
+   "Runs fastest",
+   "Reaches the shared resource",
+   "Handles errors",
+   "Calls the compiler"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Busy waiting means that a process:",
+  "options": [
+   "Repeatedly tests a condition in a loop",
+   "Sleeps until woken",
+   "Is swapped to disk",
+   "Is terminated"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Dekker's algorithm is a:",
+  "options": [
+   "Hardware instruction",
+   "Software solution to mutual exclusion for two processes",
+   "Scheduling policy",
+   "Page replacement rule"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A drawback of the simple turn based solution is that the two processes:",
+  "options": [
+   "Cannot share memory",
+   "Must strictly alternate in using their critical sections",
+   "Must run on separate processors",
+   "Cannot be interrupted"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The test and set instruction is useful because it is:",
+  "options": [
+   "Written in a high level language",
+   "Carried out as one indivisible action",
+   "Slower than software",
+   "Part of the file system"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The signal operation on a semaphore:",
+  "options": [
+   "Blocks the caller",
+   "Clears the queue",
+   "Increases the value and wakes one waiting process",
+   "Disables interrupts"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A binary semaphore can take the values:",
+  "options": [
+   "Any integer",
+   "0, 1 and 2",
+   "Negative values only",
+   "0 and 1 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The original names of the wait and signal operations, P and V, come from the Dutch words meaning:",
+  "options": [
+   "To lock and to unlock",
+   "To read and to write",
+   "To test and to increment",
+   "To start and to stop"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The two operations on a condition variable inside a monitor are:",
+  "options": [
+   "Wait and signal",
+   "Lock and unlock",
+   "Cwait and csignal",
+   "Open and close"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "If a process inside a monitor issues csignal and no process is waiting on that condition, then the signal is:",
+  "options": [
+   "Queued for later",
+   "Sent to the kernel",
+   "Returned as an error",
+   "Lost"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Interleaving of processes rather than true overlapping happens on a machine with:",
+  "options": [
+   "Two processors",
+   "Four processors",
+   "No processor",
+   "One processor"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Starvation means that a process:",
+  "options": [
+   "Waits for ever while other processes keep being chosen ahead of it",
+   "Runs out of memory",
+   "Is terminated by its parent",
+   "Has no files open"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the echo procedure example, the variable that causes the trouble is:",
+  "options": [
+   "Chout",
+   "Getchar",
+   "Putchar",
+   "Chin"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A disadvantage of semaphores is that they are:",
+  "options": [
+   "Essentially shared global variables that can be reached from anywhere in a program",
+   "Machine dependent",
+   "Impossible to implement",
+   "Slower than busy waiting"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is NOT one of the difficulties brought by concurrency?",
+  "options": [
+   "Sharing of global resources",
+   "Difficulty in allocating resources well",
+   "The hardware becomes faster  Section B: five structured questions (fifteen marks each)",
+   "Difficulty in locating a programming error"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "On a single processor multiprogramming system, concurrent processes are:",
+  "options": [
+   "Truly overlapped at the same instant",
+   "Run strictly one after another to completion",
+   "Interleaved in time so that they appear to run at the same time",
+   "Run on separate machines"
+  ],
+  "answerIndex": 2,
+  "explanation": "True overlap needs more than one processor."
+ },
+ {
+  "text": "On a multiprocessor system, processes can be:",
+  "options": [
+   "Only interleaved",
+   "Only run one at a time",
+   "Never run concurrently",
+   "Both interleaved and overlapped"
+  ],
+  "answerIndex": 3,
+  "explanation": "Two processes can really run at the same instant on different processors."
+ },
+ {
+  "text": "Which is one of the three difficulties of concurrency?",
+  "options": [
+   "Programs always run slower",
+   "Memory cannot be shared",
+   "Processes can never communicate",
+   "Programming errors are hard to locate because results are not reproducible"
+  ],
+  "answerIndex": 3,
+  "explanation": "Others are sharing global resources and allocating resources optimally."
+ },
+ {
+  "text": "The relative speed of concurrent processes depends on:",
+  "options": [
+   "Only the size of the disk",
+   "The colour of the screen",
+   "The activity of other processes, interrupt handling and scheduling policies",
+   "The length of the program name"
+  ],
+  "answerIndex": 2,
+  "explanation": "Speed cannot be predicted, so correctness must not depend on it."
+ },
+ {
+  "text": "In the echo procedure, the variable whose sharing causes the error is:",
+  "options": [
+   "chin",
+   "getchar",
+   "putchar",
+   "echo"
+  ],
+  "answerIndex": 0,
+  "explanation": "chin is overwritten by P2 before P1 uses it."
+ },
+ {
+  "text": "In the echo example, P1 is interrupted after reading x, and P2 reads and displays y. What is the final result?",
+  "options": [
+   "x and y are both displayed once",
+   "x is lost and y is displayed twice",
+   "Only x is displayed",
+   "Nothing is displayed"
+  ],
+  "answerIndex": 1,
+  "explanation": "P1 resumes and displays the y that P2 left in chin."
+ },
+ {
+  "text": "Why is the echo procedure kept as one shared copy in global memory?",
+  "options": [
+   "It is too large to copy",
+   "Every application needs it, so sharing one copy saves space",
+   "The hardware forbids copies",
+   "Only one application can run at a time"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sharing is efficient but introduces the risk of interference."
+ },
+ {
+  "text": "When only one process at a time may be inside echo, what happens to P2 while P1 is suspended inside?",
+  "options": [
+   "P2 overwrites chin",
+   "P2 is terminated",
+   "P2 runs echo at the same time",
+   "P2 is blocked from entering and must wait"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mutual exclusion makes P2 wait until P1 leaves."
+ },
+ {
+  "text": "The lesson of the echo example is that shared global variables must be protected by:",
+  "options": [
+   "Controlling the code that reaches them",
+   "Making them larger",
+   "Renaming them",
+   "Printing them"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only controlled access to the code prevents interference."
+ },
+ {
+  "text": "A race condition occurs when:",
+  "options": [
+   "Two programs are compiled at once",
+   "The final result depends on the order in which concurrent processes execute",
+   "A process runs faster than expected",
+   "The CPU overheats"
+  ],
+  "answerIndex": 1,
+  "explanation": "The outcome changes with timing."
+ },
+ {
+  "text": "P1 sets shared variable a to 1 and P2 sets a to 2. The final value of a is determined by:",
+  "options": [
+   "The process that writes first",
+   "The process with the lower number",
+   "The process that writes last",
+   "The compiler"
+  ],
+  "answerIndex": 2,
+  "explanation": "The \"loser\" of the race decides the final value."
+ },
+ {
+  "text": "Which is one of the things the OS must ensure because of race conditions?",
+  "options": [
+   "Every process runs at the same speed",
+   "No process ever shares data",
+   "The output of a process does not depend on its speed relative to other processes",
+   "Processes run only at night"
+  ],
+  "answerIndex": 2,
+  "explanation": "Results must be independent of relative speed."
+ },
+ {
+  "text": "Processes that compete for resources without knowing others exist are:",
+  "options": [
+   "Directly aware of each other",
+   "Indirectly aware of each other",
+   "Unaware of each other",
+   "Cooperating by name"
+  ],
+  "answerIndex": 2,
+  "explanation": "They exchange no information."
+ },
+ {
+  "text": "Processes that share an object such as a file or buffer are:",
+  "options": [
+   "Unaware of each other",
+   "Directly aware of each other",
+   "Independent",
+   "Indirectly aware of each other"
+  ],
+  "answerIndex": 3,
+  "explanation": "Each knows that some other process may use the object."
+ },
+ {
+  "text": "Processes designed to work together and communicate by name are:",
+  "options": [
+   "Unaware of each other",
+   "Indirectly aware of each other",
+   "Never concurrent",
+   "Directly aware of each other"
+  ],
+  "answerIndex": 3,
+  "explanation": "They cooperate explicitly through communication."
+ },
+ {
+  "text": "The critical section is:",
+  "options": [
+   "The part of the OS that boots the system",
+   "The last line of a program",
+   "The part of a program that reaches a shared resource",
+   "The part of memory reserved for the kernel"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only one process at a time may execute its critical section for a given resource."
+ },
+ {
+  "text": "How many requirements for a mutual exclusion solution are listed in the chapter?",
+  "options": [
+   "Two",
+   "Six",
+   "Four",
+   "Ten"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mutual exclusion, non interference, no indefinite delay, entry without delay, no speed assumptions, finite stay."
+ },
+ {
+  "text": "Which is a requirement for mutual exclusion?",
+  "options": [
+   "A process may stay in its critical section for ever",
+   "A process remains inside its critical section for a finite time only",
+   "Processes must run at the same speed",
+   "Only one processor may exist"
+  ],
+  "answerIndex": 1,
+  "explanation": "The six requirements include a finite stay."
+ },
+ {
+  "text": "The requirement that no assumptions be made about relative speeds or number of processors ensures that:",
+  "options": [
+   "Processes must be fast",
+   "The solution works on any speed of processes and any number of CPUs",
+   "Only one CPU is allowed",
+   "The solution uses timing tricks"
+  ],
+  "answerIndex": 1,
+  "explanation": "A correct solution cannot rely on timing."
+ },
+ {
+  "text": "When no process is in its critical section, a process asking to enter must:",
+  "options": [
+   "Wait a fixed time",
+   "Be allowed in without delay",
+   "Wait for another process to enter first",
+   "Be refused"
+  ],
+  "answerIndex": 1,
+  "explanation": "This requirement prevents needless waiting."
+ },
+ {
+  "text": "The three conditions in the chapter summary that a critical section solution must satisfy are:",
+  "options": [
+   "Speed, size and cost",
+   "Interleaving, overlapping and spooling",
+   "Paging, segmentation and swapping",
+   "Mutual exclusion, progress and bounded waiting"
+  ],
+  "answerIndex": 3,
+  "explanation": "These are the classic conditions."
+ },
+ {
+  "text": "In the igloo and blackboard picture, the blackboard represents:",
+  "options": [
+   "The shared variable turn",
+   "The CPU",
+   "The critical section itself",
+   "The disk"
+  ],
+  "answerIndex": 0,
+  "explanation": "A process enters only when its number is on the blackboard."
+ },
+ {
+  "text": "Repeatedly checking a condition in a loop while waiting is called:",
+  "options": [
+   "Spooling",
+   "Swapping",
+   "Busy waiting",
+   "Blocking"
+  ],
+  "answerIndex": 2,
+  "explanation": "Busy waiting wastes processor time."
+ },
+ {
+  "text": "A drawback of the simple turn based solution is that:",
+  "options": [
+   "It does not provide mutual exclusion",
+   "It needs special hardware",
+   "The processes must strictly alternate in using their critical sections",
+   "It works only for one process"
+  ],
+  "answerIndex": 2,
+  "explanation": "A process wanting the resource twice in a row must wait for the other."
+ },
+ {
+  "text": "In the turn based solution, if one process fails:",
+  "options": [
+   "The other process runs faster",
+   "The system recovers automatically",
+   "The other process is blocked for ever",
+   "Both processes restart"
+  ],
+  "answerIndex": 2,
+  "explanation": "The turn is never given back."
+ },
+ {
+  "text": "Which is a general drawback of software solutions to mutual exclusion?",
+  "options": [
+   "They need special CPUs",
+   "They are complicated to program and allow busy waiting",
+   "They cannot provide mutual exclusion",
+   "They are built into all hardware"
+  ],
+  "answerIndex": 1,
+  "explanation": "Blocking waiting processes would be more efficient than spinning."
+ },
+ {
+  "text": "Disabling interrupts guarantees mutual exclusion on a single processor because:",
+  "options": [
+   "It speeds up the CPU",
+   "It blocks all processes permanently",
+   "It switches off the disk",
+   "A process cannot be interrupted while in its critical section"
+  ],
+  "answerIndex": 3,
+  "explanation": "Without interrupts, no other process can be scheduled."
+ },
+ {
+  "text": "A major disadvantage of disabling interrupts is that it:",
+  "options": [
+   "Works only on multiprocessors",
+   "Never provides mutual exclusion",
+   "Requires a monitor",
+   "Works only in a single processor environment"
+  ],
+  "answerIndex": 3,
+  "explanation": "Other CPUs can still run and access the shared data."
+ },
+ {
+  "text": "Another disadvantage of disabling interrupts is that:",
+  "options": [
+   "It requires too much memory",
+   "It is impossible to program",
+   "Interrupts can be lost if they are not serviced promptly",
+   "It makes processes run in parallel"
+  ],
+  "answerIndex": 2,
+  "explanation": "Delayed interrupts may be missed, and starvation is possible."
+ },
+ {
+  "text": "The test and set instruction is executed:",
+  "options": [
+   "As one indivisible action",
+   "In two separate steps that can be interrupted",
+   "Only by the user",
+   "Only during booting"
+  ],
+  "answerIndex": 0,
+  "explanation": "Atomicity is what makes it useful for mutual exclusion."
+ },
+ {
+  "text": "In testset(i), if i equals 0, the instruction:",
+  "options": [
+   "Sets i to 0 and returns false",
+   "Returns false without changing i",
+   "Sets i to 1 and returns true",
+   "Halts the computer"
+  ],
+  "answerIndex": 2,
+  "explanation": "Otherwise it returns false."
+ },
+ {
+  "text": "An advantage of the test and set instruction is that it:",
+  "options": [
+   "Eliminates busy waiting",
+   "Prevents all deadlock",
+   "Applies to any number of processes",
+   "Prevents starvation"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is simple, general and supports several critical sections."
+ },
+ {
+  "text": "A disadvantage of the test and set instruction is that:",
+  "options": [
+   "It works for only two processes",
+   "Busy waiting, starvation and deadlock are still possible",
+   "It is hard to verify",
+   "It cannot support multiple critical sections"
+  ],
+  "answerIndex": 1,
+  "explanation": "Waiting processes still spin."
+ },
+ {
+  "text": "A semaphore is:",
+  "options": [
+   "A hardware interrupt",
+   "A type of disk",
+   "An integer variable reached only through the atomic operations wait and signal",
+   "A user interface element"
+  ],
+  "answerIndex": 2,
+  "explanation": "Apart from initialisation, only wait and signal may touch it."
+ },
+ {
+  "text": "The original name for wait is P, from the Dutch word:",
+  "options": [
+   "Verhogen, meaning to increment",
+   "Proberen, meaning to test",
+   "Plaatsen, meaning to place",
+   "Pauzeren, meaning to pause"
+  ],
+  "answerIndex": 1,
+  "explanation": "V, for signal, comes from verhogen."
+ },
+ {
+  "text": "The original name for signal is V, from the Dutch word:",
+  "options": [
+   "Verhogen, meaning to increment",
+   "Proberen, meaning to test",
+   "Vrijgeven, meaning to release",
+   "Verlaten, meaning to leave"
+  ],
+  "answerIndex": 0,
+  "explanation": "Signal increments the semaphore."
+ },
+ {
+  "text": "The signal(S) operation:",
+  "options": [
+   "Decreases S by one",
+   "Sets S to zero",
+   "Deletes S",
+   "Increases S by one"
+  ],
+  "answerIndex": 3,
+  "explanation": "signal(S) is S = S + 1."
+ },
+ {
+  "text": "The wait(S) operation, as written in the chapter:",
+  "options": [
+   "Increases S by one",
+   "Waits while S is less than or equal to 0, then decreases S by one",
+   "Sets S to 1 immediately",
+   "Never changes S"
+  ],
+  "answerIndex": 1,
+  "explanation": "It tests and then decrements S indivisibly."
+ },
+ {
+  "text": "Why must wait and signal be executed indivisibly?",
+  "options": [
+   "So no two processes can modify the semaphore value at the same moment",
+   "To make them run slower",
+   "So the user can watch",
+   "Because the disk requires it"
+  ],
+  "answerIndex": 0,
+  "explanation": "The test and modify in wait must not be interrupted."
+ },
+ {
+  "text": "A semaphore S initialised to 1 is used to guard a critical section. P1 calls wait(S). What is S now, and what happens if P2 calls wait(S)?",
+  "options": [
+   "S is 2 and P2 enters",
+   "S is 1 and both enter",
+   "S is 0 and P2 must wait",
+   "S is -5 and the system crashes"
+  ],
+  "answerIndex": 2,
+  "explanation": "P1 took the only permit, so P2 waits until P1 signals."
+ },
+ {
+  "text": "Which is an attractive property of semaphores?",
+  "options": [
+   "They are machine independent",
+   "They are provided by the hardware",
+   "They guarantee proper usage",
+   "They are linked in the language to the data they protect"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are also simple to implement and easy to check."
+ },
+ {
+  "text": "Which is a drawback of semaphores?",
+  "options": [
+   "There is no control over, or guarantee of, their proper usage",
+   "They are hard to implement",
+   "They depend on the machine",
+   "They allow only one critical section in a system"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are essentially shared global variables usable from anywhere."
+ },
+ {
+  "text": "A semaphore drawback is that it serves two purposes, which are:",
+  "options": [
+   "Paging and segmentation",
+   "Compiling and linking",
+   "Reading and printing",
+   "Mutual exclusion and scheduling constraints"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mixing both makes programs harder to read."
+ },
+ {
+  "text": "A monitor is:",
+  "options": [
+   "A programming language construct that provides the power of a semaphore but is easier to control",
+   "A computer screen",
+   "A hardware timer",
+   "A disk scheduling algorithm"
+  ],
+  "answerIndex": 0,
+  "explanation": "It groups shared data with the procedures that use it."
+ },
+ {
+  "text": "Which language implements monitors?",
+  "options": [
+   "Java",
+   "HTML",
+   "SQL",
+   "CSS"
+  ],
+  "answerIndex": 0,
+  "explanation": "Concurrent Pascal, Pascal Plus, Modula 2, Modula 3 and Java implement monitors."
+ },
+ {
+  "text": "A monitor is made up of:",
+  "options": [
+   "One or more procedures, an initialisation sequence and local data",
+   "Only global variables",
+   "A single hardware register",
+   "A disk and a printer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its local data is reached only through its procedures."
+ },
+ {
+  "text": "How many processes may execute inside a monitor at a time?",
+  "options": [
+   "Two",
+   "One",
+   "Any number",
+   "None"
+  ],
+  "answerIndex": 1,
+  "explanation": "Others that invoke it are blocked until it is free."
+ },
+ {
+  "text": "The local data of a monitor can be reached by:",
+  "options": [
+   "Only the procedures of the monitor",
+   "Any procedure in the program",
+   "Only the operating system",
+   "Only the hardware"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is what makes monitors safer than semaphores."
+ },
+ {
+  "text": "A process enters a monitor by:",
+  "options": [
+   "Writing to its local data directly",
+   "Disabling interrupts",
+   "Invoking one of its procedures",
+   "Calling DELETE"
+  ],
+  "answerIndex": 2,
+  "explanation": "Entry is only through the monitor's procedures."
+ },
+ {
+  "text": "The operation cwait(c) in a monitor:",
+  "options": [
+   "Resumes a process waiting on c",
+   "Destroys the monitor",
+   "Suspends the calling process on condition c and frees the monitor for another process",
+   "Increments a semaphore"
+  ],
+  "answerIndex": 2,
+  "explanation": "The process resumes just after cwait when signalled."
+ },
+ {
+  "text": "The operation csignal(c) in a monitor:",
+  "options": [
+   "Resumes one process blocked on condition c, or does nothing if none is waiting",
+   "Blocks the caller on c",
+   "Always resumes every waiting process",
+   "Increments c and stores the value"
+  ],
+  "answerIndex": 0,
+  "explanation": "If nobody is waiting, the signal is lost."
+ },
+ {
+  "text": "How does a monitor signal differ from a semaphore signal?",
+  "options": [
+   "A monitor signal is always saved",
+   "If no process is waiting, a monitor signal is simply lost",
+   "A monitor signal increments a counter",
+   "There is no difference"
+  ],
+  "answerIndex": 1,
+  "explanation": "Semaphore signals change the count; monitor signals are not remembered."
+ },
+ {
+  "text": "In the monitor based producer and consumer problem, the producer adds to the buffer through:",
+  "options": [
+   "Direct access to the buffer",
+   "A system interrupt",
+   "The consumer's stack",
+   "The append procedure inside the monitor"
+  ],
+  "answerIndex": 3,
+  "explanation": "The producer has no direct access to the buffer."
+ },
+ {
+  "text": "In the producer and consumer monitor, before adding, the append procedure checks the condition:",
+  "options": [
+   "Not empty",
+   "Empty",
+   "Not full",
+   "Deleted"
+  ],
+  "answerIndex": 2,
+  "explanation": "If the buffer is full, the producer is blocked on that condition."
+ },
+ {
+  "text": "Two clerks both read a balance of 100,000. Clerk A adds 50,000 and writes 150,000; then clerk B subtracts 20,000 from the old value and writes 80,000. This is:",
+  "options": [
+   "A race condition, and the deposit is lost",
+   "A correct result",
+   "Deadlock",
+   "Spooling"
+  ],
+  "answerIndex": 0,
+  "explanation": "The final balance should be 130,000."
+ },
+ {
+  "text": "With the clerks' read, calculate and write steps guarded by a binary semaphore, the final balance is:",
+  "options": [
+   "80,000 shillings",
+   "150,000 shillings",
+   "130,000 shillings, whichever clerk goes first",
+   "100,000 shillings"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mutual exclusion serialises the updates."
+ },
+ {
+  "text": "Which statement about race conditions is true?",
+  "options": [
+   "They give a wrong answer only on some runs, which makes them hard to find",
+   "They always give a wrong answer",
+   "They never give a wrong answer",
+   "They happen only on single user systems"
+  ],
+  "answerIndex": 0,
+  "explanation": "The error depends on timing."
+ },
+ {
+  "text": "Placing the whole program inside the critical section is a mistake because:",
+  "options": [
+   "It makes the program incorrect in every case",
+   "It is not allowed by compilers",
+   "It deletes shared data",
+   "It destroys the benefit of concurrency"
+  ],
+  "answerIndex": 3,
+  "explanation": "Critical sections should be short."
+ },
+ {
+  "text": "How does a semaphore wait (blocking implementation) differ from busy waiting?",
+  "options": [
+   "It keeps the processor spinning",
+   "It is the same as busy waiting",
+   "It terminates the process",
+   "It blocks the process and releases the processor"
+  ],
+  "answerIndex": 3,
+  "explanation": "Busy waiting wastes CPU cycles; blocking does not."
+ },
+ {
+  "text": "A process that takes a semaphore and never signals it will:",
+  "options": [
+   "Speed up the system",
+   "Release it automatically",
+   "Cause the semaphore to reset",
+   "Block every other process waiting on that semaphore for ever"
+  ],
+  "answerIndex": 3,
+  "explanation": "Forgetting to signal is a common mistake."
+ },
+ {
+  "text": "Two threads each add 1 to a shared counter 100,000 times without protection. A likely result is:",
+  "options": [
+   "Exactly 200,000 every time",
+   "A total less than 200,000 that changes from run to run",
+   "Exactly 100,000 every time",
+   "A compile error"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lost updates from the race reduce the total."
+ },
+ {
+  "text": "Starvation means:",
+  "options": [
+   "A process uses no memory",
+   "The CPU runs out of power",
+   "A process finishes too early",
+   "A process waits for ever because others keep being chosen ahead of it"
+  ],
+  "answerIndex": 3,
+  "explanation": "Fairness rules prevent starvation."
+ },
+ {
+  "text": "Concurrency is defined as:",
+  "options": [
+   "Running only one process at a time",
+   "Running processes on different days",
+   "Several processes making progress during the same period, interleaved or overlapped",
+   "Compiling several files"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both interleaving and overlapping are concurrency."
+ },
+ {
+  "text": "A condition variable is:",
+  "options": [
+   "A global integer used anywhere in the program",
+   "A hardware flag",
+   "A variable inside a monitor on which a process may wait with cwait and be woken with csignal",
+   "A variable stored on disk"
+  ],
+  "answerIndex": 2,
+  "explanation": "Condition variables can be reached only inside the monitor."
+ }
+]

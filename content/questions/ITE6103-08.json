@@ -1,0 +1,959 @@
+[
+ {
+  "text": "The register that the host writes in order to start a command is the:",
+  "options": [
+   "Status register",
+   "Control register",
+   "Data in register",
+   "Interrupt vector"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Busy waiting is another name for:",
+  "options": [
+   "Interrupt handling",
+   "Buffering",
+   "Polling",
+   "Spooling"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The interrupt line reserved for events such as unrecoverable memory errors is:",
+  "options": [
+   "Maskable",
+   "Non maskable",
+   "Vectored",
+   "Prioritised"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In a DMA transfer the processor is interrupted:",
+  "options": [
+   "For every byte",
+   "For every word",
+   "Once when the whole block is done",
+   "Never"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which service copies queued files to a printer one job at a time?",
+  "options": [
+   "Caching",
+   "Spooling",
+   "Scheduling",
+   "Polling"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The status register of a device holds bits showing:",
+  "options": [
+   "The next command to execute",
+   "Whether the device is busy, whether data are available and whether an error has occurred",
+   "The data to be written",
+   "The address of the handler"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "When device A plugs into device B, which plugs into device C, which plugs into a port, the arrangement is called a daisy chain and it usually operates as:",
+  "options": [
+   "A bus",
+   "A driver",
+   "A controller",
+   "A spool"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The interrupt vector is:",
+  "options": [
+   "A wire on the motherboard",
+   "A register in the device",
+   "A part of the page table",
+   "A table holding the addresses of the interrupt handlers"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The special instruction executed by a system call to enter the kernel is known as:",
+  "options": [
+   "A page fault",
+   "A context switch",
+   "A seek",
+   "A trap or software interrupt"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A block device:",
+  "options": [
+   "Transfers bytes one at a time",
+   "Transfers a whole block of bytes as a unit",
+   "Cannot be read",
+   "Has no controller"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A device that transfers bytes one by one is called a:",
+  "options": [
+   "Block device",
+   "Character stream device",
+   "Network device",
+   "Timer"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The main purpose of the device driver layer is to:",
+  "options": [
+   "Speed up the processor",
+   "Allocate memory",
+   "Hide the differences among device controllers from the rest of the kernel",
+   "Schedule processes"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "When an application makes a blocking system call, the application is:",
+  "options": [
+   "Terminated",
+   "Given more processor time",
+   "Moved from the run queue to a wait queue",
+   "Copied to disk 14.One reason for buffering is to: (a) cope with a speed mismatch between the producer and the consumer of a data stream (b) reduce the number of files (c) increase the number of interrupts (d) shorten the ready queue"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A cache differs from a buffer because a cache:",
+  "options": [
+   "Holds a copy of data that also exist somewhere else",
+   "Is always on disk",
+   "May hold the only copy of the data",
+   "Cannot be read quickly"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The hardware that measures elapsed time and triggers operations at set times is the:",
+  "options": [
+   "Interrupt controller",
+   "Direct memory access controller",
+   "Host adapter",
+   "Programmable interval timer"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which of these is a human interface device?",
+  "options": [
+   "A disk",
+   "A keyboard",
+   "A network card",
+   "A DMA controller"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A transient failure, such as a lost network packet, is usually handled by:",
+  "options": [
+   "Terminating the process at once",
+   "Retrying the operation",
+   "Reformatting the disk",
+   "Disabling the driver"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Scheduling input and output requests aims mainly to:",
+  "options": [
+   "Improve overall performance, share access fairly and reduce average waiting time",
+   "Reduce the size of files",
+   "Increase the number of interrupts",
+   "Remove the need for drivers"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A host adapter is:",
+  "options": [
+   "A type of cable",
+   "A print queue",
+   "A kind of buffer Section B: five structured questions (fifteen marks each)",
+   "A bus controller often built as a separate circuit board that plugs into the computer"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which is an example of a transmission device?",
+  "options": [
+   "A keyboard",
+   "A hard disk",
+   "A network card",
+   "A mouse"
+  ],
+  "answerIndex": 2,
+  "explanation": "Modems and network cards transmit data."
+ },
+ {
+  "text": "Which is an example of a human interface device?",
+  "options": [
+   "A tape drive",
+   "A keyboard",
+   "A modem",
+   "A network card"
+  ],
+  "answerIndex": 1,
+  "explanation": "Screens, keyboards and mice are human interface devices."
+ },
+ {
+  "text": "The connection point through which a device communicates with the machine is a:",
+  "options": [
+   "Bus",
+   "Buffer",
+   "Cache",
+   "Port"
+  ],
+  "answerIndex": 3,
+  "explanation": "A serial port is an example."
+ },
+ {
+  "text": "A common set of wires shared by one or more devices is a:",
+  "options": [
+   "Port",
+   "Bus",
+   "Register",
+   "Driver"
+  ],
+  "answerIndex": 1,
+  "explanation": "Devices share the bus to communicate."
+ },
+ {
+  "text": "When device A plugs into B, B plugs into C and C plugs into the computer, the arrangement is a:",
+  "options": [
+   "Star",
+   "Daisy chain",
+   "Ring buffer",
+   "Spool"
+  ],
+  "answerIndex": 1,
+  "explanation": "A daisy chain usually operates as a bus."
+ },
+ {
+  "text": "A controller is:",
+  "options": [
+   "A collection of electronics that can operate a port, a bus or a device",
+   "A program that schedules processes",
+   "A type of cable",
+   "A user who controls the computer"
+  ],
+  "answerIndex": 0,
+  "explanation": "A serial port controller is a simple single chip example."
+ },
+ {
+  "text": "A SCSI controller built as a separate circuit board is often called a:",
+  "options": [
+   "Daisy chain",
+   "Spooler",
+   "Host adapter",
+   "Pager"
+  ],
+  "answerIndex": 2,
+  "explanation": "It usually has its own processor, microcode and memory."
+ },
+ {
+  "text": "How many registers does a typical I/O port have?",
+  "options": [
+   "One",
+   "Two",
+   "Four",
+   "Eight"
+  ],
+  "answerIndex": 2,
+  "explanation": "Status, control, data in and data out."
+ },
+ {
+  "text": "The status register is:",
+  "options": [
+   "Written by the host to start a command",
+   "Used to hold output data",
+   "Read by the host to see states such as command completed or device error",
+   "Used to hold input data"
+  ],
+  "answerIndex": 2,
+  "explanation": "It reports the state of the device."
+ },
+ {
+  "text": "The control register is:",
+  "options": [
+   "Written by the host to start a command or change the device mode",
+   "Read by the host to check errors",
+   "Used to hold input data",
+   "Used only by the user"
+  ],
+  "answerIndex": 0,
+  "explanation": "For a serial port it can set duplex, parity, word length and speed."
+ },
+ {
+  "text": "The data in register holds:",
+  "options": [
+   "Output data the host sends",
+   "Input data that the host reads from the device",
+   "The device's status bits",
+   "The interrupt vector"
+  ],
+  "answerIndex": 1,
+  "explanation": "Data out holds data the host sends to the device."
+ },
+ {
+  "text": "The data out register is:",
+  "options": [
+   "Read by the host to get input",
+   "Read to check for errors",
+   "Used to set the device speed",
+   "Written by the host to send output data to the device"
+  ],
+  "answerIndex": 3,
+  "explanation": "It holds output data."
+ },
+ {
+  "text": "Data registers are typically:",
+  "options": [
+   "One megabyte in size",
+   "One bit only",
+   "One to four bytes in size",
+   "As large as the disk"
+  ],
+  "answerIndex": 2,
+  "explanation": "FIFO chips can extend their capacity."
+ },
+ {
+  "text": "A FIFO chip in a controller is used to:",
+  "options": [
+   "Replace the CPU",
+   "Store the operating system",
+   "Hold a small burst of data until the device or host can receive it",
+   "Decide which process runs"
+  ],
+  "answerIndex": 2,
+  "explanation": "It expands capacity beyond one data register."
+ },
+ {
+  "text": "To \"set\" a bit means to:",
+  "options": [
+   "Write a zero into it",
+   "Read its value",
+   "Write a one into it",
+   "Delete it"
+  ],
+  "answerIndex": 2,
+  "explanation": "To clear a bit is to write a zero."
+ },
+ {
+  "text": "The controller sets the busy bit when:",
+  "options": [
+   "It is ready for the next command",
+   "The host is idle",
+   "It is working",
+   "An error has been fixed"
+  ],
+  "answerIndex": 2,
+  "explanation": "It clears the busy bit when ready to accept a command."
+ },
+ {
+  "text": "The host signals that a command is available by setting the:",
+  "options": [
+   "Busy bit",
+   "Command ready bit",
+   "Error bit",
+   "Parity bit"
+  ],
+  "answerIndex": 1,
+  "explanation": "The controller then sets busy and carries out the command."
+ },
+ {
+  "text": "In the polling protocol, the first step is that the host:",
+  "options": [
+   "Sets the command ready bit",
+   "Writes a byte into data in",
+   "Repeatedly reads the busy bit until it becomes clear",
+   "Raises an interrupt"
+  ],
+  "answerIndex": 2,
+  "explanation": "This loop is busy waiting."
+ },
+ {
+  "text": "When the controller finishes a successful write, it:",
+  "options": [
+   "Sets the busy bit",
+   "Raises a non maskable interrupt",
+   "Clears the command ready bit, the error bit and the busy bit",
+   "Deletes the data"
+  ],
+  "answerIndex": 2,
+  "explanation": "Clearing the error bit shows success."
+ },
+ {
+  "text": "Polling is a reasonable method when:",
+  "options": [
+   "The device is very slow",
+   "The wait may be very long",
+   "The controller and the device are fast and the wait is short",
+   "The CPU has many other jobs"
+  ],
+  "answerIndex": 2,
+  "explanation": "For long waits, interrupts are better."
+ },
+ {
+  "text": "The CPU senses the interrupt request line:",
+  "options": [
+   "After executing every instruction",
+   "Once per hour",
+   "Only at boot",
+   "Only when the user presses a key"
+  ],
+  "answerIndex": 0,
+  "explanation": "This lets it respond promptly."
+ },
+ {
+  "text": "When the CPU detects an interrupt, it:",
+  "options": [
+   "Shuts down",
+   "Saves a small amount of state and jumps to the interrupt handler at a fixed address",
+   "Deletes the current process",
+   "Ignores it until the next boot"
+  ],
+  "answerIndex": 1,
+  "explanation": "The handler services the device then returns."
+ },
+ {
+  "text": "The interrupt handler ends by executing:",
+  "options": [
+   "A return from interrupt instruction",
+   "A shutdown command",
+   "A new process",
+   "A compile command"
+  ],
+  "answerIndex": 0,
+  "explanation": "This returns the CPU to its earlier state."
+ },
+ {
+  "text": "Which is one of the three extra interrupt features a modern OS needs?",
+  "options": [
+   "An interrupt for every keystroke of the user's name",
+   "Interrupts that can never be handled",
+   "A separate CPU for every interrupt",
+   "Multilevel interrupts with high and low priorities"
+  ],
+  "answerIndex": 3,
+  "explanation": "Others are deferring interrupts and efficient dispatch."
+ },
+ {
+  "text": "The non maskable interrupt line is reserved for:",
+  "options": [
+   "Ordinary keyboard input",
+   "Events such as unrecoverable memory errors",
+   "Printer paper out messages",
+   "Mouse movement"
+  ],
+  "answerIndex": 1,
+  "explanation": "It cannot be switched off."
+ },
+ {
+  "text": "The maskable interrupt line:",
+  "options": [
+   "Can never be turned off",
+   "Is reserved for memory errors",
+   "Can be turned off by the CPU during critical instruction sequences",
+   "Is used only by the power supply"
+  ],
+  "answerIndex": 2,
+  "explanation": "Device controllers use the maskable line."
+ },
+ {
+  "text": "The purpose of a vectored interrupt mechanism is to:",
+  "options": [
+   "Slow down interrupt handling",
+   "Make interrupts impossible",
+   "Store user files",
+   "Avoid a single handler searching all possible interrupt sources"
+  ],
+  "answerIndex": 3,
+  "explanation": "The right handler is reached directly."
+ },
+ {
+  "text": "Interrupt priority levels allow:",
+  "options": [
+   "All interrupts to be ignored",
+   "Low priority interrupts to block high priority ones",
+   "Only one interrupt in the life of the system",
+   "A high priority interrupt to preempt the handling of a low priority one"
+  ],
+  "answerIndex": 3,
+  "explanation": "Low priority handling can be deferred without masking all interrupts."
+ },
+ {
+  "text": "Which of these is an exception handled by the interrupt mechanism?",
+  "options": [
+   "Saving a file normally",
+   "Dividing by zero",
+   "Opening a menu",
+   "Typing a letter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Others include bad memory access and privileged instructions in user mode."
+ },
+ {
+  "text": "A system call is:",
+  "options": [
+   "A telephone call to the system administrator",
+   "A hardware error",
+   "A function called by an application to invoke a kernel service",
+   "A type of bus"
+  ],
+  "answerIndex": 2,
+  "explanation": "It executes a software interrupt, or trap."
+ },
+ {
+  "text": "The special instruction a system call executes to enter the kernel is a:",
+  "options": [
+   "Software interrupt, or trap",
+   "Non maskable interrupt",
+   "DMA request",
+   "Polling loop"
+  ],
+  "answerIndex": 0,
+  "explanation": "The trap transfers control to the kernel."
+ },
+ {
+  "text": "The kernel code that completes a disk read is implemented as:",
+  "options": [
+   "A single user program",
+   "A spooler daemon",
+   "A batch job",
+   "A pair of high and low priority interrupt handlers"
+  ],
+  "answerIndex": 3,
+  "explanation": "The high priority one starts the next transfer quickly."
+ },
+ {
+  "text": "The high priority disk interrupt handler:",
+  "options": [
+   "Copies data to the application",
+   "Calls the user directly",
+   "Records status, clears the interrupt, starts the next transfer and raises a low priority interrupt",
+   "Shuts down the disk"
+  ],
+  "answerIndex": 2,
+  "explanation": "The low priority handler finishes the user level transfer."
+ },
+ {
+  "text": "DMA stands for:",
+  "options": [
+   "Direct memory access",
+   "Dynamic memory allocation",
+   "Device management area",
+   "Disk mapping algorithm"
+  ],
+  "answerIndex": 0,
+  "explanation": "It moves blocks between device and memory without the CPU."
+ },
+ {
+  "text": "DMA is especially useful for devices such as:",
+  "options": [
+   "Keyboards sending one character",
+   "Mice sending small movements",
+   "Power buttons",
+   "Disks, where many bytes move in one operation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Large block transfers gain most."
+ },
+ {
+  "text": "With DMA and interrupts, the CPU is notified:",
+  "options": [
+   "After every byte",
+   "Never",
+   "Only after the entire block has been transferred",
+   "Before the transfer starts only"
+  ],
+  "answerIndex": 2,
+  "explanation": "One interrupt at the end replaces many."
+ },
+ {
+  "text": "Without DMA, during a large transfer the processor would:",
+  "options": [
+   "Be completely idle",
+   "Transfer data faster",
+   "Not be involved at all",
+   "Supply the address and bus signals for every byte or word, using nearly all its time"
+  ],
+  "answerIndex": 3,
+  "explanation": "DMA frees the CPU for other work."
+ },
+ {
+  "text": "Which statement about DMA is true?",
+  "options": [
+   "DMA removes the need for interrupts completely",
+   "DMA requires polling every byte",
+   "DMA still raises an interrupt at the end of the block",
+   "DMA is used only for keyboards"
+  ],
+  "answerIndex": 2,
+  "explanation": "The CPU must know the transfer is complete."
+ },
+ {
+  "text": "Device drivers are:",
+  "options": [
+   "Application programs written by users",
+   "Part of the operating system, but not necessarily part of the kernel itself",
+   "Hardware chips",
+   "Always part of the compiler"
+  ],
+  "answerIndex": 1,
+  "explanation": "They manage interaction with device controllers."
+ },
+ {
+  "text": "In Unix, devices are presented to applications as:",
+  "options": [
+   "Pages and frames",
+   "Character devices and block devices",
+   "Segments and offsets",
+   "Threads and processes"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is a simplified view of the device."
+ },
+ {
+  "text": "In Linux, devices can be reached through:",
+  "options": [
+   "The /home folder only",
+   "The web browser",
+   "The /dev file system, where they can be opened and read like files",
+   "The BIOS"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each device appears as a special file."
+ },
+ {
+  "text": "The purpose of the device driver layer is to:",
+  "options": [
+   "Hide the differences among device controllers from the kernel I/O subsystem",
+   "Make every device behave differently",
+   "Replace the hardware",
+   "Schedule processes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Drivers present standard interfaces."
+ },
+ {
+  "text": "A character stream device:",
+  "options": [
+   "Transfers a whole block as a unit",
+   "Cannot transfer data",
+   "Must be random access",
+   "Transfers bytes one by one"
+  ],
+  "answerIndex": 3,
+  "explanation": "A block device transfers a block as a unit."
+ },
+ {
+  "text": "A device that lets the user seek to any storage location is:",
+  "options": [
+   "Sequential",
+   "Asynchronous",
+   "Random access",
+   "Dedicated"
+  ],
+  "answerIndex": 2,
+  "explanation": "A sequential device transfers data in a fixed order."
+ },
+ {
+  "text": "A device with irregular or unpredictable response times is:",
+  "options": [
+   "Synchronous",
+   "Asynchronous",
+   "Sharable",
+   "Read only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Synchronous devices have predictable response times."
+ },
+ {
+  "text": "A device that cannot be used by several processes at once is:",
+  "options": [
+   "Sharable",
+   "Random access",
+   "Synchronous",
+   "Dedicated"
+  ],
+  "answerIndex": 3,
+  "explanation": "A printer is an example of a dedicated device."
+ },
+ {
+  "text": "Why do most operating systems give network I/O a different interface from disk I/O?",
+  "options": [
+   "Networks do not carry data",
+   "Disks cannot be read",
+   "Network cards are never used",
+   "Its performance and addressing characteristics differ greatly from disks"
+  ],
+  "answerIndex": 3,
+  "explanation": "A socket interface is used instead of read, write and seek."
+ },
+ {
+  "text": "Hardware clocks and timers provide three basic functions:",
+  "options": [
+   "Printing, scanning and copying",
+   "Compiling, linking and loading",
+   "Paging, swapping and spooling",
+   "Current time, elapsed time, and triggering an operation at a set time"
+  ],
+  "answerIndex": 3,
+  "explanation": "These are used heavily by the OS."
+ },
+ {
+  "text": "The hardware that measures elapsed time and triggers operations is the:",
+  "options": [
+   "DMA controller",
+   "Interrupt vector",
+   "Host adapter",
+   "Programmable interval timer"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is used for time slices and alarms."
+ },
+ {
+  "text": "When an application makes a blocking system call, it is:",
+  "options": [
+   "Suspended and moved from the run queue to a wait queue until the call completes",
+   "Terminated",
+   "Given more CPU time",
+   "Moved to the disk permanently"
+  ],
+  "answerIndex": 0,
+  "explanation": "After completion it returns to the run queue."
+ },
+ {
+  "text": "Non blocking I/O allows a process to:",
+  "options": [
+   "Never perform I/O",
+   "Block for ever",
+   "Continue with other work while the transfer proceeds",
+   "Skip the kernel"
+  ],
+  "answerIndex": 2,
+  "explanation": "User interfaces often need this."
+ },
+ {
+  "text": "I/O scheduling means:",
+  "options": [
+   "Buying new devices",
+   "Determining a good order in which to carry out I/O requests",
+   "Deleting old requests",
+   "Running I/O in the order calls were made, always"
+  ],
+  "answerIndex": 1,
+  "explanation": "Reordering improves performance and fairness."
+ },
+ {
+  "text": "I/O scheduling is implemented by:",
+  "options": [
+   "Keeping one queue for all devices that is never reordered",
+   "Keeping a queue of requests for each device and reordering it",
+   "Asking the user to choose",
+   "Turning devices off"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rearranging improves efficiency and response time."
+ },
+ {
+  "text": "A buffer is:",
+  "options": [
+   "A copy of data that also exists elsewhere for faster access",
+   "A hardware port",
+   "A memory area that stores data while it is transferred between devices or a device and an application",
+   "A type of interrupt"
+  ],
+  "answerIndex": 2,
+  "explanation": "A cache is the fast copy of data that also exists elsewhere."
+ },
+ {
+  "text": "Which is a reason for buffering?",
+  "options": [
+   "To slow down the CPU",
+   "To prevent devices from working",
+   "To delete data after use",
+   "To cope with a speed mismatch between producer and consumer"
+  ],
+  "answerIndex": 3,
+  "explanation": "Others are differing transfer sizes and copy semantics."
+ },
+ {
+  "text": "Double buffering lets the producer:",
+  "options": [
+   "Fill a second buffer while the first is being written to disk",
+   "Write directly to the disk with no buffer",
+   "Stop until the disk is idle",
+   "Use only one buffer at a time"
+  ],
+  "answerIndex": 0,
+  "explanation": "This overlaps production and output."
+ },
+ {
+  "text": "Copy semantics means:",
+  "options": [
+   "The application's data are copied to every device",
+   "Files are always duplicated",
+   "The data written are the data the application had at the time of the call, even if it changes its copy later",
+   "Data are never copied"
+  ],
+  "answerIndex": 2,
+  "explanation": "The kernel copies the data into a buffer at the time of the call."
+ },
+ {
+  "text": "How does a buffer differ from a cache?",
+  "options": [
+   "A cache may hold the only copy, while a buffer is always a copy",
+   "They are exactly the same",
+   "A buffer is always on disk",
+   "A buffer may hold the only copy of data, while a cache holds a copy of data that exists elsewhere"
+  ],
+  "answerIndex": 3,
+  "explanation": "One memory region can serve both purposes."
+ },
+ {
+  "text": "A spool is:",
+  "options": [
+   "A cache of disk blocks",
+   "A buffer that holds output for a device, such as a printer, that cannot accept interleaved data streams",
+   "An interrupt handler",
+   "A bus"
+  ],
+  "answerIndex": 1,
+  "explanation": "Spool files are sent to the printer one at a time."
+ },
+ {
+  "text": "Spooling prevents two users printing at the same moment from:",
+  "options": [
+   "Printing at all",
+   "Using the same computer",
+   "Getting their pages mixed together",
+   "Saving their files"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each job is printed as a complete unit."
+ },
+ {
+  "text": "Spooling may be managed by:",
+  "options": [
+   "The user only",
+   "The printer's power supply",
+   "A system daemon process or a thread inside the kernel",
+   "The compiler"
+  ],
+  "answerIndex": 2,
+  "explanation": "Different OSes do it differently."
+ },
+ {
+  "text": "A lost network packet is an example of:",
+  "options": [
+   "A permanent failure",
+   "A deadlock",
+   "A transient failure that can often be handled by retrying",
+   "A page fault"
+  ],
+  "answerIndex": 2,
+  "explanation": "Permanent failures must be reported to the application."
+ },
+ {
+  "text": "A disk controller that has stopped responding is an example of:",
+  "options": [
+   "A permanent failure that must be reported to the application",
+   "A transient failure handled by retrying",
+   "Normal operation",
+   "A cache hit"
+  ],
+  "answerIndex": 0,
+  "explanation": "Retrying will not fix it."
+ },
+ {
+  "text": "A student sends 50 pages to a shared printer and continues working at once. This is possible because:",
+  "options": [
+   "The print job was spooled to disk, releasing the application immediately",
+   "The printer prints instantly",
+   "The CPU polls the printer for every page",
+   "The document was deleted"
+  ],
+  "answerIndex": 0,
+  "explanation": "The spooler sends it to the printer later."
+ },
+ {
+  "text": "Why is the printer transfer not done by polling?",
+  "options": [
+   "The printer is thousands of times slower than the CPU, so busy waiting would waste huge CPU time",
+   "Printers cannot be polled",
+   "Polling is always faster",
+   "Printers have no status register"
+  ],
+  "answerIndex": 0,
+  "explanation": "Interrupts let the CPU do other work."
+ },
+ {
+  "text": "I/O system calls are costly in CPU time mainly because:",
+  "options": [
+   "Devices are cheap",
+   "The CPU is too fast",
+   "There are many layers of software between the device and the application",
+   "Applications never use I/O"
+  ],
+  "answerIndex": 2,
+  "explanation": "Each layer adds overhead."
+ },
+ {
+  "text": "Programmed I/O means:",
+  "options": [
+   "A DMA controller moves the data",
+   "No data are moved",
+   "The CPU itself moves the data between device and memory",
+   "The user moves the data by hand"
+  ],
+  "answerIndex": 2,
+  "explanation": "DMA offloads this work from the CPU."
+ },
+ {
+  "text": "Why does a larger block size in a copy command such as dd usually increase throughput?",
+  "options": [
+   "Larger blocks are compressed",
+   "Fewer system calls are needed, so less overhead per byte",
+   "Small blocks are not allowed",
+   "The disk spins faster"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gains stop beyond a certain block size."
+ }
+]

@@ -41,12 +41,17 @@ async function main() {
     console.log(`[setup] created admin "${username}"${chosen ? "" : " with the default password (must change it at first sign-in)"}`);
   }
 
+  const PLACEHOLDER_DESCRIPTION = "Chapters, notes and videos will be added by the lecturer.";
   const courses: SeedCourse[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content/courses.json"), "utf8"));
   for (const c of courses) {
     let [course] = await db.select().from(t.courses).where(eq(t.courses.code, c.code));
     if (!course) {
       [course] = await db.insert(t.courses).values({ code: c.code, name: c.name, description: c.description ?? null, sortOrder: c.sortOrder ?? 0 }).returning();
       console.log(`[setup] course ${c.code}`);
+    } else if (c.description && course.description === PLACEHOLDER_DESCRIPTION) {
+      // only replaces the original placeholder text, never a description the lecturer wrote
+      [course] = await db.update(t.courses).set({ description: c.description }).where(eq(t.courses.id, course.id)).returning();
+      console.log(`[setup] course ${c.code}: description filled in`);
     }
     for (const ch of c.chapters) {
       let [chapter] = await db
@@ -58,6 +63,7 @@ async function main() {
           .insert(t.chapters)
           .values({ courseId: course.id, number: ch.number, title: ch.title, summary: ch.summary ?? null, notesFromPage: ch.from ?? null, notesToPage: ch.to ?? null })
           .returning();
+        console.log(`[setup] ${c.code} ch.${ch.number}: ${ch.title}`);
         if (ch.video) {
           await db.insert(t.videos).values({
             title: `${c.code} Chapter ${ch.number}: ${ch.title}`,
@@ -67,6 +73,19 @@ async function main() {
             chapterId: chapter.id,
             sortOrder: ch.number,
           });
+        }
+      } else {
+        // Fill in placeholder chapters ("Chapter 4") without touching anything the lecturer edited.
+        const patch: Partial<typeof t.chapters.$inferInsert> = {};
+        if (chapter.title === `Chapter ${ch.number}` && ch.title !== chapter.title) patch.title = ch.title;
+        if (!chapter.summary && ch.summary) patch.summary = ch.summary;
+        if (chapter.notesFromPage == null && chapter.notesToPage == null && ch.from && ch.to) {
+          patch.notesFromPage = ch.from;
+          patch.notesToPage = ch.to;
+        }
+        if (Object.keys(patch).length) {
+          [chapter] = await db.update(t.chapters).set(patch).where(eq(t.chapters.id, chapter.id)).returning();
+          console.log(`[setup] ${c.code} ch.${ch.number}: updated ${Object.keys(patch).join(", ")}`);
         }
       }
       // Question bank: content/questions/<CODE>-<NN>.json, loaded only into an empty bank.

@@ -1,0 +1,827 @@
+[
+ {
+  "text": "Which of these is private to each thread?",
+  "options": [
+   "The code",
+   "The open files",
+   "The stack",
+   "The data section"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A thread is sometimes called a:",
+  "options": [
+   "Heavy weight process",
+   "Light weight process",
+   "Kernel module",
+   "Device handler"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In the many to one model, when one thread makes a blocking system call:",
+  "options": [
+   "The whole process blocks",
+   "Only that thread blocks",
+   "The kernel creates a new thread",
+   "The process is terminated"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Windows NT and Windows 2000 use which model?",
+  "options": [
+   "One to one",
+   "Many to one",
+   "Many to many",
+   "None of these"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Cancellation in which one thread terminates the target thread immediately is called:",
+  "options": [
+   "Deferred",
+   "Asynchronous",
+   "Synchronous",
+   "Orderly"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Threads within one process share the:",
+  "options": [
+   "Stack and registers",
+   "Program counter",
+   "Processor registers only",
+   "Code, data and open files"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "User level threads are managed by:",
+  "options": [
+   "The kernel",
+   "The device driver",
+   "The compiler",
+   "A thread library in user space"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Kernel level threads are scheduled by:",
+  "options": [
+   "The kernel",
+   "The application",
+   "The thread library",
+   "The loader"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which are generally faster to create and manage?",
+  "options": [
+   "Kernel level threads",
+   "User level threads",
+   "Processes",
+   "They are all equal"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "An operating system that provides both user level and kernel level thread facilities together is said to use a:",
+  "options": [
+   "Combined approach",
+   "Many to one model only",
+   "Single threaded model",
+   "Batch approach"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The main advantage of the many to many model is that:",
+  "options": [
+   "Only one thread may run",
+   "No kernel support is required",
+   "Developers can create as many user threads as they need and the matching kernel threads can run in parallel",
+   "Threads cannot block"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In Unix systems that support threads, the fork system call has:",
+  "options": [
+   "No versions",
+   "Three versions",
+   "Two versions, one duplicating all threads and one duplicating only the calling thread",
+   "A version for each processor"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "In deferred cancellation, the target thread:",
+  "options": [
+   "Is stopped at once",
+   "Checks from time to time whether it should terminate",
+   "Is never stopped",
+   "Is restarted by the kernel"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Thread switching differs from process switching because it:",
+  "options": [
+   "Does not need to call the operating system in a user level implementation",
+   "Always requires an interrupt to the kernel",
+   "Is slower",
+   "Needs a new address space"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Which statement about threads in one process is true?",
+  "options": [
+   "Each has its own copy of the code",
+   "One thread can read, write or wipe out the stack of another",
+   "They cannot communicate",
+   "They cannot share files"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A thread can exist:",
+  "options": [
+   "Only inside a process",
+   "On its own without a process",
+   "Only in the kernel",
+   "Only in a batch system"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "The benefit of multithreading increases with the:",
+  "options": [
+   "Size of the disk",
+   "Length of the program",
+   "Number of processors",
+   "Number of files opened"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A disadvantage of user level threads is that:",
+  "options": [
+   "They are slow to create",
+   "They need special hardware",
+   "They cannot be scheduled",
+   "A multithreaded application cannot take advantage of multiprocessing"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A disadvantage of kernel level threads is that:",
+  "options": [
+   "They cannot run in parallel",
+   "The kernel cannot see them",
+   "Transferring control between threads of one process requires a mode switch into the kernel",
+   "They block the whole process"
+  ],
+  "answerIndex": 2,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "Communication between threads is efficient mainly because they:",
+  "options": [
+   "Already share memory",
+   "Use message passing",
+   "Run on separate processors",
+   "Do not need synchronisation Section B: five structured questions (fifteen marks each)"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the chapter coursework."
+ },
+ {
+  "text": "A thread is best defined as:",
+  "options": [
+   "A flow of execution through the code of a process",
+   "A separate program on disk",
+   "A hardware register",
+   "A file shared between users"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each thread has its own program counter, registers and stack inside a process."
+ },
+ {
+  "text": "Which items does each thread keep for itself?",
+  "options": [
+   "The code section of the process",
+   "The open files of the process",
+   "The data section of the process",
+   "Its program counter, registers and stack"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only the registers and stack are private; code, data and files are shared."
+ },
+ {
+  "text": "Which items do all threads of a process share?",
+  "options": [
+   "Their stacks",
+   "Their program counters",
+   "Their register values",
+   "The code, the data and the open files"
+  ],
+  "answerIndex": 3,
+  "explanation": "Threads in one process share the address space and open files."
+ },
+ {
+  "text": "Which statement about threads and processes is true?",
+  "options": [
+   "Every thread belongs to exactly one process",
+   "A thread can exist outside any process",
+   "A thread can belong to several processes at once",
+   "A process can contain no more than one thread"
+  ],
+  "answerIndex": 0,
+  "explanation": "No thread exists outside a process."
+ },
+ {
+  "text": "Threads have been used with great success in building:",
+  "options": [
+   "Punched card readers",
+   "Printers",
+   "Keyboards",
+   "Network servers"
+  ],
+  "answerIndex": 3,
+  "explanation": "A server can handle each client request in its own thread."
+ },
+ {
+  "text": "In the restaurant kitchen analogy, each cook represents:",
+  "options": [
+   "A process",
+   "A thread",
+   "The kernel",
+   "A device driver"
+  ],
+  "answerIndex": 1,
+  "explanation": "The kitchen is the process; the cooks share its store and stove."
+ },
+ {
+  "text": "In the kitchen analogy, opening a second kitchen in another building is like:",
+  "options": [
+   "Creating a second thread",
+   "Context switching",
+   "Spooling",
+   "Creating a second process"
+  ],
+  "answerIndex": 3,
+  "explanation": "A new process shares nothing, which is safer but more expensive."
+ },
+ {
+  "text": "With user level threads, the kernel:",
+  "options": [
+   "Schedules each thread separately",
+   "Creates every thread",
+   "Is not aware that the threads exist",
+   "Runs one thread per processor"
+  ],
+  "answerIndex": 2,
+  "explanation": "A user level thread library manages them entirely in user space."
+ },
+ {
+  "text": "The thread library for user level threads contains code for:",
+  "options": [
+   "Creating, destroying and scheduling threads and saving their contexts",
+   "Formatting the hard disk",
+   "Controlling the printer",
+   "Managing network cables"
+  ],
+  "answerIndex": 0,
+  "explanation": "All thread management is in the library."
+ },
+ {
+  "text": "An advantage of user level threads is that:",
+  "options": [
+   "One blocking call never blocks the others",
+   "They always use several processors",
+   "Switching between them does not require kernel mode privileges",
+   "They are managed by the kernel"
+  ],
+  "answerIndex": 2,
+  "explanation": "Switching happens in user space, which is fast."
+ },
+ {
+  "text": "A major disadvantage of user level threads is that:",
+  "options": [
+   "They are slow to create",
+   "They cannot run on any operating system",
+   "They need a mode switch for every switch",
+   "When one thread makes a blocking system call, the whole process blocks"
+  ],
+  "answerIndex": 3,
+  "explanation": "The kernel sees only one thread, so blocking stops the process."
+ },
+ {
+  "text": "Why can a multithreaded application using only user level threads not use several processors?",
+  "options": [
+   "User threads are too slow",
+   "The CPU forbids it",
+   "They have no stack",
+   "The kernel sees only one thread to schedule"
+  ],
+  "answerIndex": 3,
+  "explanation": "The kernel schedules the process as a single unit."
+ },
+ {
+  "text": "User level threads are portable because:",
+  "options": [
+   "They are built into every kernel",
+   "The thread library is part of the application and runs on any operating system",
+   "They need special hardware",
+   "They run only on Windows"
+  ],
+  "answerIndex": 1,
+  "explanation": "No kernel support is required."
+ },
+ {
+  "text": "With kernel level threads, thread management is done by:",
+  "options": [
+   "The application's own library only",
+   "The compiler",
+   "The kernel",
+   "The user at the console"
+  ],
+  "answerIndex": 2,
+  "explanation": "There is no thread management code in the application area."
+ },
+ {
+  "text": "An advantage of kernel level threads is that:",
+  "options": [
+   "They are faster to create than user threads",
+   "They need no mode switch",
+   "The kernel does not know about them",
+   "If one thread blocks, the kernel can schedule another thread of the same process"
+  ],
+  "answerIndex": 3,
+  "explanation": "The kernel schedules thread by thread."
+ },
+ {
+  "text": "Another advantage of kernel level threads is that:",
+  "options": [
+   "Several threads of one process can run on several processors at the same time",
+   "They work on any operating system",
+   "They never need the kernel",
+   "They have no context"
+  ],
+  "answerIndex": 0,
+  "explanation": "The kernel can place threads on different CPUs."
+ },
+ {
+  "text": "Transferring control between kernel threads of the same process requires:",
+  "options": [
+   "A full reboot",
+   "Recompiling the program",
+   "A mode switch into the kernel",
+   "No action at all"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kernel threads are switched by the kernel."
+ },
+ {
+  "text": "Which is an advantage of using threads at all?",
+  "options": [
+   "Each thread must have its own copy of the code",
+   "Threads always prevent race conditions",
+   "Threads need more memory than processes",
+   "Communication between threads is efficient because they share memory"
+  ],
+  "answerIndex": 3,
+  "explanation": "Shared memory makes thread communication cheap."
+ },
+ {
+  "text": "Threads reduce context switching time because:",
+  "options": [
+   "They have no registers",
+   "They never run",
+   "They are stored on disk",
+   "Less state has to be saved and restored"
+  ],
+  "answerIndex": 3,
+  "explanation": "Switching threads in one process does not change the address space."
+ },
+ {
+  "text": "The benefit of multithreading on a multiprocessor:",
+  "options": [
+   "Grows as the number of processors grows",
+   "Disappears completely",
+   "Is the same as on one processor",
+   "Only applies to batch systems"
+  ],
+  "answerIndex": 0,
+  "explanation": "Threads can run in parallel on the extra processors."
+ },
+ {
+  "text": "Which operating system is well known for combining user and kernel level threads?",
+  "options": [
+   "MS-DOS",
+   "Solaris",
+   "CP/M",
+   "OS/360"
+  ],
+  "answerIndex": 1,
+  "explanation": "Solaris supports both together."
+ },
+ {
+  "text": "In the many to many model:",
+  "options": [
+   "Many user threads are multiplexed onto a smaller or equal number of kernel threads",
+   "Many user threads map to one kernel thread",
+   "Each user thread has exactly one kernel thread",
+   "There are no kernel threads"
+  ],
+  "answerIndex": 0,
+  "explanation": "It gives the best balance of concurrency and cost."
+ },
+ {
+  "text": "In the many to one model:",
+  "options": [
+   "Each user thread has its own kernel thread",
+   "Kernel threads outnumber user threads",
+   "There are no user threads",
+   "Many user threads are mapped to one kernel thread"
+  ],
+  "answerIndex": 3,
+  "explanation": "Management is in user space; a blocking call blocks the whole process."
+ },
+ {
+  "text": "In the one to one model:",
+  "options": [
+   "Many user threads share one kernel thread",
+   "There is one kernel thread for every user thread",
+   "There are no kernel threads",
+   "One user thread maps to many kernel threads"
+  ],
+  "answerIndex": 1,
+  "explanation": "It allows more concurrency but each user thread needs a kernel thread."
+ },
+ {
+  "text": "Which model is used by Windows NT and Windows 2000?",
+  "options": [
+   "One to one",
+   "Many to one",
+   "Many to many",
+   "None of them"
+  ],
+  "answerIndex": 0,
+  "explanation": "OS/2, Windows NT and Windows 2000 use the one to one model."
+ },
+ {
+  "text": "The weakness of the one to one model is that:",
+  "options": [
+   "Creating a user thread requires creating a kernel thread as well",
+   "A blocking call blocks the whole process",
+   "Threads cannot run in parallel",
+   "Only one thread can reach the kernel at a time"
+  ],
+  "answerIndex": 0,
+  "explanation": "The overhead of kernel threads can limit how many are created."
+ },
+ {
+  "text": "In the many to one model, threads cannot run in parallel on several processors because:",
+  "options": [
+   "Each thread has its own kernel thread",
+   "Only one thread can reach the kernel at a time",
+   "The kernel creates too many threads",
+   "User threads are not allowed to run"
+  ],
+  "answerIndex": 1,
+  "explanation": "There is only one kernel thread to schedule."
+ },
+ {
+  "text": "If a user level thread library runs on an operating system with no kernel thread support, the system uses:",
+  "options": [
+   "The many to one model",
+   "The one to one model",
+   "The many to many model",
+   "No threads at all"
+  ],
+  "answerIndex": 0,
+  "explanation": "All user threads map onto the single process."
+ },
+ {
+  "text": "Which model lets developers create as many user threads as they need while the matching kernel threads run in parallel?",
+  "options": [
+   "Many to many",
+   "Many to one",
+   "One to one",
+   "One to many"
+  ],
+  "answerIndex": 0,
+  "explanation": "It combines flexibility and parallelism."
+ },
+ {
+  "text": "A process is called a heavy weight process because:",
+  "options": [
+   "It weighs more on disk",
+   "It costs more to create and switch than a thread",
+   "It always uses more CPU time",
+   "It has no threads"
+  ],
+  "answerIndex": 1,
+  "explanation": "Processes have their own address space and resources."
+ },
+ {
+  "text": "Thread switching within a process differs from process switching because it:",
+  "options": [
+   "Always requires rebooting",
+   "Needs a new address space",
+   "Does not need to call the operating system or interrupt the kernel, for user threads",
+   "Requires reloading the code from disk"
+  ],
+  "answerIndex": 2,
+  "explanation": "For user threads the switch happens inside the library."
+ },
+ {
+  "text": "If one server process is blocked in a multi process server:",
+  "options": [
+   "All other processes run faster",
+   "No other server process can execute until the first is unblocked",
+   "The system shuts down",
+   "The blocked process is deleted"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is listed as a contrast with threads, where another thread in the task can run."
+ },
+ {
+  "text": "While one server thread is blocked:",
+  "options": [
+   "All threads in the process must stop",
+   "The process is terminated",
+   "A second thread in the same task can run",
+   "The kernel is restarted"
+  ],
+  "answerIndex": 2,
+  "explanation": "Other threads keep serving clients."
+ },
+ {
+  "text": "Which uses fewer resources?",
+  "options": [
+   "Several redundant processes",
+   "They always use exactly the same",
+   "Neither uses any resources",
+   "A multithreaded process"
+  ],
+  "answerIndex": 3,
+  "explanation": "Threads share the resources of one process."
+ },
+ {
+  "text": "A danger of threads compared with processes is that:",
+  "options": [
+   "Threads cannot share data",
+   "One thread can read, write or wipe out the stack of another thread",
+   "Threads are always slower",
+   "Threads cannot communicate"
+  ],
+  "answerIndex": 1,
+  "explanation": "There is no protection between threads of the same process."
+ },
+ {
+  "text": "In a multithreaded program, Unix has two versions of fork. One duplicates all threads; the other duplicates:",
+  "options": [
+   "No threads at all",
+   "Only the main thread of the system",
+   "Only the thread that invoked fork",
+   "The kernel"
+  ],
+  "answerIndex": 2,
+  "explanation": "The right version depends on the application."
+ },
+ {
+  "text": "If exec is called immediately after fork, duplicating all threads is:",
+  "options": [
+   "Required by law",
+   "The only option available",
+   "Unnecessary, because the new program replaces them at once",
+   "Faster than duplicating one"
+  ],
+  "answerIndex": 2,
+  "explanation": "Exec replaces the whole process image."
+ },
+ {
+  "text": "Thread cancellation means:",
+  "options": [
+   "Creating a new thread",
+   "Ending a thread before it has finished its task",
+   "Pausing a thread forever",
+   "Renaming a thread"
+  ],
+  "answerIndex": 1,
+  "explanation": "For example, other search threads can be cancelled once one finds the result."
+ },
+ {
+  "text": "In asynchronous cancellation:",
+  "options": [
+   "The target checks periodically whether to stop",
+   "One thread immediately terminates the target thread",
+   "The thread is never stopped",
+   "The whole system is shut down"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is immediate and therefore risky."
+ },
+ {
+  "text": "Why can asynchronous cancellation be dangerous?",
+  "options": [
+   "It is too slow",
+   "Resources may not be released and shared data may be left half updated",
+   "It cannot stop a thread",
+   "It needs a reboot"
+  ],
+  "answerIndex": 1,
+  "explanation": "The thread may be killed in the middle of an update."
+ },
+ {
+  "text": "In deferred cancellation:",
+  "options": [
+   "The target thread checks from time to time whether it should terminate",
+   "The target is killed immediately",
+   "The thread is cancelled only at shutdown",
+   "The process is cancelled instead"
+  ],
+  "answerIndex": 0,
+  "explanation": "It lets the thread end in an orderly way."
+ },
+ {
+  "text": "Deferred cancellation is usually safer because:",
+  "options": [
+   "It never ends the thread",
+   "It is faster",
+   "It does not need a thread library",
+   "The thread can release its resources and leave shared data consistent"
+  ],
+  "answerIndex": 3,
+  "explanation": "It ends at a safe point chosen by the thread."
+ },
+ {
+  "text": "Several threads search a database and one finds the result. A sensible next step is to:",
+  "options": [
+   "Cancel the remaining threads because their work is no longer needed",
+   "Start more threads",
+   "Restart the search",
+   "Cancel the thread that found the result"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is the standard example for thread cancellation."
+ },
+ {
+  "text": "For a mobile money app that must update the screen, talk to the network, save and print at the same time, the best choice is:",
+  "options": [
+   "Four separate computers",
+   "Four threads inside one process",
+   "One single threaded process",
+   "Four batch jobs run overnight"
+  ],
+  "answerIndex": 1,
+  "explanation": "The tasks share the same data, and threads make sharing cheap."
+ },
+ {
+  "text": "In the mobile money example, why is one to one or many to many needed?",
+  "options": [
+   "So only one thread can run",
+   "To prevent sharing of data",
+   "So the screen thread can still run when the network thread blocks",
+   "To make the app use more memory"
+  ],
+  "answerIndex": 2,
+  "explanation": "The user should not see a frozen app while waiting for the network."
+ },
+ {
+  "text": "The main risk when several threads update the same transaction record is:",
+  "options": [
+   "The phone battery overheating",
+   "The screen turning off",
+   "A race condition that corrupts the record",
+   "The app using too few threads"
+  ],
+  "answerIndex": 2,
+  "explanation": "Shared data must be protected, as covered in Chapter 4."
+ },
+ {
+  "text": "Which is a common mistake about threads?",
+  "options": [
+   "Saying threads share open files",
+   "Saying each thread has its own stack",
+   "Saying each thread has its own copy of the program code",
+   "Saying threads belong to a process"
+  ],
+  "answerIndex": 2,
+  "explanation": "Threads share the code; only registers and stack are private."
+ },
+ {
+  "text": "Why does adding more and more threads not always increase speed?",
+  "options": [
+   "The cost of switching and protecting shared data eventually cancels the benefit",
+   "Threads cannot run at all",
+   "More threads always slow the clock",
+   "The kernel deletes extra threads"
+  ],
+  "answerIndex": 0,
+  "explanation": "There is a point of diminishing returns."
+ },
+ {
+  "text": "A benefit of multithreading listed in the chapter summary is:",
+  "options": [
+   "Elimination of all shared data",
+   "Better responsiveness to the user",
+   "No need for an operating system",
+   "Guaranteed protection between threads"
+  ],
+  "answerIndex": 1,
+  "explanation": "Others are resource sharing, economy and use of multiple cores."
+ },
+ {
+  "text": "A multithreaded process contains:",
+  "options": [
+   "Several address spaces with one flow each",
+   "Several flows of control inside the same address space",
+   "No flow of control",
+   "Only one register set"
+  ],
+  "answerIndex": 1,
+  "explanation": "All threads share one address space."
+ },
+ {
+  "text": "Which is an example of a single process using many threads?",
+  "options": [
+   "A web browser with several open tabs",
+   "A text file on disk",
+   "A switched off computer",
+   "A printed report"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browsers use many threads for tabs, network and rendering."
+ },
+ {
+  "text": "In Windows, where can you see the number of threads used by each process?",
+  "options": [
+   "In Notepad",
+   "In the BIOS settings",
+   "In the recycle bin",
+   "In Task Manager by adding the Threads column"
+  ],
+  "answerIndex": 3,
+  "explanation": "Task Manager's details view can show a Threads column."
+ },
+ {
+  "text": "User level threads are generally faster to create and manage than kernel threads because:",
+  "options": [
+   "They run on faster hardware",
+   "No help from the kernel is needed",
+   "They have no stack",
+   "They are compiled differently"
+  ],
+  "answerIndex": 1,
+  "explanation": "Avoiding system calls saves time."
+ },
+ {
+  "text": "Kernel routines themselves can be multithreaded when using:",
+  "options": [
+   "Only user level threads",
+   "The many to one model only",
+   "Kernel level threads",
+   "Batch processing"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kernel thread support allows the kernel to be multithreaded."
+ },
+ {
+  "text": "A key reason threads are economical is that:",
+  "options": [
+   "They need no memory at all",
+   "They are free to buy",
+   "Creating and switching threads costs less than doing so with processes",
+   "They never run on the CPU"
+  ],
+  "answerIndex": 2,
+  "explanation": "Threads reuse the resources of their process."
+ }
+]
