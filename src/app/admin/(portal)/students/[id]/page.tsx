@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { desc, eq, sql } from "drizzle-orm";
 import { db, t } from "@/db";
 import { requireAdmin } from "@/lib/session";
-import { adminEditStudent, deleteStudent, resetStudentPassword, setStudentActive } from "@/app/actions/admin";
+import { adminEditStudent, allowSelfResets, deleteStudent, resetStudentPassword, setStudentActive } from "@/app/actions/admin";
 import { ActionForm, ConfirmAction, SubmitButton } from "@/components/client";
 import { ChoiceField, Field } from "@/components/forms";
 import { listLabels } from "@/lib/lists";
@@ -87,6 +87,20 @@ export default async function StudentDetail({ params }: { params: Promise<{ id: 
               <input type="hidden" name="studentId" value={s.id} />
               <SubmitButton pendingText="Resetting…">Reset password</SubmitButton>
             </ActionForm>
+          </div>
+          <div className="text-sm text-slate-600">
+            <p>
+              Self-service resets used: <b>{Math.min(s.selfResets, 3)} of 3</b>
+              {s.recoveryCodeHash ? " · has a recovery code" : " · no recovery code"}
+            </p>
+            {s.selfResets > 0 && (
+              <ActionForm action={allowSelfResets} className="mt-2">
+                <input type="hidden" name="studentId" value={s.id} />
+                <SubmitButton className="btn-secondary btn-sm" pendingText="Saving…">
+                  Give back all 3 self-service resets
+                </SubmitButton>
+              </ActionForm>
+            )}
           </div>
           <div className="flex flex-wrap gap-2 border-t border-slate-100 pt-4">
             <ConfirmAction

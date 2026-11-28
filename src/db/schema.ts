@@ -35,6 +35,11 @@ export const students = pgTable(
     phone: text("phone").notNull(),
     passwordHash: text("password_hash").notNull(),
     mustChangePassword: boolean("must_change_password").notNull().default(false),
+    /** bcrypt hash of the student's one-time recovery code (shown to them once); null when none */
+    recoveryCodeHash: text("recovery_code_hash"),
+    recoveryCodeCreatedAt: ts("recovery_code_created_at"),
+    /** how many times the student has reset their own password with a recovery code (limit: 3) */
+    selfResets: integer("self_resets").notNull().default(0),
     active: boolean("active").notNull().default(true),
     lastLoginAt: ts("last_login_at"),
     lastSeenAt: ts("last_seen_at"),

@@ -38,6 +38,11 @@ export default async function LearnHome() {
   return (
     <>
       <PageHeader title={`Welcome, ${s.fullName.split(" ")[0]}`} description="Pick up where you left off, or choose a course to study." />
+      {!s.recoveryCodeHash && s.selfResets < 3 && (
+        <Link href="/learn/profile#recovery" className="mb-6 block rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900 hover:bg-amber-100">
+          <b>Create your password recovery code.</b> It lets you reset your password yourself if you ever forget it. Takes 10 seconds →
+        </Link>
+      )}
 
       {latest.length > 0 && (
         <section className="mb-8 space-y-2">

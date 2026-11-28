@@ -5,7 +5,7 @@ import { and, eq } from "drizzle-orm";
 import { z } from "zod";
 import { db, t } from "@/db";
 import { guarded, str, UserError } from "@/lib/action";
-import { checkNewPassword, hash, verify } from "@/lib/password";
+import { checkNewPassword, hash, MAX_SELF_RESETS, normalizeCode, recoveryCode, verify } from "@/lib/password";
 import { clearFailures, lockedFor, recordFailure } from "@/lib/rate-limit";
 import { endSession, requireAdmin, requireStudent, revokeUserSessions, startSession } from "@/lib/session";
 import { normalizeReg } from "@/lib/util";
@@ -78,6 +78,61 @@ export const forgotPassword = guarded(async (fd) => {
     await db.insert(t.passwordResetRequests).values({ regNo, contact: contact.slice(0, 160), note, studentId: s?.id ?? null });
   }
   return { ok: "Your request has been sent. The administrator will contact you with a temporary password." };
+});
+
+/** Student, signed in: create a new recovery code. The plain code is returned once and only its hash is stored. */
+export const createRecoveryCode = guarded(async () => {
+  const s = await requireStudent();
+  if (s.selfResets >= MAX_SELF_RESETS)
+    throw new UserError(`You have already reset your password yourself ${MAX_SELF_RESETS} times. If you forget it again, use “Forgot password” to ask the administrator.`);
+  const code = recoveryCode();
+  await db.update(t.students).set({ recoveryCodeHash: await hash(code), recoveryCodeCreatedAt: new Date() }).where(eq(t.students.id, s.id));
+  return { ok: "Your new recovery code is ready. Any older code no longer works.", data: code };
+});
+
+/** Forgot password: registration number + recovery code → new password. The code works once. */
+export const resetWithRecoveryCode = guarded(async (fd) => {
+  const regNo = normalizeReg(str(fd, "regNo"));
+  const code = normalizeCode(str(fd, "code"));
+  if (!regNo || code.length < 14) throw new UserError("Enter your registration number and your recovery code.");
+  const password = str(fd, "password");
+  checkNewPassword(password, str(fd, "confirm"));
+  const key = `recover:${regNo}`;
+  const mins = await lockedFor(key);
+  if (mins) throw new UserError(`Too many wrong codes. Try again in ${mins} minute(s).`);
+  const [s] = await db.select().from(t.students).where(eq(t.students.regNo, regNo));
+  if (!s?.recoveryCodeHash || !(await verify(code, s.recoveryCodeHash))) {
+    await recordFailure(key);
+    throw new UserError("That registration number and recovery code do not match.");
+  }
+  if (!s.active) throw new UserError("Your account has been disabled. Contact the administrator.");
+  await clearFailures(key);
+  if (s.selfResets >= MAX_SELF_RESETS) {
+    // Limit reached: hand over to the administrator instead of resetting.
+    const [pending] = await db
+      .select({ id: t.passwordResetRequests.id })
+      .from(t.passwordResetRequests)
+      .where(and(eq(t.passwordResetRequests.regNo, regNo), eq(t.passwordResetRequests.status, "pending")));
+    if (!pending)
+      await db.insert(t.passwordResetRequests).values({
+        regNo,
+        studentId: s.id,
+        contact: `${s.phone} · ${s.email}`.slice(0, 160),
+        note: `Used all ${MAX_SELF_RESETS} self-service resets. Sent automatically from the recovery-code form.`,
+      });
+    await db.update(t.students).set({ recoveryCodeHash: null, recoveryCodeCreatedAt: null }).where(eq(t.students.id, s.id));
+    return {
+      error: `You have used all ${MAX_SELF_RESETS} self-service resets, so your password was not changed. A reset request has been sent to the administrator, who will contact you on ${s.phone} with a temporary password.`,
+    };
+  }
+  await clearFailures(`student:${regNo}`);
+  await db
+    .update(t.students)
+    .set({ passwordHash: await hash(password), mustChangePassword: false, recoveryCodeHash: null, recoveryCodeCreatedAt: null, selfResets: s.selfResets + 1, lastLoginAt: new Date() })
+    .where(eq(t.students.id, s.id));
+  await revokeUserSessions("student", s.id);
+  await startSession("student", s.id);
+  redirect(`/learn/profile?recovered=${s.selfResets + 1}`);
 });
 
 export const logout = async () => {

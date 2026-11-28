@@ -322,6 +322,14 @@ export const resetPhoto = guarded(async () => {
   return { ok: "Photo reset to the original." };
 });
 
+export const allowSelfResets = guarded(async (fd) => {
+  await requireAdmin();
+  const id = str(fd, "studentId");
+  await db.update(t.students).set({ selfResets: 0 }).where(eq(t.students.id, id));
+  done(`/admin/students/${id}`);
+  return { ok: "The student can reset their own password 3 more times." };
+});
+
 // ---------------- option lists (Settings → Lists) ----------------
 const usageColumn = (kind: string) =>
   kind === "video_category" ? { table: t.videos, col: t.videos.category } : kind === "book_category" ? { table: t.documents, col: t.documents.category } : { table: t.students, col: t.students.program };
@@ -352,7 +360,13 @@ export const renameListItem = guarded(async (fd) => {
   if (!id || !label || label.length > 100) throw new UserError("Enter a name of up to 100 characters.");
   const [item] = await db.select().from(t.listItems).where(eq(t.listItems.id, id));
   if (!item) throw new UserError("That item no longer exists.");
-  await db.update(t.listItems).set({ label, sortOrder: sortOrder ?? item.sortOrder }).where(eq(t.listItems.id, id));
+  const [twin] = await db
+    .select({ id: t.listItems.id })
+    .from(t.listItems)
+    .where(and(eq(t.listItems.kind, item.kind), eq(t.listItems.label, label), sql`${t.listItems.id} <> ${id}`));
+  // Renaming onto an existing name merges the two (e.g. "Bit" into "BIT").
+  if (twin) await db.delete(t.listItems).where(eq(t.listItems.id, id));
+  else await db.update(t.listItems).set({ label, sortOrder: sortOrder ?? item.sortOrder }).where(eq(t.listItems.id, id));
   if (label !== item.label) {
     const u = usageColumn(item.kind);
     await db.update(u.table).set({ [item.kind === "program" ? "program" : "category"]: label }).where(eq(u.col, item.label));
