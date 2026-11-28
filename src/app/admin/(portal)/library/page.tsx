@@ -5,12 +5,14 @@ import { ConfirmAction } from "@/components/client";
 import { PdfUploader } from "@/components/pdf-uploader";
 import { Badge, Empty, PageHeader } from "@/components/ui";
 import { docStats } from "../../doc-stats";
+import { listLabels } from "@/lib/lists";
 
 export const metadata = { title: "Library" };
 
 export default async function AdminLibrary() {
   await requireAdmin();
   const books = await docStats("book");
+  const bookCats = await listLabels("book_category");
   return (
     <>
       <PageHeader title="Library" description="Self-help books for your students. Chapter notes are managed from each course." />
@@ -19,7 +21,7 @@ export default async function AdminLibrary() {
         <p className="mb-4 text-sm text-slate-500">
           Choose a PDF. Your browser converts each page to an image and uploads it; the PDF itself is never stored, so students cannot download it. Large books take a few minutes.
         </p>
-        <PdfUploader needsTitle label="Upload book" meta={{ kind: "book", title: "" }} />
+        <PdfUploader needsTitle label="Upload book" meta={{ kind: "book", title: "" }} categories={bookCats} />
       </section>
       {books.length === 0 ? (
         <Empty>No books yet.</Empty>

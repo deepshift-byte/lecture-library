@@ -2,7 +2,8 @@ import { asc, eq, isNull } from "drizzle-orm";
 import { db, t } from "@/db";
 import { saveVideo } from "@/app/actions/admin";
 import { ActionForm, SubmitButton } from "@/components/client";
-import { Field } from "@/components/forms";
+import { ChoiceField, Field } from "@/components/forms";
+import { listLabels } from "@/lib/lists";
 
 type V = typeof t.videos.$inferSelect;
 
@@ -13,8 +14,9 @@ export async function VideoForm({ v, chapterId }: { v?: V; chapterId?: number })
     .innerJoin(t.courses, eq(t.courses.id, t.chapters.courseId))
     .where(isNull(t.chapters.deletedAt))
     .orderBy(asc(t.courses.code), asc(t.chapters.number));
-  const cats = await db.selectDistinct({ c: t.videos.category }).from(t.videos);
   const preset = chapters.find((c) => c.id === (v?.chapterId ?? chapterId));
+  const cats = await listLabels("video_category", v?.category);
+  const defaultCat = v?.category ?? (preset && cats.includes(preset.name) ? preset.name : "");
   return (
     <ActionForm action={saveVideo} className="space-y-4">
       {v && <input type="hidden" name="id" value={v.id} />}
@@ -40,17 +42,7 @@ export async function VideoForm({ v, chapterId }: { v?: V; chapterId?: number })
             ))}
           </select>
         </div>
-        <div>
-          <label className="label" htmlFor="category">
-            Category
-          </label>
-          <input id="category" name="category" list="cats" className="input" defaultValue={v?.category ?? (preset ? preset.name : "")} placeholder="e.g. Principles of Electronics" />
-          <datalist id="cats">
-            {cats.map((c) => (
-              <option key={c.c} value={c.c} />
-            ))}
-          </datalist>
-        </div>
+        <ChoiceField name="category" label="Category" options={cats} defaultValue={defaultCat} required placeholder="e.g. Principles of Electronics" />
       </div>
       <Field
         name="downloadUrl"

@@ -103,6 +103,27 @@ async function main() {
       }
     }
   }
+  // Admin-managed lists: seed each list once from the values already in use, then leave it to the admin.
+  const seeds: Record<string, { used: () => Promise<(string | null)[]>; extra: string[] }> = {
+    video_category: { used: async () => (await db.selectDistinct({ v: t.videos.category }).from(t.videos)).map((r) => r.v), extra: ["Operating system"] },
+    book_category: { used: async () => (await db.selectDistinct({ v: t.documents.category }).from(t.documents)).map((r) => r.v), extra: [] },
+    program: { used: async () => (await db.selectDistinct({ v: t.students.program }).from(t.students)).map((r) => r.v), extra: [] },
+  };
+  for (const [kind, seed] of Object.entries(seeds)) {
+    const flag = `lists_seeded_${kind}`;
+    const [done] = await db.select().from(t.settings).where(eq(t.settings.key, flag));
+    if (done) continue;
+    const labels = [...new Set([...(await seed.used()), ...seed.extra].map((v) => (v ?? "").trim()).filter(Boolean))];
+    if (labels.length) {
+      await db
+        .insert(t.listItems)
+        .values(labels.map((label, i) => ({ kind, label, sortOrder: i + 1 })))
+        .onConflictDoNothing();
+    }
+    await db.insert(t.settings).values({ key: flag, value: new Date().toISOString() }).onConflictDoNothing();
+    console.log(`[setup] list ${kind}: ${labels.length ? labels.join(", ") : "(empty)"}`);
+  }
+
   console.log("[setup] done");
   process.exit(0);
 }

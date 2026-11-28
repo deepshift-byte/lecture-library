@@ -35,7 +35,7 @@ export function LoginForm({ action }: { action: Action }) {
   );
 }
 
-export function SignupForm({ action, courses }: { action: Action; courses: string[] }) {
+export function SignupForm({ action, courses, programs = [] }: { action: Action; courses: string[]; programs?: string[] }) {
   return (
     <ActionForm action={action} className="grid gap-4 sm:grid-cols-2">
       {(state) => (
@@ -54,7 +54,7 @@ export function SignupForm({ action, courses }: { action: Action; courses: strin
             </datalist>
             <FieldError state={state} name="course" />
           </div>
-          <Field state={state} name="program" label="Program" required placeholder="e.g. BCS, DCS, BIT" />
+          <ChoiceField state={state} name="program" label="Program" options={programs} required placeholder="e.g. BCS, DCS, BIT" />
           <Field state={state} name="email" label="Email" type="email" required autoComplete="email" />
           <Field state={state} name="phone" label="Telephone number" type="tel" required autoComplete="tel" placeholder="+256 7…" />
           <Field state={state} name="password" label="Password" type="password" required minLength={6} autoComplete="new-password" />
@@ -79,5 +79,44 @@ export function PasswordChangeForm({ action, needCurrent = true, username }: { a
       <Field name="confirm" label="Confirm new password" type="password" required minLength={6} autoComplete="new-password" />
       <SubmitButton pendingText="Saving…">Change password</SubmitButton>
     </ActionForm>
+  );
+}
+
+/** A dropdown of admin-managed choices; falls back to a text box when the list is empty. */
+export function ChoiceField({
+  name,
+  label,
+  options,
+  defaultValue,
+  required,
+  placeholder,
+  state,
+  emptyLabel,
+}: {
+  name: string;
+  label: string;
+  options: string[];
+  defaultValue?: string | null;
+  required?: boolean;
+  placeholder?: string;
+  state?: ActionState;
+  emptyLabel?: string;
+}) {
+  if (options.length === 0) return <Field state={state} name={name} label={label} defaultValue={defaultValue ?? ""} required={required} placeholder={placeholder} />;
+  return (
+    <div>
+      <label className="label" htmlFor={name}>
+        {label}
+      </label>
+      <select id={name} name={name} className="input" defaultValue={defaultValue ?? ""} required={required}>
+        {(!required || !defaultValue) && <option value="">{emptyLabel ?? "Choose…"}</option>}
+        {options.map((o) => (
+          <option key={o} value={o}>
+            {o}
+          </option>
+        ))}
+      </select>
+      <FieldError state={state} name={name} />
+    </div>
   );
 }

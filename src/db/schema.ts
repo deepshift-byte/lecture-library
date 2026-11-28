@@ -246,6 +246,19 @@ export const settings = pgTable("settings", {
   updatedAt: ts("updated_at").notNull().default(sql`now()`),
 });
 
+/** Admin-managed option lists (video categories, book categories, programs). */
+export const listItems = pgTable(
+  "list_items",
+  {
+    id: serial("id").primaryKey(),
+    kind: text("kind").notNull(),
+    label: text("label").notNull(),
+    sortOrder: integer("sort_order").notNull().default(0),
+    createdAt: created(),
+  },
+  (l) => [uniqueIndex("list_items_kind_label_idx").on(l.kind, l.label)],
+);
+
 // ---------- communication ----------
 /** One conversation per student, between that student and the administrator. */
 export const messages = pgTable(

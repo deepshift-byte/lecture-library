@@ -5,7 +5,8 @@ import { db, t } from "@/db";
 import { requireAdmin } from "@/lib/session";
 import { saveDocumentMeta } from "@/app/actions/admin";
 import { ActionForm, SubmitButton } from "@/components/client";
-import { Field } from "@/components/forms";
+import { ChoiceField, Field } from "@/components/forms";
+import { listLabels } from "@/lib/lists";
 import { Progress } from "@/components/bits";
 import { fmtDate, PageHeader } from "@/components/ui";
 import { pct } from "@/lib/util";
@@ -15,6 +16,7 @@ export default async function AdminDoc({ params }: { params: Promise<{ id: strin
   const id = Number((await params).id);
   const [d] = Number.isInteger(id) ? await db.select().from(t.documents).where(eq(t.documents.id, id)) : [];
   if (!d) notFound();
+  const bookCats = await listLabels("book_category", d.category);
   const readers = await db
     .select({ p: t.readingProgress, s: t.students })
     .from(t.readingProgress)
@@ -44,7 +46,7 @@ export default async function AdminDoc({ params }: { params: Promise<{ id: strin
             <input type="hidden" name="id" value={d.id} />
             <Field name="title" label="Title" defaultValue={d.title} required />
             <Field name="author" label="Author" defaultValue={d.author ?? ""} />
-            <Field name="category" label="Category" defaultValue={d.category ?? ""} />
+            <ChoiceField name="category" label="Category" options={bookCats} defaultValue={d.category} emptyLabel="No category" />
             <Field name="description" label="Description" defaultValue={d.description ?? ""} />
             <SubmitButton pendingText="Saving…">Save</SubmitButton>
           </ActionForm>

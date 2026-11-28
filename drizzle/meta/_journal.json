@@ -15,6 +15,13 @@
       "when": 1795715786309,
       "tag": "0001_uneven_doctor_spectrum",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795901695980,
+      "tag": "0002_large_shiver_man",
+      "breakpoints": true
     }
   ]
 }

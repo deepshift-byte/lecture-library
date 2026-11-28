@@ -5,7 +5,8 @@ import { db, t } from "@/db";
 import { requireAdmin } from "@/lib/session";
 import { adminEditStudent, deleteStudent, resetStudentPassword, setStudentActive } from "@/app/actions/admin";
 import { ActionForm, ConfirmAction, SubmitButton } from "@/components/client";
-import { Field } from "@/components/forms";
+import { ChoiceField, Field } from "@/components/forms";
+import { listLabels } from "@/lib/lists";
 import { ScorePill, Progress } from "@/components/bits";
 import { ActiveBadge, fmtDate, PageHeader } from "@/components/ui";
 import { ContactLinks } from "../../../contact-links";
@@ -17,6 +18,7 @@ export default async function StudentDetail({ params }: { params: Promise<{ id: 
   if (!/^[0-9a-f-]{36}$/.test(id)) notFound();
   const [s] = await db.select().from(t.students).where(eq(t.students.id, id));
   if (!s) notFound();
+  const programs = await listLabels("program", s.program);
   const [reading, attempts, views] = await Promise.all([
     db
       .select({ p: t.readingProgress, title: t.documents.title, pageCount: t.documents.pageCount })
@@ -67,7 +69,7 @@ export default async function StudentDetail({ params }: { params: Promise<{ id: 
             <Field name="fullName" label="Full name" defaultValue={s.fullName} />
             <div className="grid gap-3 sm:grid-cols-2">
               <Field name="course" label="Course" defaultValue={s.course} />
-              <Field name="program" label="Program" defaultValue={s.program} />
+              <ChoiceField name="program" label="Program" options={programs} defaultValue={s.program} required />
               <Field name="email" label="Email" defaultValue={s.email} />
               <Field name="phone" label="Phone" defaultValue={s.phone} />
             </div>

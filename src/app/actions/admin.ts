@@ -11,6 +11,7 @@ import { requireAdmin, revokeUserSessions } from "@/lib/session";
 import { setSetting, DEFAULTS, type SettingKey } from "@/lib/settings";
 import { youtubeId } from "@/lib/util";
 import { notifyAll } from "@/lib/notify";
+import { isListKind } from "@/lib/lists";
 
 const now = () => new Date();
 const done = (...paths: string[]) => {
@@ -319,4 +320,53 @@ export const resetPhoto = guarded(async () => {
   await db.delete(t.settings).where(eq(t.settings.key, "lecturer_photo"));
   done("/", "/admin/settings");
   return { ok: "Photo reset to the original." };
+});
+
+// ---------------- option lists (Settings → Lists) ----------------
+const usageColumn = (kind: string) =>
+  kind === "video_category" ? { table: t.videos, col: t.videos.category } : kind === "book_category" ? { table: t.documents, col: t.documents.category } : { table: t.students, col: t.students.program };
+
+function listKind(fd: FormData) {
+  const kind = str(fd, "kind");
+  if (!isListKind(kind)) throw new UserError("Unknown list.");
+  return kind;
+}
+
+export const addListItem = guarded(async (fd) => {
+  await requireAdmin();
+  const kind = listKind(fd);
+  const label = str(fd, "label").replace(/\s+/g, " ");
+  if (!label || label.length > 100) throw new UserError("Enter a name of up to 100 characters.");
+  const [{ max }] = await db.select({ max: sql<number>`coalesce(max(${t.listItems.sortOrder}), 0)::int` }).from(t.listItems).where(eq(t.listItems.kind, kind));
+  await db.insert(t.listItems).values({ kind, label, sortOrder: max + 1 });
+  done("/admin/settings");
+  return { ok: `Added “${label}”.` };
+});
+
+/** Renames an item and every video, book or student that uses the old name. */
+export const renameListItem = guarded(async (fd) => {
+  await requireAdmin();
+  const id = int(fd, "id");
+  const label = str(fd, "label").replace(/\s+/g, " ");
+  const sortOrder = int(fd, "sortOrder");
+  if (!id || !label || label.length > 100) throw new UserError("Enter a name of up to 100 characters.");
+  const [item] = await db.select().from(t.listItems).where(eq(t.listItems.id, id));
+  if (!item) throw new UserError("That item no longer exists.");
+  await db.update(t.listItems).set({ label, sortOrder: sortOrder ?? item.sortOrder }).where(eq(t.listItems.id, id));
+  if (label !== item.label) {
+    const u = usageColumn(item.kind);
+    await db.update(u.table).set({ [item.kind === "program" ? "program" : "category"]: label }).where(eq(u.col, item.label));
+  }
+  done("/admin/settings", "/admin/videos", "/admin/library", "/learn/videos", "/learn/library");
+  return { ok: "Saved." };
+});
+
+/** Removes an item from the list. Things already using it keep their value. */
+export const removeListItem = guarded(async (fd) => {
+  await requireAdmin();
+  const id = int(fd, "id");
+  if (!id) throw new UserError("Missing item.");
+  await db.delete(t.listItems).where(eq(t.listItems.id, id));
+  done("/admin/settings");
+  return { ok: "Removed." };
 });

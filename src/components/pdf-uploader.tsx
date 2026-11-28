@@ -104,7 +104,19 @@ export async function countPdfPages(file: File) {
 }
 
 /** Simple single-document uploader (a book, or one chapter's notes). */
-export function PdfUploader({ meta, label = "Upload PDF", onDone, needsTitle }: { meta: UploadTarget["meta"]; label?: string; onDone?: () => void; needsTitle?: boolean }) {
+export function PdfUploader({
+  meta,
+  label = "Upload PDF",
+  onDone,
+  needsTitle,
+  categories = [],
+}: {
+  meta: UploadTarget["meta"];
+  label?: string;
+  onDone?: () => void;
+  needsTitle?: boolean;
+  categories?: string[];
+}) {
   const file = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
@@ -154,7 +166,18 @@ export function PdfUploader({ meta, label = "Upload PDF", onDone, needsTitle }: 
           </div>
           <div>
             <label className="label">Category</label>
-            <input className="input" value={category} onChange={(e) => setCategory(e.target.value)} disabled={busy} placeholder="e.g. Careers, Personal growth" />
+            {categories.length ? (
+              <select className="input" value={category} onChange={(e) => setCategory(e.target.value)} disabled={busy}>
+                <option value="">No category</option>
+                {categories.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <input className="input" value={category} onChange={(e) => setCategory(e.target.value)} disabled={busy} placeholder="e.g. Careers, Personal growth" />
+            )}
           </div>
           <div>
             <label className="label">Short description</label>
