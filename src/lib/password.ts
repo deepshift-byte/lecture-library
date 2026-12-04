@@ -28,3 +28,8 @@ export function tempPassword() {
   const words = ["lamp", "kite", "river", "stone", "mango", "cloud", "drum", "sun", "leaf", "book", "lion", "star"];
   return `${words[randomInt(words.length)]}-${randomInt(1000, 10000)}`;
 }
+
+/** A 6-digit code emailed to a student to reset their password, e.g. "048213". */
+export const emailCode = () => String(randomInt(0, 1_000_000)).padStart(6, "0");
+/** How long an emailed reset code stays valid. */
+export const EMAIL_CODE_MINUTES = 15;

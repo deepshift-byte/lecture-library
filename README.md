@@ -11,7 +11,7 @@ Next.js 15 (App Router) · PostgreSQL (Drizzle ORM) · Tailwind CSS. Built to ru
 - watch videos inside the platform (custom player with full screen, speed and volume; YouTube links are not clickable), and download a video when the lecturer added a download link;
 - take chapter quizzes: 30 random questions from the chapter's bank, options shuffled, instant marking with explanations, unlimited retakes, full result history;
 - read notes and books in the protected reader, which remembers the last page and keeps a reading history;
-- send a "forgot password" request.
+- reset a forgotten password with a 6-digit code emailed to their registered address (with step-by-step instructions), with a recovery code from their Profile, or by sending a request to the admin.
 
 **Admin** (`/admin`) can:
 - see students, activity, reading statistics (readers, active this week, finished, average progress, time spent) and quiz statistics;
@@ -36,6 +36,7 @@ YouTube videos cannot be downloaded through the player. To offer downloads, uplo
    - `ADMIN_USERNAME` (default `admin`)
    - `ADMIN_INITIAL_PASSWORD` — your admin password (keep it out of git).
    - optional `NEXT_PUBLIC_SITE_NAME`.
+   - `SMTP_USER` and `SMTP_PASS` to email password reset codes to students (Gmail: the address and an App Password; other providers also need `SMTP_HOST`/`SMTP_PORT`). Without them, the email option is hidden.
 4. Deploy. The build runs `npm run vercel-build`: it applies migrations, creates the admin (once), and seeds the courses, chapters, YouTube videos and question banks from `content/`.
 5. Sign in at `/admin/login`, then:
    - **Courses & quizzes → a course → "Upload the course notes and split them per chapter"** with the notes PDF (page ranges are pre-filled);
