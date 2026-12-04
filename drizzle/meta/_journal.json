@@ -29,6 +29,13 @@
       "when": 1795902358726,
       "tag": "0003_short_skin",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796360927681,
+      "tag": "0004_safe_speed_demon",
+      "breakpoints": true
     }
   ]
 }

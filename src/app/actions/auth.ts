@@ -5,7 +5,8 @@ import { and, eq } from "drizzle-orm";
 import { z } from "zod";
 import { db, t } from "@/db";
 import { guarded, str, UserError } from "@/lib/action";
-import { checkNewPassword, hash, MAX_SELF_RESETS, normalizeCode, recoveryCode, verify } from "@/lib/password";
+import { checkNewPassword, EMAIL_CODE_MINUTES, emailCode, hash, MAX_SELF_RESETS, normalizeCode, recoveryCode, verify } from "@/lib/password";
+import { emailAvailable, maskEmail, resetCodeEmail, sendEmail, siteUrl } from "@/lib/mail";
 import { clearFailures, lockedFor, recordFailure } from "@/lib/rate-limit";
 import { endSession, requireAdmin, requireStudent, revokeUserSessions, startSession } from "@/lib/session";
 import { normalizeReg } from "@/lib/util";
@@ -78,6 +79,76 @@ export const forgotPassword = guarded(async (fd) => {
     await db.insert(t.passwordResetRequests).values({ regNo, contact: contact.slice(0, 160), note, studentId: s?.id ?? null });
   }
   return { ok: "Your request has been sent. The administrator will contact you with a temporary password." };
+});
+
+/** Forgot password, step 1: email a 6-digit reset code (with instructions) to the student's registered email. */
+export const sendEmailResetCode = guarded(async (fd) => {
+  const regNo = normalizeReg(str(fd, "regNo"));
+  if (!regNo) throw new UserError("Enter your registration number.");
+  if (!emailAvailable()) throw new UserError("Email reset is not available right now. Use one of the other options below.");
+  // At most 5 emails per 15 minutes for one registration number, and one per minute.
+  const sendKey = `emailsend:${regNo}`;
+  const mins = await lockedFor(sendKey);
+  if (mins) throw new UserError(`Too many codes requested. Try again in ${mins} minute(s), and check your Spam folder for the codes already sent.`);
+  const [s] = await db.select().from(t.students).where(eq(t.students.regNo, regNo));
+  if (!s) throw new UserError("No account uses that registration number. Check it, or create an account.");
+  if (!s.active) throw new UserError("Your account has been disabled. Contact the administrator.");
+  if (s.emailResetSentAt && Date.now() - s.emailResetSentAt.getTime() < 60_000)
+    throw new UserError(`A code was just sent to ${maskEmail(s.email)}. Wait a minute before asking for another, and check your Spam folder.`);
+  await recordFailure(sendKey);
+  const code = emailCode();
+  const now = new Date();
+  await db
+    .update(t.students)
+    .set({ emailResetCodeHash: await hash(code), emailResetExpiresAt: new Date(now.getTime() + EMAIL_CODE_MINUTES * 60_000), emailResetSentAt: now })
+    .where(eq(t.students.id, s.id));
+  const link = `${await siteUrl()}/forgot-password?reg=${encodeURIComponent(regNo)}#email`;
+  try {
+    await sendEmail({ to: s.email, ...resetCodeEmail({ name: s.fullName, regNo, code, minutes: EMAIL_CODE_MINUTES, link }) });
+  } catch (e) {
+    console.error("Password reset email failed", e);
+    await db.update(t.students).set({ emailResetCodeHash: null, emailResetExpiresAt: null, emailResetSentAt: null }).where(eq(t.students.id, s.id));
+    throw new UserError("We could not send the email just now. Try again in a few minutes, or use one of the other options below.");
+  }
+  return {
+    ok: `We have emailed a 6-digit code to ${maskEmail(s.email)}. It expires in ${EMAIL_CODE_MINUTES} minutes. If you cannot find it, check your Spam or Promotions folder.`,
+    data: regNo,
+  };
+});
+
+/** Forgot password, step 2: registration number + emailed code → new password. The code works once. */
+export const resetWithEmailCode = guarded(async (fd) => {
+  const regNo = normalizeReg(str(fd, "regNo"));
+  const code = str(fd, "code").replace(/\D/g, "");
+  if (!regNo || code.length !== 6) throw new UserError("Enter your registration number and the 6-digit code from your email.");
+  const password = str(fd, "password");
+  checkNewPassword(password, str(fd, "confirm"));
+  const key = `emailcode:${regNo}`;
+  const mins = await lockedFor(key);
+  if (mins) throw new UserError(`Too many wrong codes. Try again in ${mins} minute(s).`);
+  const [s] = await db.select().from(t.students).where(eq(t.students.regNo, regNo));
+  if (!s?.emailResetCodeHash || !(await verify(code, s.emailResetCodeHash))) {
+    await recordFailure(key);
+    throw new UserError("That registration number and code do not match. Use the code from the most recent email.");
+  }
+  if (!s.emailResetExpiresAt || s.emailResetExpiresAt.getTime() < Date.now()) {
+    await db.update(t.students).set({ emailResetCodeHash: null, emailResetExpiresAt: null }).where(eq(t.students.id, s.id));
+    throw new UserError("That code has expired. Request a new one above.");
+  }
+  if (!s.active) throw new UserError("Your account has been disabled. Contact the administrator.");
+  await Promise.all([clearFailures(key), clearFailures(`emailsend:${regNo}`), clearFailures(`student:${regNo}`)]);
+  await db
+    .update(t.students)
+    .set({ passwordHash: await hash(password), mustChangePassword: false, emailResetCodeHash: null, emailResetExpiresAt: null, lastLoginAt: new Date() })
+    .where(eq(t.students.id, s.id));
+  // The student no longer needs the administrator's help.
+  await db
+    .update(t.passwordResetRequests)
+    .set({ status: "resolved", resolvedAt: new Date() })
+    .where(and(eq(t.passwordResetRequests.regNo, regNo), eq(t.passwordResetRequests.status, "pending")));
+  await revokeUserSessions("student", s.id);
+  await startSession("student", s.id);
+  redirect("/learn/profile?reset=email");
 });
 
 /** Student, signed in: create a new recovery code. The plain code is returned once and only its hash is stored. */

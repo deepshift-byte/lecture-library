@@ -40,6 +40,10 @@ export const students = pgTable(
     recoveryCodeCreatedAt: ts("recovery_code_created_at"),
     /** how many times the student has reset their own password with a recovery code (limit: 3) */
     selfResets: integer("self_resets").notNull().default(0),
+    /** bcrypt hash of the 6-digit reset code most recently emailed to the student; null when none */
+    emailResetCodeHash: text("email_reset_code_hash"),
+    emailResetExpiresAt: ts("email_reset_expires_at"),
+    emailResetSentAt: ts("email_reset_sent_at"),
     active: boolean("active").notNull().default(true),
     lastLoginAt: ts("last_login_at"),
     lastSeenAt: ts("last_seen_at"),

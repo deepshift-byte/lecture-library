@@ -11,13 +11,18 @@ import { Alert, fmtDate, PageHeader } from "@/components/ui";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Profile" };
 
-export default async function Profile({ searchParams }: { searchParams: Promise<{ recovered?: string }> }) {
-  const { recovered } = await searchParams;
+export default async function Profile({ searchParams }: { searchParams: Promise<{ recovered?: string; reset?: string }> }) {
+  const { recovered, reset } = await searchParams;
   const s = await requireStudent();
   const programs = await listLabels("program", s.program);
   return (
     <>
       <PageHeader title="My profile" description={`Registration number: ${s.regNo}`} />
+      {reset === "email" && (
+        <div className="mb-6">
+          <Alert kind="success">Your password has been reset with the code from your email. Use your new password the next time you sign in.</Alert>
+        </div>
+      )}
       {recovered && (
         <div className="mb-6">
           <Alert kind="success">

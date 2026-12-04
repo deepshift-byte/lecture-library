@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { Check, Copy, KeyRound } from "lucide-react";
+import { Check, Copy, KeyRound, Mail } from "lucide-react";
 import { SubmitButton } from "./client";
 import { Alert, type ActionState } from "./ui";
 
@@ -52,6 +52,103 @@ export function RecoveryCodeCard({ action, hasCode, createdAt, remaining }: { ac
           <SubmitButton className={hasCode ? "btn-secondary" : "btn-primary"} pendingText="Creating…">
             <KeyRound className="h-4 w-4" /> {hasCode ? "Create a new code" : "Create my recovery code"}
           </SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
+/**
+ * Forgot password by email: step 1 emails a 6-digit code to the student's registered address,
+ * step 2 sets the new password with that code. Opening the link in the email goes straight to step 2.
+ */
+export function EmailResetCard({ sendAction, resetAction, initialReg }: { sendAction: Action; resetAction: Action; initialReg?: string }) {
+  // Remember which registration number a code went to, even if a later "send again" fails.
+  const [sent, sendFormAction] = useActionState(async (prev: (ActionState & { sentReg?: string }) | undefined, fd: FormData) => {
+    const r = await sendAction(undefined, fd);
+    return { ...r, sentReg: r?.ok && typeof r.data === "string" ? r.data : prev?.sentReg };
+  }, undefined);
+  const [reset, resetFormAction] = useActionState(resetAction, undefined);
+  const [haveCode, setHaveCode] = useState(Boolean(initialReg));
+  const [regNo, setRegNo] = useState(initialReg ?? "");
+  const step2 = haveCode || Boolean(sent?.sentReg);
+  return (
+    <div className="space-y-4">
+      <ol className="list-decimal space-y-1 pl-5 text-sm text-slate-600">
+        <li>Enter your registration number and click “Email me a code”.</li>
+        <li>Open the email we send to the address on your account and copy the 6-digit code.</li>
+        <li>Enter the code and your new password below, then click “Reset my password”.</li>
+      </ol>
+      {!haveCode && (
+        <form action={sendFormAction} className="space-y-3">
+          {sent?.error && <Alert kind="error">{sent.error}</Alert>}
+          {sent?.ok && <Alert kind="success">{sent.ok}</Alert>}
+          <div>
+            <label className="label" htmlFor="e-regNo">
+              Registration number
+            </label>
+            <input id="e-regNo" name="regNo" className="input" required autoComplete="username" value={regNo} onChange={(e) => setRegNo(e.target.value)} />
+          </div>
+          <SubmitButton className={sent?.sentReg ? "btn-secondary w-full" : "btn-primary w-full"} pendingText="Sending…">
+            <Mail className="h-4 w-4" /> {sent?.sentReg ? "Send a new code" : "Email me a code"}
+          </SubmitButton>
+          {!sent?.sentReg && (
+            <button type="button" className="text-sm font-semibold text-brand-600 hover:underline" onClick={() => setHaveCode(true)}>
+              I already have a code from my email
+            </button>
+          )}
+        </form>
+      )}
+      {step2 && (
+        <form action={resetFormAction} className="space-y-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+          {reset?.error && <Alert kind="error">{reset.error}</Alert>}
+          {haveCode && (
+            <div>
+              <label className="label" htmlFor="c-regNo">
+                Registration number
+              </label>
+              <input id="c-regNo" name="regNo" className="input" required autoComplete="username" value={regNo} onChange={(e) => setRegNo(e.target.value)} />
+            </div>
+          )}
+          {!haveCode && <input type="hidden" name="regNo" value={sent?.sentReg ?? regNo} />}
+          <div>
+            <label className="label" htmlFor="e-code">
+              6-digit code from your email
+            </label>
+            <input
+              id="e-code"
+              name="code"
+              className="input font-mono text-lg tracking-[0.4em]"
+              required
+              inputMode="numeric"
+              pattern="[0-9 ]{6,7}"
+              maxLength={7}
+              placeholder="000000"
+              autoComplete="one-time-code"
+            />
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label className="label" htmlFor="e-password">
+                New password
+              </label>
+              <input id="e-password" name="password" type="password" className="input" required minLength={6} autoComplete="new-password" />
+            </div>
+            <div>
+              <label className="label" htmlFor="e-confirm">
+                Confirm new password
+              </label>
+              <input id="e-confirm" name="confirm" type="password" className="input" required minLength={6} autoComplete="new-password" />
+            </div>
+          </div>
+          <SubmitButton className="btn-primary w-full" pendingText="Resetting…">
+            Reset my password
+          </SubmitButton>
+          {haveCode && (
+            <button type="button" className="text-sm font-semibold text-brand-600 hover:underline" onClick={() => setHaveCode(false)}>
+              I need a new code
+            </button>
+          )}
         </form>
       )}
     </div>
